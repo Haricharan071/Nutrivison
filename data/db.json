@@ -1,0 +1,1710 @@
+{
+  "users": [
+    {
+      "id": "usr_demo_101",
+      "name": "Alex Rivera",
+      "email": "demo@nutrivision.ai",
+      "passwordHash": "$2b$10$lc/wWMYvO9VEiA4LVnp67uLcRFZtB3UtfefW6lcVvFxealRgxdQ/y",
+      "profile": {
+        "age": 26,
+        "gender": "male",
+        "heightCm": 178,
+        "weightKg": 74,
+        "activityLevel": "moderate",
+        "fitnessGoal": "build_muscle"
+      },
+      "goals": {
+        "dailyCalories": 2200,
+        "dailyProtein": 140,
+        "dailyCarbs": 230,
+        "dailyFat": 65
+      },
+      "createdAt": "2026-09-28T16:41:28.531Z"
+    },
+    {
+      "id": "usr_1790869148973_aqvcid",
+      "name": "Test User 1",
+      "email": "testuser1_1790869148745@example.com",
+      "passwordHash": "$2b$10$xsfCH2sVsCU1KgyBQKVl1eVlMSSkbgTgDDMcGHHMMEfbg91j02Txi",
+      "profile": {
+        "age": 20,
+        "gender": "male",
+        "heightCm": 170,
+        "currentWeightKg": 60,
+        "weightKg": 60,
+        "targetWeightKg": 58,
+        "fitnessGoal": "maintain",
+        "activityLevel": "moderate",
+        "dietaryPreferences": [],
+        "dietaryRestrictions": [],
+        "preferredUnits": "metric",
+        "onboardingCompleted": true
+      },
+      "goals": {
+        "dailyCalories": 2430,
+        "dailyProtein": 96,
+        "dailyCarbs": 342,
+        "dailyFat": 76,
+        "dailyFiber": 34,
+        "dailyWaterMl": 2100
+      },
+      "createdAt": "2026-10-01T15:39:08.973Z"
+    },
+    {
+      "id": "usr_1790869149107_gk6yhe",
+      "name": "Test User 2",
+      "email": "testuser2_1790869149002@example.com",
+      "passwordHash": "$2b$10$Y1b5oEUirJOTjPym4RUwGOpH8CXrg3A00tHPos4nmpSzvpA6SLVYi",
+      "profile": {
+        "age": 25,
+        "gender": "female",
+        "heightCm": 165,
+        "currentWeightKg": 65,
+        "weightKg": 65,
+        "targetWeightKg": 60,
+        "fitnessGoal": "lose_weight",
+        "activityLevel": "light",
+        "dietaryPreferences": [],
+        "dietaryRestrictions": [],
+        "preferredUnits": "metric",
+        "onboardingCompleted": true
+      },
+      "goals": {
+        "dailyCalories": 1418,
+        "dailyProtein": 124,
+        "dailyCarbs": 131,
+        "dailyFat": 44,
+        "dailyFiber": 25,
+        "dailyWaterMl": 2300
+      },
+      "createdAt": "2026-10-01T15:39:09.107Z"
+    },
+    {
+      "id": "usr_1790869156006_3ibuvv",
+      "name": "Rahul",
+      "email": "edit_user_1790869155762@example.com",
+      "passwordHash": "$2b$10$AYvFDMFn1fqwajaJD6GHz.HkyUMtZnIjYgpVozTWNGGjbSEo1LBlK",
+      "profile": {
+        "dietaryPreferences": [],
+        "dietaryRestrictions": [],
+        "preferredUnits": "metric",
+        "onboardingCompleted": false,
+        "age": 21,
+        "gender": "male",
+        "heightCm": 175,
+        "currentWeightKg": 68,
+        "weightKg": 68,
+        "targetWeightKg": 65,
+        "activityLevel": "moderate",
+        "fitnessGoal": "maintain"
+      },
+      "goals": {
+        "dailyCalories": 2594,
+        "dailyProtein": 109,
+        "dailyCarbs": 358,
+        "dailyFat": 81,
+        "dailyFiber": 36,
+        "dailyWaterMl": 2400
+      },
+      "createdAt": "2026-10-01T15:39:16.007Z"
+    },
+    {
+      "id": "usr_1790869162291_19arp0",
+      "name": "Arjun",
+      "email": "settings_user_1790869162043@example.com",
+      "passwordHash": "$2b$10$a6CcpBjpgi1DbzqDUBZIw.7Q.MZhLeJVZlnYTN4umF1rCfQ3XJaDi",
+      "profile": {
+        "dietaryPreferences": [],
+        "dietaryRestrictions": [],
+        "preferredUnits": "metric",
+        "onboardingCompleted": false
+      },
+      "goals": {
+        "dailyCalories": 2150,
+        "dailyProtein": 145,
+        "dailyCarbs": 210,
+        "dailyFat": 70,
+        "dailyFiber": 28,
+        "dailyWaterMl": 3000
+      },
+      "createdAt": "2026-10-01T15:39:22.291Z",
+      "settings": {
+        "theme": "light",
+        "units": {
+          "weight": "lb",
+          "height": "ft_in",
+          "water": "oz"
+        },
+        "language": "en",
+        "notifications": {
+          "mealReminders": true,
+          "waterReminders": true,
+          "dailySummary": true,
+          "weeklyProgress": true
+        },
+        "nutrition": {
+          "targetMode": "custom",
+          "customCalories": 2150,
+          "customProtein": 145,
+          "customCarbs": 210,
+          "customFat": 70,
+          "customWaterMl": 3000
+        }
+      }
+    },
+    {
+      "id": "guest_Y4IOC5VU",
+      "name": "Guest User",
+      "email": "guest_y4ioc5vu@guest.nutrivision.ai",
+      "passwordHash": "guest_ephemeral_token",
+      "isGuest": true,
+      "guestSessionId": "sess_1790869167991_brxl7h",
+      "profile": {
+        "dietaryPreferences": [],
+        "dietaryRestrictions": [],
+        "preferredUnits": "metric",
+        "onboardingCompleted": false,
+        "age": 28,
+        "heightCm": 182,
+        "currentWeightKg": 80,
+        "fitnessGoal": "build_muscle",
+        "weightKg": 80
+      },
+      "goals": {
+        "dailyCalories": 3094,
+        "dailyProtein": 168,
+        "dailyCarbs": 389,
+        "dailyFat": 96,
+        "dailyFiber": 43,
+        "dailyWaterMl": 2800
+      },
+      "createdAt": "2026-10-01T15:39:27.991Z"
+    },
+    {
+      "id": "guest_L2QZZ036",
+      "name": "Guest User",
+      "email": "guest_l2qzz036@guest.nutrivision.ai",
+      "passwordHash": "guest_ephemeral_token",
+      "isGuest": true,
+      "guestSessionId": "sess_1790872486376_kks9qn",
+      "profile": {
+        "dietaryPreferences": [],
+        "dietaryRestrictions": [],
+        "preferredUnits": "metric",
+        "onboardingCompleted": false
+      },
+      "goals": {
+        "dailyCalories": 2000,
+        "dailyProtein": 120,
+        "dailyCarbs": 250,
+        "dailyFat": 65,
+        "dailyFiber": 28,
+        "dailyWaterMl": 2500
+      },
+      "createdAt": "2026-10-01T16:34:46.376Z"
+    },
+    {
+      "id": "usr_1790873183122_ybs50w",
+      "name": "Rahul Sharma",
+      "email": "rahul_1790873182889@example.com",
+      "passwordHash": "$2b$10$hZsYd4HX6Z4vSnIQqiiFeesaqCLCfWJxaGACmPrhAD63HrGapIwVi",
+      "profile": {
+        "age": 21,
+        "gender": "male",
+        "heightCm": 175,
+        "currentWeightKg": 70,
+        "weightKg": 70,
+        "targetWeightKg": 68,
+        "activityLevel": "moderate",
+        "fitnessGoal": "maintain",
+        "dietaryPreferences": [],
+        "dietaryRestrictions": [],
+        "preferredUnits": "metric",
+        "onboardingCompleted": true
+      },
+      "goals": {
+        "dailyCalories": 2450,
+        "dailyProtein": 145,
+        "dailyCarbs": 358,
+        "dailyFat": 81,
+        "dailyFiber": 36,
+        "dailyWaterMl": 2400
+      },
+      "settings": {
+        "theme": "dark",
+        "units": {
+          "weight": "kg",
+          "height": "cm",
+          "water": "ml"
+        },
+        "language": "en",
+        "notifications": {
+          "mealReminders": true,
+          "waterReminders": true,
+          "dailySummary": true,
+          "weeklyProgress": true
+        },
+        "nutrition": {
+          "targetMode": "custom",
+          "customCalories": 2450,
+          "customProtein": 145,
+          "customCarbs": 358,
+          "customFat": 81,
+          "customWaterMl": 2400
+        }
+      },
+      "createdAt": "2026-10-01T16:46:23.122Z"
+    },
+    {
+      "id": "usr_1790873183259_khm2e8",
+      "name": "Arjun",
+      "email": "arjun_1790873183136@example.com",
+      "passwordHash": "$2b$10$zR6H3WqU9UvPg.HegeV9JOh1U7WR5Rm2xeB4aAAjg9G8CRYCIoNAa",
+      "profile": {
+        "age": 22,
+        "gender": "male",
+        "heightCm": 180,
+        "currentWeightKg": 75,
+        "weightKg": 75,
+        "targetWeightKg": 72,
+        "activityLevel": "moderate",
+        "fitnessGoal": "maintain",
+        "dietaryPreferences": [],
+        "dietaryRestrictions": [],
+        "preferredUnits": "metric",
+        "onboardingCompleted": true
+      },
+      "goals": {
+        "dailyCalories": 2744,
+        "dailyProtein": 120,
+        "dailyCarbs": 374,
+        "dailyFat": 85,
+        "dailyFiber": 38,
+        "dailyWaterMl": 2600
+      },
+      "settings": {
+        "theme": "dark",
+        "units": {
+          "weight": "kg",
+          "height": "cm",
+          "water": "ml"
+        },
+        "language": "en",
+        "notifications": {
+          "mealReminders": true,
+          "waterReminders": true,
+          "dailySummary": true,
+          "weeklyProgress": true
+        },
+        "nutrition": {
+          "targetMode": "recommended"
+        }
+      },
+      "createdAt": "2026-10-01T16:46:23.259Z"
+    },
+    {
+      "id": "usr_1790873201094_rc16bi",
+      "name": "Rahul Sharma",
+      "email": "rahul_1790873200885@example.com",
+      "passwordHash": "$2b$10$CdaxeJV4oJ8LOkWvX1GBe.dNOzCIC/6fsuD4a2s7T4YfbCdFoJoBO",
+      "profile": {
+        "age": 21,
+        "gender": "male",
+        "heightCm": 175,
+        "currentWeightKg": 70,
+        "weightKg": 70,
+        "targetWeightKg": 68,
+        "activityLevel": "moderate",
+        "fitnessGoal": "maintain",
+        "dietaryPreferences": [],
+        "dietaryRestrictions": [],
+        "preferredUnits": "metric",
+        "onboardingCompleted": true
+      },
+      "goals": {
+        "dailyCalories": 2450,
+        "dailyProtein": 145,
+        "dailyCarbs": 358,
+        "dailyFat": 81,
+        "dailyFiber": 36,
+        "dailyWaterMl": 2400
+      },
+      "settings": {
+        "theme": "dark",
+        "units": {
+          "weight": "lb",
+          "height": "ft_in",
+          "water": "oz"
+        },
+        "language": "en",
+        "notifications": {
+          "mealReminders": false,
+          "waterReminders": true,
+          "dailySummary": true,
+          "weeklyProgress": true
+        },
+        "nutrition": {
+          "targetMode": "custom",
+          "customCalories": 2450,
+          "customProtein": 145,
+          "customCarbs": 358,
+          "customFat": 81,
+          "customWaterMl": 2400
+        }
+      },
+      "createdAt": "2026-10-01T16:46:41.094Z"
+    },
+    {
+      "id": "usr_1790873201224_h8avqu",
+      "name": "Arjun",
+      "email": "arjun_1790873201106@example.com",
+      "passwordHash": "$2b$10$6Jrg4rOmuuHdRdGcvcU9IOGUZHF3XsOEpT5jtPjxFGVlwovxHf6dy",
+      "profile": {
+        "age": 22,
+        "gender": "male",
+        "heightCm": 180,
+        "currentWeightKg": 75,
+        "weightKg": 75,
+        "targetWeightKg": 72,
+        "activityLevel": "moderate",
+        "fitnessGoal": "maintain",
+        "dietaryPreferences": [],
+        "dietaryRestrictions": [],
+        "preferredUnits": "metric",
+        "onboardingCompleted": true
+      },
+      "goals": {
+        "dailyCalories": 2744,
+        "dailyProtein": 120,
+        "dailyCarbs": 374,
+        "dailyFat": 85,
+        "dailyFiber": 38,
+        "dailyWaterMl": 2600
+      },
+      "settings": {
+        "theme": "dark",
+        "units": {
+          "weight": "kg",
+          "height": "cm",
+          "water": "ml"
+        },
+        "language": "en",
+        "notifications": {
+          "mealReminders": true,
+          "waterReminders": true,
+          "dailySummary": true,
+          "weeklyProgress": true
+        },
+        "nutrition": {
+          "targetMode": "recommended"
+        }
+      },
+      "createdAt": "2026-10-01T16:46:41.224Z"
+    },
+    {
+      "id": "guest_LSIVUIAP",
+      "name": "Guest User",
+      "email": "guest_lsivuiap@guest.nutrivision.ai",
+      "passwordHash": "guest_ephemeral_token",
+      "isGuest": true,
+      "guestSessionId": "sess_1791181586744_912dl1",
+      "profile": {
+        "dietaryPreferences": [],
+        "dietaryRestrictions": [],
+        "preferredUnits": "metric",
+        "onboardingCompleted": false
+      },
+      "goals": {
+        "dailyCalories": 2000,
+        "dailyProtein": 120,
+        "dailyCarbs": 250,
+        "dailyFat": 65,
+        "dailyFiber": 28,
+        "dailyWaterMl": 2500
+      },
+      "settings": {
+        "theme": "dark",
+        "units": {
+          "weight": "kg",
+          "height": "cm",
+          "water": "ml"
+        },
+        "language": "en",
+        "notifications": {
+          "mealReminders": true,
+          "waterReminders": true,
+          "dailySummary": true,
+          "weeklyProgress": true
+        },
+        "nutrition": {
+          "targetMode": "recommended"
+        }
+      },
+      "createdAt": "2026-10-05T06:26:26.744Z"
+    },
+    {
+      "id": "guest_V88ZY9LS",
+      "name": "Guest User",
+      "email": "guest_v88zy9ls@guest.nutrivision.ai",
+      "passwordHash": "guest_ephemeral_token",
+      "isGuest": true,
+      "guestSessionId": "sess_1791181607437_6rgsm8",
+      "profile": {
+        "dietaryPreferences": [],
+        "dietaryRestrictions": [],
+        "preferredUnits": "metric",
+        "onboardingCompleted": false
+      },
+      "goals": {
+        "dailyCalories": 2000,
+        "dailyProtein": 120,
+        "dailyCarbs": 250,
+        "dailyFat": 65,
+        "dailyFiber": 28,
+        "dailyWaterMl": 2500
+      },
+      "settings": {
+        "theme": "dark",
+        "units": {
+          "weight": "kg",
+          "height": "cm",
+          "water": "ml"
+        },
+        "language": "en",
+        "notifications": {
+          "mealReminders": true,
+          "waterReminders": true,
+          "dailySummary": true,
+          "weeklyProgress": true
+        },
+        "nutrition": {
+          "targetMode": "recommended"
+        }
+      },
+      "createdAt": "2026-10-05T06:26:47.437Z"
+    },
+    {
+      "id": "usr_1791181776905_7ny2bs",
+      "name": "Test User",
+      "email": "testemail@gmail.com",
+      "passwordHash": "$2b$10$6/TKttME8Dz8UzS.2QsqVOLelXReAA4G1hOXVbdoAvkI71RWTiSOu",
+      "profile": {
+        "activityLevel": "moderate",
+        "heightCm": 175,
+        "age": 25,
+        "gender": "male",
+        "fitnessGoal": "maintain",
+        "currentWeightKg": 70,
+        "onboardingCompleted": true,
+        "targetWeightKg": 68,
+        "dietaryPreferences": [],
+        "dietaryRestrictions": [],
+        "preferredUnits": "metric"
+      },
+      "goals": {
+        "dailyCalories": 2594,
+        "dailyProtein": 112,
+        "dailyCarbs": 355,
+        "dailyFat": 81,
+        "dailyFiber": 36,
+        "dailyWaterMl": 2500
+      },
+      "settings": {
+        "theme": "dark",
+        "units": {
+          "weight": "kg",
+          "height": "cm",
+          "water": "ml"
+        },
+        "language": "en",
+        "notifications": {
+          "mealReminders": true,
+          "waterReminders": true,
+          "dailySummary": true,
+          "weeklyProgress": true
+        },
+        "nutrition": {
+          "targetMode": "recommended"
+        }
+      },
+      "createdAt": "2026-10-05T06:29:36.905Z"
+    },
+    {
+      "id": "usr_g_1791181789368_g17esk",
+      "name": "Bharath",
+      "email": "user_735@gmail.com",
+      "passwordHash": "$2b$10$Tl4sNKo3114JJ65h6Bwaze362PgO/TAHwNNKazvXfkj58Zg0Hgmny",
+      "googleId": "g_1791181789368",
+      "avatarUrl": "",
+      "profile": {
+        "dietaryPreferences": [
+          "No preference"
+        ],
+        "dietaryRestrictions": [],
+        "preferredUnits": "metric",
+        "onboardingCompleted": true,
+        "gender": "prefer_not_to_say",
+        "age": 22,
+        "dateOfBirth": "2006-08-07",
+        "heightCm": 158,
+        "startingWeightKg": 73,
+        "currentWeightKg": 73,
+        "weightKg": 73,
+        "targetWeightKg": 80,
+        "fitnessGoal": "lose_weight",
+        "pace": "moderate",
+        "activityLevel": "extra_active",
+        "dietPreference": "no_preference",
+        "nutritionFocus": [
+          "Calories",
+          "Protein",
+          "Water"
+        ]
+      },
+      "goals": {
+        "dailyCalories": 2406,
+        "dailyProtein": 161,
+        "dailyCarbs": 272,
+        "dailyFat": 75,
+        "dailyFiber": 34,
+        "dailyWaterMl": 3100
+      },
+      "settings": {
+        "theme": "system",
+        "units": {
+          "weight": "kg",
+          "height": "cm",
+          "water": "ml"
+        },
+        "language": "en",
+        "notifications": {
+          "mealReminders": true,
+          "waterReminders": true,
+          "dailySummary": true,
+          "weeklyProgress": true
+        },
+        "nutrition": {
+          "targetMode": "recommended"
+        }
+      },
+      "createdAt": "2026-10-05T06:29:49.368Z"
+    },
+    {
+      "id": "usr_g_1791183509270_qh8b8f",
+      "name": "Google User",
+      "email": "user_152@gmail.com",
+      "passwordHash": "$2b$10$de/zqYLzexRKz2/wY6ep.u1ZtLSubjiNffWqSOnph35AsfOeJQAEi",
+      "googleId": "g_1791183509270",
+      "avatarUrl": "",
+      "profile": {
+        "dietaryPreferences": [
+          "No preference"
+        ],
+        "dietaryRestrictions": [],
+        "preferredUnits": "metric",
+        "onboardingCompleted": true,
+        "gender": "prefer_not_to_say",
+        "fitnessGoal": "lose_weight",
+        "pace": "moderate",
+        "activityLevel": "extra_active",
+        "dietPreference": "no_preference",
+        "nutritionFocus": [
+          "Calories",
+          "Protein",
+          "Water"
+        ]
+      },
+      "goals": {
+        "dailyCalories": 2522,
+        "dailyProtein": 154,
+        "dailyCarbs": 300,
+        "dailyFat": 78,
+        "dailyFiber": 35,
+        "dailyWaterMl": 3000
+      },
+      "settings": {
+        "theme": "dark",
+        "units": {
+          "weight": "kg",
+          "height": "cm",
+          "water": "ml"
+        },
+        "language": "en",
+        "notifications": {
+          "mealReminders": true,
+          "waterReminders": true,
+          "dailySummary": true,
+          "weeklyProgress": true
+        },
+        "nutrition": {
+          "targetMode": "recommended"
+        }
+      },
+      "createdAt": "2026-10-05T06:58:29.270Z"
+    },
+    {
+      "id": "usr_g_1791274698433_4ur2zw",
+      "name": "Google User",
+      "email": "user_120@gmail.com",
+      "passwordHash": "$2b$10$wo8V7FkOjpjO.iky1IJ.J.3.mvq/loR1uEPksfKnqbijNWJAJMTBC",
+      "googleId": "g_1791274698433",
+      "avatarUrl": "",
+      "profile": {
+        "dietaryPreferences": [
+          "No preference"
+        ],
+        "dietaryRestrictions": [],
+        "preferredUnits": "metric",
+        "onboardingCompleted": true,
+        "gender": "prefer_not_to_say",
+        "fitnessGoal": "lose_weight",
+        "pace": "moderate",
+        "activityLevel": "moderate",
+        "dietPreference": "no_preference",
+        "nutritionFocus": [
+          "Calories",
+          "Protein",
+          "Water"
+        ]
+      },
+      "goals": {
+        "dailyCalories": 1966,
+        "dailyProtein": 154,
+        "dailyCarbs": 200,
+        "dailyFat": 61,
+        "dailyFiber": 28,
+        "dailyWaterMl": 2500
+      },
+      "settings": {
+        "theme": "dark",
+        "units": {
+          "weight": "kg",
+          "height": "cm",
+          "water": "ml"
+        },
+        "language": "en",
+        "notifications": {
+          "mealReminders": true,
+          "waterReminders": true,
+          "dailySummary": true,
+          "weeklyProgress": true
+        },
+        "nutrition": {
+          "targetMode": "recommended"
+        }
+      },
+      "createdAt": "2026-10-06T08:18:18.433Z"
+    },
+    {
+      "id": "usr_g_1791276348062_wua9ew",
+      "name": "Google User",
+      "email": "user_317@gmail.com",
+      "passwordHash": "$2b$10$1p3ETGSixHEfdgHolS0dx.0pgy1PJPDiWNyEyICDc76pO/Lo5SzmS",
+      "googleId": "g_1791276348062",
+      "avatarUrl": "",
+      "profile": {
+        "dietaryPreferences": [
+          "No preference"
+        ],
+        "dietaryRestrictions": [],
+        "preferredUnits": "metric",
+        "onboardingCompleted": true,
+        "gender": "female",
+        "age": 23,
+        "startingWeightKg": 60,
+        "currentWeightKg": 60,
+        "weightKg": 60,
+        "targetWeightKg": 65,
+        "fitnessGoal": "lose_weight",
+        "pace": "moderate",
+        "activityLevel": "moderate",
+        "dietPreference": "no_preference",
+        "nutritionFocus": [
+          "Calories",
+          "Protein",
+          "Water"
+        ]
+      },
+      "goals": {
+        "dailyCalories": 1698,
+        "dailyProtein": 132,
+        "dailyCarbs": 174,
+        "dailyFat": 53,
+        "dailyFiber": 25,
+        "dailyWaterMl": 2100
+      },
+      "settings": {
+        "theme": "dark",
+        "units": {
+          "weight": "kg",
+          "height": "cm",
+          "water": "ml"
+        },
+        "language": "en",
+        "notifications": {
+          "mealReminders": true,
+          "waterReminders": true,
+          "dailySummary": true,
+          "weeklyProgress": true
+        },
+        "nutrition": {
+          "targetMode": "recommended"
+        }
+      },
+      "createdAt": "2026-10-06T08:45:48.062Z"
+    }
+  ],
+  "meals": [
+    {
+      "id": "meal_1791276754185_x8kqo0",
+      "userId": "usr_g_1791276348062_wua9ew",
+      "mealTitle": "Indian Thali with Roti, Dal, Rice, and Vegetable Sabzi",
+      "mealType": "lunch",
+      "date": "2026-10-06T08:52:34.179Z",
+      "image": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5OjcBCgoKDQwNGg8PGjclHyU3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3N//AABEIAJQAwAMBIgACEQEDEQH/xAAcAAACAgMBAQAAAAAAAAAAAAAFBgMEAAIHAQj/xABAEAACAQMCAwYCBgoBAgcAAAABAgMABBEFIRIxQQYTIlFhcTKBFCNCkaHBBxUkM1JisdHh8IIlchZDU2NzhNL/xAAaAQACAwEBAAAAAAAAAAAAAAADBAABAgUG/8QAJxEAAgICAgICAgIDAQAAAAAAAAECAxEhBBIxQRMiFFEyYSNxgQX/2gAMAwEAAhEDEQA/AHxRW4FeCvcgUcWNq1Y4FRvKANqp3F0F61WTSLLyAdarSXKjbiFB73VkTYMM0Jluby7kxEvDH1asSsivJuNbfgYZtSRT8Q+ZxV3TIVvV4nugg/gRSSfvxS9pmnK03FcOxxueL4RTbBqun2VuZLdVVFBDswCj7zvQVemE+Fosw6avD+z2hZsbPMxP4cqu2dtdW1uqvPDH7YH9Kqxapd3MJe2gVV4dpJATkenU++KgaGWVxFLfxm4ZeMKkORw58yfWsO9L2bVLKfam1W5jUteBivIA53pQuNKtlRma6U4PCRg5FON3otneKUm1G6RuDjPAyjb24aqWnZSztY2uTeXYPCBwuEIOT6DNAldnww0a0vJzuKCDvJVaOdwDhTGKnOmqYCQknC3MOABmnDUNGvZLS7uNPti4hfhCBwhkAG5GfWufXWsxRXDWd1Hd21xneOUBSD8+nrVw7S8El1XorSWFuhJfhxnkantrmSxcNY3l1EF5LHIQp9xyoa1/BLydv+VTW6LKVw679eLlRPsY0xjsO2evW5Akliu1zv3ycJ9simrTe21pcBVvraa2Y83Txp/cfcaRNOuraF+6uEGR9rnU1xLAZl7gEcX3URSkjDrizrFtcQXcYktZUlQ9UOalxXPuz+qxabeOtzChDjGf80+2tza3MHfWs4dcZKsRxD58jRFYnoDKpo3K1nD6V6jLIgZDkVsBRQQG1nsvpetIPpduFlX4Jo/C6+xoH/4Dnt3/AGa7imTmO9BR/njIJ+6ngVtmo4plxm0Di4FQyTAdaglnA5UKvtQWJWyQPnVtlJFu7vhGpJYbUsXWqy3kvcWhJP2nHIVTaa51q5aGAlLdT9ZJ+Qo9Bpa2kIAAQY2BGSfelbr+ukM1U52yjaaeAe9ncSOP4jsKlub4QDCryqtqly3eiOBe8foq8loHNcSPeRWVsPpOozuIkQfCjHbfzx+VJ5ctjWIxQasW1ntBdiC1YIsf7yVt1jH+9Kc9P0q30q5QtB9KTAL3k54jG+QNlzkZzsQNvOiOnW1tpNlHaIgUog4ioPjbqc+9R3ci3pWFJmi4WDvwqpEijmMnyON+hoMpvwgiiGGMY8Up4UUbnY/771Sv77ugskEIZ2cAsVJ8HU+uKD2PaHT9a1M6fZzPKEUvNLGo4EA6b+e9HsOicOPq1HhGeQ/IVMaMvTAcdwTDc6lYTPqLyy+G3lYoiHPDtkbDY86CadrWsTa5qZuZF/VUQZcypwrEyvjA8yBkZ5Hzpycxy8BVUViMqoGMily90mytmn7qFi1w2Jzxg8Q58JyDkE+lWlg13ytlnVr24gitdSlluhZwyAi3t+EcQ28cmelA+0GrWN9qKwXsImsYYyZkaLvT54AAJz6is1u9RdKmt5Y2eNMFTKS3Efw29PwpV0+8ljleYkxQY4ppceOTPQeQokE0Zlh6INX7JW5ubO50cyy2N+rGOMqeNHBHg9c8X4Gj+ufo6Sz7KvcJJ/1eMcZjL8QZQPhBPX+vKinZ29uLm3WTiiVBIe5Uj9z55HT39aJ3pstZ0lklu5PpZyA8UxCsM42FNVT7IDKGBM7G9nxeq7aiZXhkB7mLhOG9j6US1Ls+tq8afRbm2tg3AoBLuWI9jgffTl2bsreWGztYWVXtIQpUnJ9/vohrRf6asz5NtaLxtwj48ZzRfKN6zg5zqOhulss0cMQVVVGiD7oehY9Qdt/wrTTTfaRbLJcwskMgyBkMGHuCRTX2kX9f2Vjc2qdxbyME45l4WYtywOdCNYsjpzWul6f3iRTAySjvzwsvLAXkN9/lU6k6JxzkJJrEpsozbFCyDdH3K+a+1FtH1a21SNu6PBMnxxMd19R5j1pWNrHCuMoGG7Bds1IbQgrc2U3dzxnwyCqU+rAWVprQ7V7QvRNVXUYmSRRFdRY72Ly/mHmDROmU01lCjTTwJV5ecIJ8qTr25n1W/SxsyeJz4mz8IHM1N2i1QRIwDGivYXTUtbWS/uh+0zqDj+BeYH5mg3WdVoPXXlhixtrPRtOXC+FBhQRuT5+9DLjUZbyRoosKOZPp1zVXXdQ76bG+MgIq9aX+0mpfQIPoFu4+kSAd+y9B0X+9IJOT2NtpI07Qa+Iy1npbkLyknXYt5/Kjn6FbGO412+vpBxyWcA7viPwlyQT74GPma53Cpckt99dA/RTfGy1m5gDBTPBnlnPBk4+4n5A0eSUYYQJPLydC7SpBdMkF7JHAiyI0EvEe8MwPLA3xjnj/ADWuqRaRdmM6hbpxMgJd24XC52AGc745cvPep59L0u6lN3c2ivKuHLMPhx1zmqb91EZuG34rOQ5B6951OOi/nSDi2NqSxon0WztNLtzHplt3cbsAGx06fOiwLycMU68gc4Pi+dANCur24uDbSRLAME8HHllIPhO3Q9aIvcqkxViVYc99614MvbN3ln7ohWZQBv8AzUC1TUIrKB2lLH+eQbUTvtWto4SAGfbGT1pI1W1u9bnQzsYLMbqo3aT0H3VqO2ZYMvLuTXLgBBIIuS4+0aYeznY2+u3je88Nl3uWiDAZUDbHPO/n61FYW4sLcvAsYuRsiyL8O2xI9t6ZtT1drbRFklkuJWYd20UIBlnYD4QBsi5/Dma03jRaT9E9xLa2zGytZIi0xKqMk5Axxeeef40AGhWkccs7RvbzrKxVFuC6kA8yOmfIUL02S5uSdXllcMMotvGnAqcsrltyAAOnzNe6xq08cTcbcIdcBQceH8j1pSxz7YgxmCSWWFZdaexBazYtdqMxqFAB8x5Drz8qLWna6W8064F/ppt3wOI94uOH1JOA2N8bikW0zdhZlQK8fJjnwnr0wNqnGlnjMc7eAkZ7w/vCfsjBBHTO2OfOi12yr1kzZBTHHVO09tqOnRCO1jWBZFeMk8TKVbYg8unrsTQbUoF1y9juZ1uIJY14BJEeEKN+WB1qpDEILdrmzIYRnuo4XUcDHOAce5/3lRaPUpUthLeWiKyKSDG3CAMcWf8AetalyJP2KTonH+Isa5a3lrE1xJdmSGMAd9jhdfRvP3oRo+u3MUpjRpOEHcZ/3NOFzf3OpaaFhtY47Zt8lgSwPXkaU9U7PzWjfS7Rgjr8SdGoqubWJeSLiX9ezQ12d+zywzxFYbqP4M7Bx1U+hp3sbuO9tI54/DxbMp5ow5qa4pYdoo1cx3CnA2I6g+lP/ZLWY5LhYw+Umwh4hjxfZPv0+7ypnj2tPqxadcuucHNb0te6nBbk/vJVB9s01Xerx23FGpKgjhXB+z5Up6ew/X0LufDHxufkh/PFSa7I6QrNkNGxPDg4G3T33rN0vskHqWshG2vg8txfnDiBSIkByC/l8qF6ppVuIHuvpzTXDMcjYZPPOKm0hY5LWFXRFdzxERrjOc8xnY8qvi3tbwSteS9xDGCoTYHYUlO+SsxHQ7GhdMsCwaai28M0oZ0dSQq4z91WYL0afd2ptFS2uIyWE2MnfbGPY1Lp0MdjZju2zMWJRGHi33GPkaq3dq+oXMaxRIHHiJ4+EbeeetV3bntlKuLj4H6LtjcS2T2shitrychUuSB3eSdz4jhdvM+gzUulRw311K0mtGS9smIuPpDEoRscjBx18tqSrOS1YuupuoHD8AHF8sVY068t7C6zCJIlO7OihseWVPPbyqfIv0T49aOuQ6dFbTySwoqzuv1jRAFiw9fwwfM1U1i3lmWSSJBKwbwc/CenFQlNZna0Xub+O4iUkd9bP9Z81Ofbn50RW4kHeM8bqHIyZMHJAx0NFcUwC0AGtr+6kSMmMqq4m4VCjOd8Z3HzqPVJ+7PAAqBFBwTgYAwdv7UWuZbye2buCo2+Fdg/zofqmsWtlp8S2Voe+kA4ppGDFMjcH+21Wsei8fsi0yK01XTLi3t7q4tZwEYumzd2eXiO+Cc+vsMUcFvDZW3BGi9zAOJndd3I5A9eeN657D2q01Lt5bixuraQjBntZNm2xup3xy5E1fSWWZJmsdet5oGJ7uO4HE2Oe/wkHzFLXVzk96QxFxS1sKalfXV1FE1q8jq4xxd2eE5J2GeQ9qCnSGLCXVpF7ggmXjIHhwcYHXlVbUb7U7GWC1+n/tTJxBODCqu2ME4z7Cort9dSaK4veFpJccHDgMyhicentmtV0tbKlNDPbqLa2tIb543uFbhnmNuI2LHZSFC+I4wuTsN98iiNvPh2ykSBWwqcOVY/ZPERz2J2rnstlql3J9IneOyUpwlx43C5zjpj/FXobG3aERRLfzjBUNNcKBnmzDA2HLnz+VXOle2SNj9Ice9h/dTu8QDcAdoySvLkX3I6ZG29Utd7U2RdtP01pLuRwQXhXvAB5DH3Ugahrf0GR1VZplUsn1svL7gPU71Z7JahdtrUIjs+MSx4MMY34QM59TV/jJLsy42dp48DJpUWqTI91BO0cAbL2jnicY6gcht0qTXpZZrSC4JNrHIPhO4OeRPrRVrMOYry2k+jtIvhVtg/v/ShOsalCYpLTUkCoQV4oztnzrMZKW0dZVRVf1eTm2rs0V9xqQd9yvI0y9ndTAdPEwIIIKmlrWmt+84LZyyA9a20S5MUi55CncfXJyZJdseghYzhNTeTYnu2xkZHStbzvLqJ+CQYjIYqF9f61BBG0d8FHJwy8s9DWyG7t3NsInjEy+IEY2HI1Lo/bInQ1jAX0xVKSm5naIx7qqD4yOpNRXdw5uI2u3IiBJ5cz0q7DMbWyW1lt0LsCO95nnn25UO1VpJ4IUVCMN4jnJI8q563PY/FNLZJHdEzfSIlDmEcCsT4RnyHvVkuk8RumlCz8WDFFGeFffpVGwVY07sgkctt96nMnDpeY8Bsgtvz38quS2Ull9io8QNyBJJIoY4yvlVi4vmWRlibhEK4AzkMcczmqN9M8VqS0p4mPi2/3yoPc3kjuuAqDHQ/FTFdTmgM59Nhj6aYwG41Ysu/T/TRrRdZvJDHb29xM7E4EHEXKn0G9DOyfZSXX5kmvC0FiSMMPjf0XyHrXftI0rQ+z1gsOj2scAUAvLjxsfVjuaM+kFtgHJvwjmlzbaqy/twkHkJW3A9s7VESyQGKeHvlPQtT3q72l3O0iBcnc7mg8mmxOC7RpGvmR/mkLOdVF4TDRpm14E6VnWUhLVO7I/8ASU0OmntMuJoFikJ/8tAp+Y/PnTrPop7svCVPlgkUA1KyYEJcxLwkbBufyNYjyK7Hpm+jS2hSv7Y3siwxzCQAeAkkn2yeVNGgdl9Q0VlvNXkuu6eNe44Gyis2Bhw22QelULHSY7fVIZgwERcZL793vz9a6xq740mMtHFd2b8AZWUAtk9APXH41rkcqUEoR8MC45EDX5LW0mjs51mDy8PE8R+IDpknw7+W1epbxLp1xNHe+HYKpHEOL1znodvaqXaHQNRluZofAFtwCGDcTIh6EA5p+0jSLTT9K/VszrJ9JXKgJws4PM78vYUKzkxqjF58hIuT8nIrDTZ+0PaBrIyBUV2IZiQEHP3wPzp0n7ITaREdSsLqJoGHA5kOGUHkVbnvjpRjsRodvHrF9qMKcTheAI52x5n7h+NGoLG3vmEshaWFkKtCM44z1+W9D5PPcppRf1MwhhtspQaG1z2eMF5fhZVRSDse6PT8Olcb1o3Bu54jKXWORkD5O4BIBx613ZbS3ttOezbwJxBOI7MxA+LPnXOe3tnDKyRQvFB3EeAY1GXJ/iP4/Oq/8+/7uLDK5xi0c0Kk8WelS2UhSVfQ17AvHJIpHJTsfOsEeDkV32/QKH2XYa7ArFfji4AeQdzgKc/2z+FGlWazmDWwkxJgqTISJR/3Lgn2GKo67prQScajK8iKE2lzNaIY0nKBPg2GPb8qu5Tj9oidXWf1fkMXEazfVyF4cnCniLKM+/5/PNVZdMkiO7CUDJHjxmremXqagrRTQmOZQxIhfxH/AInpv+Fe2siSRyNb3CtEpPGk690dtue6/cx/rQl8Vn+w3+avx4F2d5IZeEK5DHY5wM+vlUHeuk6rGQXbDEZyKeYNPhvoxjizjb7Lj14h0+/8qGan2SlyZI4u9QDIki8DqPUDy9M/KrVC9F/kyxtCVq1yZblySOEeWw9sUR7H6GNZvD3ysbeMjj3+M/w1Hd9nbmNWe2JlwfEsgwR6Z5f0roXYuxjsdMghDIHIzIc75J3qXS+KvQOD7y8jRapBZKq5VZQABjkvsKkllmkbMkrEDpkYPyqrIqG4EgVWcbZHlUnHsRz35mvLcjkSsfk69VUYrLNZGkXh7nhx9vaop7leJYnzvuCVJGR61uT1IOTuMVDkkHiANAjheQuP0RS3F13gihUcOcl5D+VbTZuYeCRVYeordOMuQccGOWd69wFXhJ3xRO3gxj9ijqH7FMFKtwMcrnpV+17SSW2kS2En1kDEGFsbxHOSPb06HPnUPadQ0TMOlKNlfOWMRbhbfhJ+yw5H/fKuvTBXV/YRt1I6Rpei6t+sDqN+wtZFUyLFKBmQZ34seXPFHriTu5O+PcyLHmWPh3A2XOD0HpQu20qWTRra5S7kezlRJIw23c5x4fXc/hTZHDaWdmrSR97wqQoC7k45eW9cu+f3x+iesinca3cWcLTWgVVmLcEcIB7sHJJOeW/9ataTqmm20VvJHcPh/A6KnMjoMb/5qnb6pp2kmS8u0ePvT+5l8JjyeWMYON+XPpRaVtLtLOW7UJIMl0aMjYE/Z/GpKGVhr/pOxtqeoWVrB3kzlg/JHz8R5VyTtrqMkmoSt3bxsTw+Idfemae/1ftFxxafbK/dPgYZcYx0zjeg/bPSXtY1a7lIu5Iw0sL4xnPT/elP8KuFU0m9gpidpyGRp2OciM/fU8Nu9xcxwQqXkkZY0UdWY4A+8iqkn1B4Y1ZTxDJzXTf0LdnX1TXn1u5i/ZbFsR8Q2aUjbHsN/mK7vXs9Alb8cQ3qmnLPGwxuaRdV0xoXbC7Guo8PFsaG6hpaTIcKM021kRjLBzewaeK+iTTYR30p+sGM+Lz9BVuS1ljt3JLsZnPIYXPPHvV+/wBHeGQvGpGxBwcbHnVXT++nuBaTM6wpugZsZ9/WuTyaZQl2R1uNcrFhsE3sdxZXYiEjROhHF3bkcwDvj3rJe1Ws6Y6rBdCWLnwzoGH37EfI1moXFu80ogbiKscknc/P5UPuoYpomzIwkA3XAIAHPrufT0olLeS7opoO6d26jvbmGLUtKjzIeEtA54fTwnf5cePQ04R6bZ30Cz2yywEjI8/mR/TFcZhcWt5DJniWKUHOOYBruGkODaNwN7cPkeX4VXP5EqYKSQvRVGcmmV7dbyGQRrMkqDORnDAedXEl41VlYMGGQRWsiRSH92p4eWa04+BhzJrg3X12LKjhnQrrnB/yyjaR5uJeBsLnfbnUhdcg8j5GvACzDxACo5Y2bmxXHXOKUzkYJxIux6YySa1mYc8YrQqBFjiI2qlNMIoiGlLY+03OtRWSZBPaOQfR3rnnHiaTcgc9qaO0+ocX1a4G3nSjEjSF1GSz7DavQcCvpXlnO5Etn0F2QuW/8DWXgDu8LHBO5OTyH+8qj0FLhbq7hvmeS1hIKlhnBpWIeG30t4bgRm0hVUIOeFxnJ/HFF7bU457e6kkkjjlccDvnHH/MAOlcXkVPtJrw2XBrGA5qU9pqcLxQiF2gcF1eMfB1xkbjekeLS1m1b6J3clvp7S94yxzELwZ5FTy25YxRPXb6F7KF7SVYUiTBlMp4iueX824pP1G5u5uJXnWNJcFgr/Fgcz/amOLCeNMy2Oui2q9n7yZUmi4XYtGoGeH0yTvjbakHtdqt1d3DLqVyk8iHhBjXA50MfWrsWYiimZDxHiYnLMvQZ8sVBplhqHaTU007SoHuJ5TsCfDGP4mboBXS4/DcZub3kFKaS2bdntEve0/aCHTdPG8mSWblEn2mPoPxJFfUnZzRrTs/o1tpdiuIYFxxHm7cyx9SaD9gux1l2Q0vuIPrbubBubk85COg8lHQU0nYV14xwITnk57XorK9FEMEE9nHMpBUb0ua52YF7bOikxs3Jl9OWabVqVQp2Iqmk9MtNraOBarpd1p9x3N5GY2PwuPheh8qP8Ls2AeRr6E1LQ7PU4DDcRK6kdVrnuv/AKPbm3Dvp571B8MTtufQMf6H76E6sDCvytnOhEpPiAx610XsNfrdWi20rZltx3ZGfiX7J+7w/IHrSVe2FzYyNHcwSRsNsOuKis9QuNNu47u0crLGdvJh1B8waX5FXzQ6MLXPo+yOuRqISY4+pyDnORUpx1HLn60D03X7TVLbv7M8LoB3sTfFGfzHrVv6fFw548ZHn1rzV3HshLqzqwsi1kI5Ck589q0aTn/CedDP1ksi8QYYqCbUlQbvQVVIJ2SCktyAOEHAoBq2oqsZ4mqhqGtqq4UnPvSvf373LNuQK6PG4cm8yF7LV6NNRujczE8WwNFOytlG95bzXYIjaThQHq39qradpDPGt7qI7iyzhSR4p2/hRevqeQ61JeXBeQMo7tEwsaLyQeX+a7XTEcIQnPLGi5mtr2NpLVuGVSQyk74odfa4rq0ESdyqLjOeZ6/jQizuXW8Vk8TE7ipWlhCFbiEd5nYjrmkvxussPZfyEVxPM8SAzMSwOxP5UNubmeQYklzgdaYdK7I67rWFsLAxQNnFzcHu0Ue/M/8AEHnXS+yX6J9I0zhuNT/6jcDcCVcRqfROvzp6qn+gU7sHNOx3YXWO1sivGjWmn5w13KuzD+QfaP4V3/sl2W0vsrp4tdKhwT+8nfeSU+bH8hsKLQxKiBUVVUbBVGAParCim4xURSdjkYNtzUdzMkMbySOqIq5ZmOAoHM1re3MNpA89xKsUMYy7scAVy3tD2in7QuYoA8GmqdlfZpf5mHl5D+tZssUUEqpdjDVe1gr2iAjBUsZqKtgaiIXYmqwArLwsMg1QibFWY3rRRV1HQ7S9iKSRJICN1dQRSHrf6NLScs9nLNaMeg+sj+4+IffXT42FS4RhuoNU0mWpNHAJuwuv6bN31g8U5Tl3EnC33GoZLjV7b6vVNMu48c5o4SR8+n3Gu/TWkUg8SKfXG9D5tJjY5ieWM+hz/WhTohPygkbpI4UuqBgViu4vRXPCfxrRxezjKywEf/Mv967a+gd4CJhbzj/3YAc1WbsdpzNk6PpLf/WQflQVxILwg35Ujihs4t2vNUtIR1AJdh8hUkGo6Lp+9nbyX9yOU94QsSHzEY3P/I/Ly7MvYzTVYMmj6YG6EQLt+FXIOzkcJBitLKP1WJR+VFVWDDvbONQfrDVbxbifvbqURlV4VJCg8gANgKuwdjtdvXPDYNEpb4p3Ciu1Q6XIBgzADyRauQ6ZEDly7/8Aca18Rj5Wcw0T9GrRzCTUtSDjBBhtosk/8j/+TTxo3Y3S7Iq8FjHxryln+sf8eVM0VvFF+7QL7Cp845Cr+OKecGXZJkENqkeDuWA2JPKrCgLWAE1hKjnW8gyRTUWoX9rp9pJdXkyxQxDLOeXt6n0odq2s2mlWb3V3LwRqMAA+Jz/CB1Ncx1bXJteuxdX7CO1jyYbcHZfU+bevTpQrLFFBqqnN/wBF3tHrlx2jm+tLW+mx7x2/VvJn8z6Un9pe0EVnD3UODIBjAPM9Kqdou0ixAxW+Mn4QD+JpJuJnmkaWU8TsdzSyg5PMh6U4wj1ifRwrasrKdOYe1gr2sqIhulSoTXtZVkJ0JqeMnNZWVCEy786mCLjlWVlQh6EXPKvOEeVZWVCGcI8q2wKysqEPRtyqRedZWVCEwrfFZWVRRBNIwBwapSyOxAJ5msrKy/BaOQ65qV1qurym7fIhkeONANlA8vWljX72dEwjYG9ZWUt7OitR0KbuXPE27HrUbV5WUUXkf//Z",
+      "detectedFoods": [
+        {
+          "id": "food_item_1791276743729_0",
+          "name": "Roti",
+          "portion": "1 medium roti",
+          "portionGrams": 40,
+          "calories": 100,
+          "protein": 3,
+          "carbs": 20,
+          "fat": 1,
+          "fiber": 2,
+          "micronutrients": {
+            "vitaminA_mcg": 0,
+            "vitaminC_mg": 0,
+            "calcium_mg": 10,
+            "iron_mg": 1,
+            "potassium_mg": 60
+          },
+          "confidence": 95,
+          "foodCategory": "Grain",
+          "notes": "Whole wheat flatbread"
+        },
+        {
+          "id": "food_item_1791276743729_1",
+          "name": "Dal",
+          "portion": "1 small bowl",
+          "portionGrams": 150,
+          "calories": 120,
+          "protein": 8,
+          "carbs": 18,
+          "fat": 2,
+          "fiber": 5,
+          "micronutrients": {
+            "vitaminA_mcg": 20,
+            "vitaminC_mg": 2,
+            "calcium_mg": 30,
+            "iron_mg": 2,
+            "potassium_mg": 300
+          },
+          "confidence": 95,
+          "foodCategory": "Protein",
+          "notes": "Yellow lentil soup"
+        },
+        {
+          "id": "food_item_1791276743729_2",
+          "name": "Vegetable Sabzi",
+          "portion": "1/2 cup",
+          "portionGrams": 100,
+          "calories": 90,
+          "protein": 2,
+          "carbs": 12,
+          "fat": 4,
+          "fiber": 3,
+          "micronutrients": {
+            "vitaminA_mcg": 150,
+            "vitaminC_mg": 15,
+            "calcium_mg": 20,
+            "iron_mg": 1,
+            "potassium_mg": 250
+          },
+          "confidence": 85,
+          "foodCategory": "Vegetable",
+          "notes": "Mixed vegetable curry"
+        },
+        {
+          "id": "food_item_1791276743729_3",
+          "name": "Turmeric Rice",
+          "portion": "1/2 cup",
+          "portionGrams": 100,
+          "calories": 130,
+          "protein": 2,
+          "carbs": 28,
+          "fat": 1,
+          "fiber": 0,
+          "micronutrients": {
+            "vitaminA_mcg": 0,
+            "vitaminC_mg": 0,
+            "calcium_mg": 5,
+            "iron_mg": 0.5,
+            "potassium_mg": 30
+          },
+          "confidence": 90,
+          "foodCategory": "Grain",
+          "notes": "Yellow colored rice"
+        },
+        {
+          "id": "food_item_1791276743729_4",
+          "name": "Onion and Tomato Salad",
+          "portion": "small side",
+          "portionGrams": 50,
+          "calories": 15,
+          "protein": 0.5,
+          "carbs": 3,
+          "fat": 0,
+          "fiber": 1,
+          "micronutrients": {
+            "vitaminA_mcg": 10,
+            "vitaminC_mg": 8,
+            "calcium_mg": 5,
+            "iron_mg": 0.2,
+            "potassium_mg": 100
+          },
+          "confidence": 90,
+          "foodCategory": "Vegetable",
+          "notes": "Fresh sliced onions and tomatoes"
+        }
+      ],
+      "totalCalories": 455,
+      "totalProtein": 15.5,
+      "totalCarbs": 81,
+      "totalFat": 8,
+      "totalFiber": 11,
+      "totalMicronutrients": {
+        "vitaminA_mcg": 180,
+        "vitaminC_mg": 25,
+        "calcium_mg": 70,
+        "iron_mg": 4.7,
+        "potassium_mg": 740
+      },
+      "averageConfidence": 91,
+      "healthInsights": [
+        "This meal provides a good balance of complex carbohydrates and plant-based protein from lentils.",
+        "The inclusion of fresh onions and tomatoes adds essential vitamins and fiber to the meal.",
+        "Whole wheat roti is a better source of fiber compared to refined flour alternatives."
+      ],
+      "dietaryFlags": [
+        "Vegetarian",
+        "High Fiber",
+        "Plant-Based"
+      ],
+      "notes": "",
+      "createdAt": "2026-10-06T08:52:34.185Z"
+    },
+    {
+      "id": "meal_1791275611301_gibx68",
+      "userId": "usr_g_1791274698433_4ur2zw",
+      "mealTitle": "Indian Thali with Roti, Dal, Rice, and Vegetable Sabzi",
+      "mealType": "lunch",
+      "date": "2026-10-06T08:33:31.297Z",
+      "image": "data:image/jpeg;base64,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",
+      "detectedFoods": [
+        {
+          "id": "food_item_1791275607295_0",
+          "name": "Roti",
+          "portion": "1 medium roti",
+          "portionGrams": 40,
+          "calories": 100,
+          "protein": 3,
+          "carbs": 20,
+          "fat": 1,
+          "fiber": 2,
+          "micronutrients": {
+            "vitaminA_mcg": 0,
+            "vitaminC_mg": 0,
+            "calcium_mg": 10,
+            "iron_mg": 1,
+            "potassium_mg": 60
+          },
+          "confidence": 95,
+          "foodCategory": "Grain",
+          "notes": "Whole wheat flatbread"
+        },
+        {
+          "id": "food_item_1791275607295_1",
+          "name": "Dal",
+          "portion": "1 small bowl",
+          "portionGrams": 150,
+          "calories": 120,
+          "protein": 8,
+          "carbs": 18,
+          "fat": 2,
+          "fiber": 5,
+          "micronutrients": {
+            "vitaminA_mcg": 20,
+            "vitaminC_mg": 2,
+            "calcium_mg": 30,
+            "iron_mg": 2,
+            "potassium_mg": 300
+          },
+          "confidence": 98,
+          "foodCategory": "Protein",
+          "notes": "Yellow lentil soup"
+        },
+        {
+          "id": "food_item_1791275607295_2",
+          "name": "Vegetable Sabzi",
+          "portion": "1/2 cup",
+          "portionGrams": 100,
+          "calories": 90,
+          "protein": 2,
+          "carbs": 12,
+          "fat": 4,
+          "fiber": 3,
+          "micronutrients": {
+            "vitaminA_mcg": 150,
+            "vitaminC_mg": 15,
+            "calcium_mg": 20,
+            "iron_mg": 0.8,
+            "potassium_mg": 250
+          },
+          "confidence": 90,
+          "foodCategory": "Vegetable",
+          "notes": "Mixed vegetable curry"
+        },
+        {
+          "id": "food_item_1791275607295_3",
+          "name": "Turmeric Rice",
+          "portion": "1/2 cup",
+          "portionGrams": 100,
+          "calories": 130,
+          "protein": 2,
+          "carbs": 28,
+          "fat": 0.5,
+          "fiber": 0.5,
+          "micronutrients": {
+            "vitaminA_mcg": 0,
+            "vitaminC_mg": 0,
+            "calcium_mg": 5,
+            "iron_mg": 0.5,
+            "potassium_mg": 30
+          },
+          "confidence": 92,
+          "foodCategory": "Grain",
+          "notes": "Yellow rice seasoned with turmeric"
+        },
+        {
+          "id": "food_item_1791275607295_4",
+          "name": "Fresh Salad",
+          "portion": "small side",
+          "portionGrams": 50,
+          "calories": 15,
+          "protein": 0.5,
+          "carbs": 3,
+          "fat": 0,
+          "fiber": 1,
+          "micronutrients": {
+            "vitaminA_mcg": 10,
+            "vitaminC_mg": 8,
+            "calcium_mg": 10,
+            "iron_mg": 0.2,
+            "potassium_mg": 100
+          },
+          "confidence": 90,
+          "foodCategory": "Vegetable",
+          "notes": "Sliced onions and tomatoes"
+        }
+      ],
+      "totalCalories": 455,
+      "totalProtein": 15.5,
+      "totalCarbs": 81,
+      "totalFat": 7.5,
+      "totalFiber": 11.5,
+      "totalMicronutrients": {
+        "vitaminA_mcg": 180,
+        "vitaminC_mg": 25,
+        "calcium_mg": 75,
+        "iron_mg": 4.5,
+        "potassium_mg": 740
+      },
+      "averageConfidence": 93,
+      "healthInsights": [
+        "This meal provides a balanced combination of complex carbohydrates, plant-based protein, and essential vitamins.",
+        "The inclusion of lentils (dal) and vegetables makes this a fiber-rich meal, which supports digestive health.",
+        "Turmeric in the rice offers anti-inflammatory benefits, though portion control is recommended for rice to manage glycemic impact."
+      ],
+      "dietaryFlags": [
+        "Vegetarian",
+        "High Fiber",
+        "Plant-Based"
+      ],
+      "notes": "",
+      "createdAt": "2026-10-06T08:33:31.301Z"
+    },
+    {
+      "id": "meal_1791183561745_3zusvz",
+      "userId": "usr_g_1791183509270_qh8b8f",
+      "mealTitle": "Roasted Chicken with Root Vegetables, Broccoli, and Peas",
+      "mealType": "lunch",
+      "date": "2026-10-05T06:59:21.740Z",
+      "image": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5OjcBCgoKDQwNGg8PGjclHyU3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3N//AABEIAJQAlAMBIgACEQEDEQH/xAAbAAABBQEBAAAAAAAAAAAAAAAGAAECBAUHA//EAD4QAAIBAgQDBQQJBAEDBQAAAAECAwQRAAUSIRMxQQYiMlFhFEJxgSMzUmKRocHR8BVDseEkB2RyU2OCg/H/xAAaAQACAwEBAAAAAAAAAAAAAAAABQIDBAEG/8QAKREAAgICAgIBAwQDAQAAAAAAAQIAEQMhBBITMUEFIlEyYXGRI4GhFP/aAAwDAQACEQMRAD8A7IQpVVc2iHgbzw5LFg7i0w8K+f8AN8IkAKzjVGfCv2cIhgQjtqlPhf7OCEQJDFkF5T4l8sIWCsqEmI+NvLCsSSqG0g3Z/PC2YMyC0a+JftYIREKVCvtCPC3nhElmDSACUeBehx5yTRxDVIbofDH5YzZ6yee4QEDoTzxy50C5pyzpATK7qsp2IJ2xRfN6aIMsQdw3PbFB4CQXlbYblmPLDUiU9TfgSK+nnbYj5HEDkAbqTuT8Zq/iWXzq8YjWmJUebb4Zs8dmVmpt15Wf/WF7IOfPEZKZUUs1lA5k9MSsVZlZ1PdM9iMut4ZEY7eYxZgzGkk7kcwGvxB9iPhgQq8+ymCnEhmLOxtwRbX13Ivy2/PDUub5VWlRDUBNVrcUaLk72F+oFj8xiIyKfRkewh2wXToY2h5hh1OExJtxO6V+rt7382wLxTVNMo4TkxnexN1Ixr0Oaxz9ypGiTkhPIYsnbmjdteoD6e3g9MIbatG4b62/u+eELltIP0v/AKnphDe+k6Qn1n3vPBOxADRo/sfb63wjvp4mwX6v7382wwI06/7P2Ot8Oe7bWNWr6v7uCEZlRzeoYo/kMLCZkjOmdeI/2hhYIR1JBLILyN4kPu4QsFKoxMR8T+WEAWJVDaQeJvPCurAugtEPGvnghEbFVVzaMeFvtYrVNUVNwPpV2sOmHqJtI0puD4V+zjOqqylobe0yWkI1BBa5HU4hkyLjXsxoSSIXNAXI1k8dPBJWVj6Y0F2OB6l7QtUO1TA6BQdoGOwX19fXGN2q7TwzVywqePQcMCRbC2+/z6YrTRZRRRQT0yyiAgcQoxAKnrz6YR83mOzAJofH7z0XE+nKuO8g2ZtVvaqKrrPZ7mKK44dvC/rfrv8AhihNm0tBmio3ESKSPSSqnvqSLkYxe0eZUMccZpUH0R1Qsvunb5W9MWcvzaZ4oYauVWmljLBNPeX188Lm7ufM1xgnGxqgCrr8TomRVUL0tXLGw4SkBWG1tvLpgRz7tNKFENS+uIy+JVsbD4Yre2Twr7LNLLFDJ3zMGtqI904GM64NfSU1cJ5DG9+LGALhuguL8/Xf08tWPI2TGqXQH/bnmfqSDDkM86qtkqUnZEYlCWVk7wsb2F99ufzxRizaLhxw1STONAICsTt68t8Rq6p46mMT06QU+oBDEClr9LdD6/pjUhVqmSFIJKWUKxHO72B2JG24Ft+W/wAMbegVdiKBfuppZVnVeIYaaKrWFUYCNQ4fUTbYnkduQP6be2d5pmFDXvWceVo3e8SiQiIdLNva1tx++B+SikqcwpBls0iNUbrpJuN+Y+GNvN8rnoxDFWRNYm+te8j3BuLHw2weXIGDA6mnGjEWBc6JkGdmpoKaSTX7NOoYXIuvwPlgmV1lVWJsB9WQfFgO7LU0v9Bp4qql9nKXVVHIre6n88bFHMaOQRy7xHl90+eGmPKGGjO0ZtXbXqI+l/8AT6WwluL6DqLfWfd/m+EO9ZQ15SLhxythDe4jOkp9Z97+b4tnI6NIi2p1EifaPnhsOqySC9OwRPI4bBCIgFQrnTGPC3niEshVeJINMg8KeeJHSFVnGqM+FfLFWcu8h1Nq07XwQngz7lmOOd51nArs5qqYhjJDI0ag8tIwU9oc6paCOanWdfawuyWJ036nboN8czmo09peqopHmq3GuPQev+CMKPqTqwGM/wAx99GwbOQzHzaVqLM5Vrg1nNxYXuMbMmdUS5TQRxqKkhxGVaMlSPI9OXTDtSrXz8btBRtFKgBSMMCCL7nb1B54280yiOsorUNktH9Hp8IPNTb5fnhbkyY7VX9j+o6bIf8AU85dWbUfsRpAsDWGmNQoAvipX9nIKHKnzPjtTVMIAi1HVqttbHhkVfVQRrPWVBNQltSkAAegA29MbNZl9Z2gn48sXDplXaN+d/tEDr0xSnbE9E6ledjjqhQgjXdoKmpp6ZZyjNCwaRhyIHQ+p9MZ8GatHMjeyPIRMCkaEkiPkdvXzwWy9kJYhw5KhtDXaNzCAFt053OBvPsgziGMT09ZG0SCwijJQkeu++GeDxnQ9TznNGXLk7VqPnGuqo5SsLrTvCHKagQpG9h8gPPn6Yq9l6CoraqI0sVQtPICOOIyw9QPLlY+uCfLsgeKpo462saSaSAsYli12C22Jv1BP4bY2aerkyWpippVtAEUCKn0hQLm97jrfFr5AidBM/H4pJPaXcqcxuS8CNFQ/RIjIFIUjpfflbY/pjcrM3y+SFOI95TcInM3/bAfn0U0dQ1Xl7JCmyxKw2YWG1uu+r4YnkeSTZjnMFZmFTwNFhGi2G/XzvhWSe5N+44ZMZUMfiFlPmJSER8lA3A6nFimkFVAx4gbcsFuCQMUP6FLJWVfFqGMCDUoAs1rcj+eMqkWWg4XFYAKo4M0YuoGO4sjcZg5F1MzY0yKQDuHWU1PEVqWVrad1N+mNE962vu6fB9/+frgcSZC6zQurabEhSNr9DggikV4o3fvavB9049OjBhYilhRqSZVc6pmMb/ZGFhOyRnTUDW/nhYnIxpHMSPKou58SHkuBntbnX9DyWSohUvLdUXSN1BNi3XcAk43q5wAqf3C13Pnbf8AbAL26Qz0W6l0B7yjqOWIv+kyaV2FwQXVWVDvQtLWI6NIuqQDU97k8uW9978/jgdgrmou0dHPJdAZLSECwJa9xt032OLtO8NBVR1MM0cDBDqdwTxB1Vh6/hjLk4OY1ryPssh+jSA3KtfY/wCPhhc1N2v0Y8Q9VFfEIe02eQQ0ZNLLEZ1dtUbXOpW3PzuBjV7CVOZ53SLTSPBTGx4chPiG9+7e9xgaosiaPLJ6iopI2q3l0RGY62B29bDBdkYkieonfhe2SqNIjX6vckgNz3xgdOOidW3NPlyZDa6l+Xs/lGXVbXepqasHXraQhS3oFI33xtK81Hl1RWSyMQiHRFa7AW228zihBGAkj1VQGkB1apVub/EHp648c2zOlrFf2UMWW5d22QWO4PXzxSpGQ37lGUGqP9y9XZlTZvTQpTymJXBBQ95mW29uvmPljCz+nhnrIEhgqUYOLqu5JC9R0BsOvTFbLcxWmzGpk9oc1EkSlGRdICm5AuPPf88EuSssqe1VVlbvBUtzv1/PFzfrr8ynGp8d/iU5KuLLaZqpG1RLCDq2YBrXIJ6kHkNhvbAnltNXdpa6UuAkV7ltfgv5+ZwW9o4I67ImiaJaSR1dbIwII3sfgdvywH9k87hoaapiqysc+sWXe7bW2GBxQPXZE6lw0yjszlVFZp5patydy8ht8rf45Y26rKaV1SbLm4cynugnb1wKpnclVA81BTSyxI2liRpKn/x54kJ84aCYs4SRFLIr7C9trn088ZsjMB9wnAjE32qaVTn0dHmgpppxHIY14m4A+AxCgqZM2vlUD8OniB4s6HvEEmyj5WucaXZQQ1lEhrIonqCNTMVF9+ePTtCkNFQTtStT0tU6MsMygKQ1rgflyx3CAB3vU4WAbpW5OKhhy/hU8KAAqRt6dcbOUStwmjtqsd/QYDsjnqYkWpr66mqNQsW4oFh5Dpf54J8mrKeed/ZplcDZgOY/m+HPCyoQQP6mHlYnB7Hc2VZ4xphTiJ9rCw6B2W9MwVPI4WGMxyjXn6WJLd1UazefLAZ21qxR0LgMiuykln5KvU+p6AdcGlWDx4jtwzG2j0Fxjk3b2epq+0nso2ggW/DcWV9hzP8A8rD1J8sU8hiqamjiYxkygGDFLBTT8eoMNSYoyuqPjBb3F9xcH8MaMmW5LDB7QtTLl9VKrBTdbvbmtvl/jFSoLSxylcuLVKqFkMkpHBP/AI2vy9cZWcQzwUumqhdZSNMYa5Zzt18v84XKC52Y7dVVdCEWR1vs9BCXDOsjPHaTfcnmP3xuZXWxSOkkULK/eVWZDdLg9PWwxiZLDTiGjjDl2UICegFvL54JYYBFmj67qXC2Dgb25enn+OFnK6o5Mt47A46k83koRlskktMjTgEkv3hf4dB6YDfaXmppooYkdi3fS2hVW/IDp54Le0KhKWSNY+9IlyOn+rYE6ZxFGWkcM5QBtZuD6/A3xPjMSpJG5lzA2tHU8hXJFO1Uys7qqxlSQNCeX5fljYmzKanq1eOVlpSFFjexY/LnvjFqqikE7JHGs72A+iN/z6YLsjyePMZI/wCpStIvCB4JOwPy52t1xoyuoALSGLG6lmB1IUObS1i10skeuNIVWnRl0gNfe5PMG3yH4YEzFR/1d6aL6SYIQCGsAfK1t/x+WOuvkuTGnWJIAHH1bAMu/MbjAhDR0WW5g0dTSp3m+hlmUMG+78cVZMvjB18fE4mzdyS1kOWM1fT6kBOiencgcUD3lH88sbrzU9bRmqpmiakEVxpbflyt+mKE1RlvtHs9S6CmYaiETaw6bef6Yrmgys0gnpllhdRqNn0qT8AbH54pbJ2XerkvH8ynlmbS5SgEshXgjS58xYEE4sVfa9czaNaSJ5FYi50Eljv0H+cY/aWMPVQvGNCyhQ+r3gPPG/lYpKLLO4qDcMG5WxA4kH5gX3dblPMczzKKJUbL5gjG2t12H64Lux2WyZdd5mBmlI1ACwFr7AfM4yKGqk7SViWJNFA2p36ORyA88GFKP+Qvphx9O46geSqmLlZyR0B/majKsh1SOYjy04WExjU2qRqk8xhYazBKtao4kMpPNijL9m4v+mOa/wDUPLJGn9shjJYoY5NOxKnpfHT6qMywOqC8yWZvUgg4yMypkqYgwsykXBxFlDijOq7I3YThrVElNR8MzSqVN1crqYeVt9/njPkeplQPBxJFvpE0xLb+g30j98F/b+ljpeCqoLMxuBt6c+lrnGDmC1dHVU8DRClVUVlaO9nHPUSdzfy54wui42qOMOR8yW3qP2Vq+HTyIWbiU7X3NyVP6bNg1rakSww1HEJCjTpBvb1xy8VFTFO9VRyLJoQlrrpDLffb9fhghyqpzyoo/aRQqkBtoVmN2v5bbfPGTl8byHsDqd4+XxnqR6m7X5l7XFwiyqFW2tt7jyOBuWMySRLSSDSos17EH0IPTbFPN6vNJ4ZEioGUBbO2vWQv4DFjJGNRl9NMX0OG0MCdjbFa4Gwp3Bmls6ZG6VqFvZ6gooBGr8tdmYjV+fXHlS1zw9oTFKzvGTawQ6U3G9twdib7bc7YnSViy91SUI2t0xRzh+FCpuyDWCACdjyBA9PLa+MmDJeb7xcY48YKUPRh5JWU8EnDgkjcDvO6oVBB8xyv64hmNLQ5iyJXRAx20bHnt+wOBOKSIni5bPEkTG80kgBjBG+2vvKxv4QcaBzN0WKVwsgCt30OkBdrtf8Am1vPE+Qjd+wmP/zCtQRzXsu2VZsIVqJuA9zFMjWLA8h6H/I3xeSSTLkiUOSCbsZDrsB5XwbZhlsec5WI6U6o9nhkfYx/652t5nHN55KmXO5MozJkpOE1lB5m1rEm24PwxaC2YWfj3MWTMuFfum9mXDrWSQTBSxESCUadJ53v1xTzTKq+eSKkir+MrKG4csgiUje6nz5bHHjmLZnmhqafgU0lNRvxOLE1i9tth0G/54hCaHtBVIKMyU06QqCUJ75G1rHkbj5WxNVI2DEvK5YZv8R1OjdiqKrpctZqskFyAqg3CqBYfwYKqMEzggcsCPYnM5qmNqJ4ZEjpUKOZCb6weVum18GlAjd9l5Ad74YbcQg4hQqVobEth2jGmJOKv2sLDoJCL0ptH64WNMnGtqAS+lV5PfxYoaPrISpUr3kB6qf25fLF86dI4n1X9vzx5VSvdWIvOnhA95eowQnLv+o9IwjiqRcorFZAvOx6/wCf9YDs3qxnOTxVJQxNly2VGclXAAG7bWP+cdk7S5VHmdC6jdZF2Prjj2Z9kqqmnERYpAXGrTsCB/8Am2MmfD2YOPibuLyAqnG0py1FRm2U0phphFTwgidwviFrc8HdJFVZPkftNGWqozaVQALLtvfffpgOraqQ0EcEGlKdWF4UG7KMa+X5nPQQQ1FO5fRqiMLE6eXl1uLYWOey69TcRV/mW4K6lzRWlZRx3FzpbTY6QN/T0HlgVYQ5dXS0zFlpajcattDcgbeuN6DKIdRquAsfFJZ4UcEjfe3QCx+O2BLPqqSrrZaH2YworDUDu0ltxY+W98GFezEA6hkIC3W5sUcrqWjYnuNpZl3v648s4q2NIrLYws4s5FuVtrefLFSiaWF4qfMiE1d2JtW7fdON4UIlo5KYxDvmwLC4BI8v3wHGqPZmrDyGqpkZNIlbVTxhIpJFN0NWWe24BYC1jy5Ngjy72gVctLXSJJCSEjlC7M1rjbbb9sCUuV1tNUiNNYjBAZYrqW+NuQGCfKaIPRezvIDVMgKya91juDb0vbByaIsHU0pl+0hp0SihgSNIZp3adVUOpQKG2uLbC9tXw545r22eKuzgUjvwVBUpV6Nx9245kDYjoMFlf2lbLsvjhkKLbSIQTqYm/wCWA6ozimpxXUObcKohMjHWZBrXUb3UA+e+2OLdggfE81z8oCdLskzFp4Zsvq5JDWJV06TXOxuV23Ppv+WNaSGsrKpMyyKnFNAxVdUB9833ANrixG42xoZDKe0lNBQ1FHpjtdJOGFuB0DDncdPjgk7N9mKqmr45KuW8NPcRICbH440JiyZDdfsYpCXCTs7RPR5XBFKdU2kcRyNycEkCfRLq7hG//litSxKSXcHQvP8ATF027vF/+q35fphsqhRQmpRQqLSJO+z8In3b4bCfh3/5QvJ6eWFjslHuR3guotzj+zhAW7gbWG/uX8OENWr6P633yeWGGnQeH9T74PPBCVZR7OxBH/Hc7t5N5/DAd26i4VBLZbm2xwdkKUHEF4fcAxjZxlQnp2p5l1RMDpAFzGP1H+McYWCJ0GiDOHVmj2AiIMrKCAb3IJ35Y3+wGcUsUP8AS8xggkZO8rSKAxuPPri/mXYCJFeUTOwIuuk7EYFxlVPLUyUlS5pqhABHJewIHn+OFr8dkT3GSchcj/zDXNpaamp2lG3etEgW9h8xbngNoI1zSaJljVeCO4L8/In9selLkkkMiyuqVARWvK81wQQRcDEOzMy0eYNHNpMii2kjY25fPC9cXRSUNmbvJoKfUrZpkc7RM2gPckASN3jY2uP2x5ZfUZxl6lIFFRCB9W4vYbbA8xgizGmjzaVYJKiWlqYG7l7sHHQC3Xlz254dImoadhVVPGYqQqRx6dN/P1IuNsWDMFUBpA42aU8u7S0khU1dPNDJfS12GjcdTzt8seNdnuqJv6KNM0rBGmvpFvLfn8bW8umPHMezlRNNHUyQvonOrhqpIA6dPLzxTagkgSejnJgaIa49IPeI3AJv8eQ540nGFANVE/J5bqSqz1bKayipVjrFYU9TIHkMZOwuN7Ec9hvfFmmyWqSuaaijlqY5LaZXiI+XL/WPfKK6eloaoUsTyM0H0krkNY3GlhttYE7ftjoXYWSety+SSohZIgQItbFmbbc3N8SxIXYBr3cXIO53MPsr2fzOCthSZ3jpIX16Q9w1uW1ttsdFjjLNpTmRtvh0i0+EW8zbli5HEsYAbdibo3mfXDDHiXGKUTSq1HjUIoIFyP7fU+uJA6Ry16uf/t4Xe1/9xbn0thLffh7H+7f9PzxZJRwxjGkRma3vWw2HTiW/420frhYIRufdvp0+/wDawr6u/bTb+39rCOnT9J9V7mE19Y4n13ueX854IReGzEar+59nCtbuk6iff+zhwCW7n11u/fywy20nh7Re/fBCVp6NJbqCEPViO6/+/UYDc/7GwV7am+gcHZjt+DfvbB02nQOJ9R7luf8AOeHYHUBL9b7mAi50GpzeD/pyNhNUyFCPtkj0xh532NkpW/4qFWX0546/wBqtGNE3NghsPw5YhJTiZTukiL4i68vwxHotVU73a7ucUK5u2mOehWV1e+u5F/jgiybJK6unjkr444olNxFHexPrfHQTlsAXicGIKfeBO/yx7CmMRUBEUt4Rq5/liheJhDdusuPKyletzPioUCrdBsOVsZ8/ZXL6it9qkgBk/wA/LBH7PIWKhlEg921/zw4p1Pe1M4Xx3NrfhjTQmapkQ5RQwI0aQoNXiVV3Pxxo0tII49IUQovJRzb4YtARqgsoFP0tzviZ5rxOf9r/AH+WCAEitkUMq7cuF+uHtbY94tyP2MLvatiPaP0whuW4fxlGCdit7mrfnxf0vheL7mnn9/DWTR/29/nfDn3eJy/tYIRW17iTg/d5YWGfh3/5JPE9PLCwQk496mRTuByGIRkmmkYm7DkfLlhYWCEUhIpkYeInc4lLtURKNgeY88LCwQjpvVOhHdA2H4Y84t6eRiSSOR8tsPhYIRnJ9lVx4ief44nJtNEBsDzHnhYWCEdBerZD4QOXTpiEW8UxO5W9vTCwsEIzEikVwe8Tz64nLs8IGwbnbrhYWCEcAe1lfdty6YjEbrPffSNr9OeGwsEIiT7Lq96/Prh5duDbbVa9uuFhYISRA9r0+7bl0w0W7T3308vTnhsLBCTpAHiu4DG/M74WFhYIT//Z",
+      "detectedFoods": [
+        {
+          "id": "food_item_1791183545520_0",
+          "name": "Roasted Chicken",
+          "portion": "1/2 chicken breast and thigh portion",
+          "portionGrams": 180,
+          "calories": 320,
+          "protein": 45,
+          "carbs": 0,
+          "fat": 14,
+          "fiber": 0,
+          "micronutrients": {
+            "vitaminA_mcg": 20,
+            "vitaminC_mg": 0,
+            "calcium_mg": 25,
+            "iron_mg": 2.2,
+            "potassium_mg": 450
+          },
+          "confidence": 98,
+          "foodCategory": "Protein",
+          "notes": "Golden-brown roasted skin, appears to be oven-roasted."
+        },
+        {
+          "id": "food_item_1791183545520_1",
+          "name": "Roasted Potatoes",
+          "portion": "1 cup",
+          "portionGrams": 150,
+          "calories": 180,
+          "protein": 3,
+          "carbs": 35,
+          "fat": 4,
+          "fiber": 3,
+          "micronutrients": {
+            "vitaminA_mcg": 5,
+            "vitaminC_mg": 25,
+            "calcium_mg": 15,
+            "iron_mg": 1.2,
+            "potassium_mg": 600
+          },
+          "confidence": 95,
+          "foodCategory": "Grain",
+          "notes": "Diced and roasted until golden."
+        },
+        {
+          "id": "food_item_1791183545520_2",
+          "name": "Diced Sweet Potatoes",
+          "portion": "1/2 cup",
+          "portionGrams": 100,
+          "calories": 90,
+          "protein": 1,
+          "carbs": 21,
+          "fat": 0.2,
+          "fiber": 3,
+          "micronutrients": {
+            "vitaminA_mcg": 960,
+            "vitaminC_mg": 12,
+            "calcium_mg": 30,
+            "iron_mg": 0.6,
+            "potassium_mg": 330
+          },
+          "confidence": 90,
+          "foodCategory": "Vegetable",
+          "notes": "Bright orange diced sweet potatoes."
+        },
+        {
+          "id": "food_item_1791183545520_3",
+          "name": "Roasted Mushrooms",
+          "portion": "5 whole mushrooms",
+          "portionGrams": 80,
+          "calories": 30,
+          "protein": 2,
+          "carbs": 4,
+          "fat": 1,
+          "fiber": 1,
+          "micronutrients": {
+            "vitaminA_mcg": 0,
+            "vitaminC_mg": 2,
+            "calcium_mg": 5,
+            "iron_mg": 0.5,
+            "potassium_mg": 300
+          },
+          "confidence": 92,
+          "foodCategory": "Vegetable",
+          "notes": "Browned, likely roasted with herbs."
+        },
+        {
+          "id": "food_item_1791183545520_4",
+          "name": "Steamed Broccoli",
+          "portion": "1/2 cup",
+          "portionGrams": 60,
+          "calories": 20,
+          "protein": 2,
+          "carbs": 4,
+          "fat": 0,
+          "fiber": 2,
+          "micronutrients": {
+            "vitaminA_mcg": 180,
+            "vitaminC_mg": 50,
+            "calcium_mg": 30,
+            "iron_mg": 0.5,
+            "potassium_mg": 180
+          },
+          "confidence": 95,
+          "foodCategory": "Vegetable",
+          "notes": "Chopped florets."
+        },
+        {
+          "id": "food_item_1791183545520_5",
+          "name": "Green Peas",
+          "portion": "1/2 cup",
+          "portionGrams": 80,
+          "calories": 60,
+          "protein": 4,
+          "carbs": 11,
+          "fat": 0.3,
+          "fiber": 4,
+          "micronutrients": {
+            "vitaminA_mcg": 60,
+            "vitaminC_mg": 10,
+            "calcium_mg": 20,
+            "iron_mg": 1.2,
+            "potassium_mg": 200
+          },
+          "confidence": 98,
+          "foodCategory": "Vegetable",
+          "notes": "Bright green garden peas."
+        }
+      ],
+      "totalCalories": 700,
+      "totalProtein": 57,
+      "totalCarbs": 75,
+      "totalFat": 19.5,
+      "totalFiber": 13,
+      "totalMicronutrients": {
+        "vitaminA_mcg": 1225,
+        "vitaminC_mg": 99,
+        "calcium_mg": 125,
+        "iron_mg": 6.2,
+        "potassium_mg": 2060
+      },
+      "averageConfidence": 95,
+      "healthInsights": [
+        "This meal is well-balanced, providing a good source of lean protein, complex carbohydrates, and a variety of fiber-rich vegetables.",
+        "The inclusion of sweet potatoes and broccoli significantly boosts the intake of Vitamin A and Vitamin C, supporting immune health.",
+        "Roasted preparation methods are generally healthier than deep-frying, though portion control of added oils is recommended."
+      ],
+      "dietaryFlags": [
+        "High Protein",
+        "High Fiber",
+        "Dairy Free",
+        "Gluten Free"
+      ],
+      "notes": "",
+      "createdAt": "2026-10-05T06:59:21.746Z"
+    },
+    {
+      "id": "meal_seed_1",
+      "userId": "usr_demo_101",
+      "mealTitle": "Avocado Toast & Poached Eggs",
+      "mealType": "breakfast",
+      "date": "2026-09-28T08:30:00.000Z",
+      "image": "https://images.unsplash.com/photo-1525351484163-7529414344d8?w=800&auto=format&fit=crop&q=80",
+      "detectedFoods": [
+        {
+          "id": "item_1",
+          "name": "Whole Grain Sourdough Toast",
+          "portion": "2 slices (80g)",
+          "portionGrams": 80,
+          "calories": 190,
+          "protein": 8,
+          "carbs": 36,
+          "fat": 2,
+          "confidence": 94,
+          "foodCategory": "Grain",
+          "notes": "Toasted artisan sourdough"
+        },
+        {
+          "id": "item_2",
+          "name": "Poached Eggs",
+          "portion": "2 large eggs (100g)",
+          "portionGrams": 100,
+          "calories": 144,
+          "protein": 13,
+          "carbs": 1,
+          "fat": 10,
+          "confidence": 96,
+          "foodCategory": "Protein",
+          "notes": "Soft poached"
+        },
+        {
+          "id": "item_3",
+          "name": "Fresh Avocado Mash",
+          "portion": "1/2 medium avocado (75g)",
+          "portionGrams": 75,
+          "calories": 120,
+          "protein": 2,
+          "carbs": 6,
+          "fat": 11,
+          "confidence": 91,
+          "foodCategory": "Fat/Fruit",
+          "notes": "Mashed with lemon & chili flakes"
+        }
+      ],
+      "totalCalories": 454,
+      "totalProtein": 23,
+      "totalCarbs": 43,
+      "totalFat": 23,
+      "averageConfidence": 94,
+      "healthInsights": [
+        "Balanced breakfast rich in monounsaturated healthy fats and complete proteins.",
+        "High satiety index to keep energy stable throughout the morning."
+      ],
+      "dietaryFlags": [
+        "High Protein",
+        "Rich in Fiber",
+        "Heart Healthy"
+      ],
+      "notes": "Morning fuel after 30 min cardio",
+      "createdAt": "2026-09-28T08:30:00.000Z"
+    },
+    {
+      "id": "meal_seed_2",
+      "userId": "usr_demo_101",
+      "mealTitle": "Grilled Herb Chicken Bowl with Quinoa",
+      "mealType": "lunch",
+      "date": "2026-09-28T13:15:00.000Z",
+      "image": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=800&auto=format&fit=crop&q=80",
+      "detectedFoods": [
+        {
+          "id": "item_4",
+          "name": "Grilled Herb Chicken Breast",
+          "portion": "160g",
+          "portionGrams": 160,
+          "calories": 265,
+          "protein": 48,
+          "carbs": 0,
+          "fat": 6,
+          "confidence": 95,
+          "foodCategory": "Protein",
+          "notes": "Skinless breast seasoned with rosemary & olive oil"
+        },
+        {
+          "id": "item_5",
+          "name": "Steamed Tricolor Quinoa",
+          "portion": "1 cup cooked (185g)",
+          "portionGrams": 185,
+          "calories": 222,
+          "protein": 8,
+          "carbs": 39,
+          "fat": 4,
+          "confidence": 90,
+          "foodCategory": "Grain",
+          "notes": "Fluffy whole grain"
+        },
+        {
+          "id": "item_6",
+          "name": "Roasted Broccoli & Cherry Tomatoes",
+          "portion": "150g",
+          "portionGrams": 150,
+          "calories": 68,
+          "protein": 4,
+          "carbs": 11,
+          "fat": 2,
+          "confidence": 93,
+          "foodCategory": "Vegetable",
+          "notes": "Tossed with light olive oil spray"
+        }
+      ],
+      "totalCalories": 555,
+      "totalProtein": 60,
+      "totalCarbs": 50,
+      "totalFat": 12,
+      "averageConfidence": 93,
+      "healthInsights": [
+        "Excellent lean protein density supporting muscle recovery.",
+        "Low glycemic index complex carbohydrates from whole quinoa."
+      ],
+      "dietaryFlags": [
+        "High Protein",
+        "Gluten-Free",
+        "High Micronutrients"
+      ],
+      "notes": "Post-workout lunch bowl",
+      "createdAt": "2026-09-28T13:15:00.000Z"
+    },
+    {
+      "id": "meal_seed_3",
+      "userId": "usr_demo_101",
+      "mealTitle": "Pan-Seared Salmon with Asparagus & Sweet Potato",
+      "mealType": "dinner",
+      "date": "2026-09-27T19:45:00.000Z",
+      "image": "https://images.unsplash.com/photo-1467003909585-2f8a72700288?w=800&auto=format&fit=crop&q=80",
+      "detectedFoods": [
+        {
+          "id": "item_7",
+          "name": "Pan-Seared Atlantic Salmon Fillet",
+          "portion": "180g",
+          "portionGrams": 180,
+          "calories": 375,
+          "protein": 40,
+          "carbs": 0,
+          "fat": 22,
+          "confidence": 96,
+          "foodCategory": "Protein",
+          "notes": "Rich in Omega-3 fatty acids"
+        },
+        {
+          "id": "item_8",
+          "name": "Baked Sweet Potato Mash",
+          "portion": "150g",
+          "portionGrams": 150,
+          "calories": 135,
+          "protein": 3,
+          "carbs": 31,
+          "fat": 0,
+          "confidence": 92,
+          "foodCategory": "Complex Carb",
+          "notes": "Baked with cinnamon"
+        },
+        {
+          "id": "item_9",
+          "name": "Grilled Asparagus Spears",
+          "portion": "100g",
+          "portionGrams": 100,
+          "calories": 25,
+          "protein": 3,
+          "carbs": 4,
+          "fat": 0,
+          "confidence": 91,
+          "foodCategory": "Vegetable",
+          "notes": "Tender crisp spears"
+        }
+      ],
+      "totalCalories": 535,
+      "totalProtein": 46,
+      "totalCarbs": 35,
+      "totalFat": 22,
+      "averageConfidence": 93,
+      "healthInsights": [
+        "Loaded with anti-inflammatory Omega-3 fatty acids.",
+        "High in Vitamin A and prebiotic fiber from sweet potato."
+      ],
+      "dietaryFlags": [
+        "High Protein",
+        "Rich in Omega-3",
+        "Nutrient Dense"
+      ],
+      "notes": "Dinner at home",
+      "createdAt": "2026-09-27T19:45:00.000Z"
+    }
+  ],
+  "weightEntries": [
+    {
+      "id": "wt_1790869156024",
+      "userId": "usr_1790869156006_3ibuvv",
+      "weightKg": 68,
+      "date": "2026-10-01T15:39:16.024Z",
+      "notes": "Profile weight update"
+    },
+    {
+      "id": "wt_1790869168008",
+      "userId": "guest_Y4IOC5VU",
+      "weightKg": 80,
+      "date": "2026-10-01T15:39:28.008Z",
+      "notes": "Profile weight update"
+    },
+    {
+      "id": "wt_1790873183270",
+      "userId": "usr_1790873183122_ybs50w",
+      "weightKg": 70,
+      "date": "2026-10-01T16:46:23.270Z",
+      "notes": "Profile weight update"
+    },
+    {
+      "id": "wt_1790873201232",
+      "userId": "usr_1790873201094_rc16bi",
+      "weightKg": 70,
+      "date": "2026-10-01T16:46:41.232Z",
+      "notes": "Profile weight update"
+    },
+    {
+      "id": "wt_onboard_1791181889899",
+      "userId": "usr_g_1791181789368_g17esk",
+      "weightKg": 73,
+      "date": "2026-10-05T06:31:29.899Z",
+      "notes": "Initial weight recorded during onboarding"
+    },
+    {
+      "id": "wt_onboard_1791276652634",
+      "userId": "usr_g_1791276348062_wua9ew",
+      "weightKg": 60,
+      "date": "2026-10-06T08:50:52.634Z",
+      "notes": "Initial weight recorded during onboarding"
+    }
+  ],
+  "waterEntries": [
+    {
+      "id": "water_1790614933738_7b5t2",
+      "userId": "usr_demo_101",
+      "amountMl": 250,
+      "date": "2026-09-28T17:02:13.738Z"
+    },
+    {
+      "id": "water_1791275632944_8ipzm",
+      "userId": "usr_g_1791274698433_4ur2zw",
+      "amountMl": 500,
+      "date": "2026-10-06T08:33:52.944Z"
+    }
+  ],
+  "exerciseEntries": [],
+  "foodCatalog": [
+    {
+      "id": "food_1",
+      "name": "Greek Yogurt (Plain 0% Fat)",
+      "brand": "Chobani",
+      "category": "Dairy",
+      "portion": "1 cup (170g)",
+      "portionGrams": 170,
+      "calories": 100,
+      "protein": 18,
+      "carbs": 6,
+      "fat": 0.7,
+      "fiber": 0,
+      "barcode": "089470001004",
+      "micronutrients": {
+        "calcium_mg": 200,
+        "potassium_mg": 240,
+        "vitaminA_mcg": 10,
+        "vitaminC_mg": 0,
+        "iron_mg": 0.1
+      }
+    },
+    {
+      "id": "food_2",
+      "name": "Oatmeal (Rolled Oats)",
+      "brand": "Quaker",
+      "category": "Grains",
+      "portion": "1/2 cup dry (40g)",
+      "portionGrams": 40,
+      "calories": 150,
+      "protein": 5,
+      "carbs": 27,
+      "fat": 3,
+      "fiber": 4,
+      "barcode": "030000010302",
+      "micronutrients": {
+        "iron_mg": 1.8,
+        "calcium_mg": 20,
+        "potassium_mg": 140,
+        "vitaminA_mcg": 0,
+        "vitaminC_mg": 0
+      }
+    },
+    {
+      "id": "food_3",
+      "name": "Chicken Breast (Skinless Boneless)",
+      "brand": "Fresh Farm",
+      "category": "Poultry",
+      "portion": "100g cooked",
+      "portionGrams": 100,
+      "calories": 165,
+      "protein": 31,
+      "carbs": 0,
+      "fat": 3.6,
+      "fiber": 0,
+      "barcode": "021000001010",
+      "micronutrients": {
+        "iron_mg": 1,
+        "potassium_mg": 256,
+        "calcium_mg": 15,
+        "vitaminA_mcg": 5,
+        "vitaminC_mg": 0
+      }
+    },
+    {
+      "id": "food_4",
+      "name": "Almond Milk (Unsweetened)",
+      "brand": "Almond Breeze",
+      "category": "Dairy Alternative",
+      "portion": "1 cup (240ml)",
+      "portionGrams": 240,
+      "calories": 30,
+      "protein": 1,
+      "carbs": 1,
+      "fat": 2.5,
+      "fiber": 1,
+      "barcode": "041570054238",
+      "micronutrients": {
+        "calcium_mg": 450,
+        "potassium_mg": 170,
+        "vitaminA_mcg": 150,
+        "vitaminC_mg": 0,
+        "iron_mg": 0.7
+      }
+    },
+    {
+      "id": "food_5",
+      "name": "Whey Protein Powder (Vanilla)",
+      "brand": "Optimum Nutrition",
+      "category": "Supplements",
+      "portion": "1 scoop (30g)",
+      "portionGrams": 30,
+      "calories": 120,
+      "protein": 24,
+      "carbs": 3,
+      "fat": 1.5,
+      "fiber": 0,
+      "barcode": "748927028669",
+      "micronutrients": {
+        "calcium_mg": 140,
+        "iron_mg": 0.7,
+        "potassium_mg": 160,
+        "vitaminA_mcg": 0,
+        "vitaminC_mg": 0
+      }
+    },
+    {
+      "id": "food_6",
+      "name": "Avocado (Hass Medium)",
+      "brand": "Fresh Produce",
+      "category": "Fruits",
+      "portion": "1/2 fruit (100g)",
+      "portionGrams": 100,
+      "calories": 160,
+      "protein": 2,
+      "carbs": 8.5,
+      "fat": 14.7,
+      "fiber": 6.7,
+      "barcode": "049000006346",
+      "micronutrients": {
+        "potassium_mg": 485,
+        "vitaminC_mg": 10,
+        "iron_mg": 0.6,
+        "calcium_mg": 12,
+        "vitaminA_mcg": 7
+      }
+    },
+    {
+      "id": "food_7",
+      "name": "Brown Jasmine Rice",
+      "brand": "Dynasty",
+      "category": "Grains",
+      "portion": "1 cup cooked (195g)",
+      "portionGrams": 195,
+      "calories": 218,
+      "protein": 4.5,
+      "carbs": 45.8,
+      "fat": 1.6,
+      "fiber": 3.5,
+      "barcode": "011110038334",
+      "micronutrients": {
+        "iron_mg": 0.8,
+        "potassium_mg": 84,
+        "calcium_mg": 20,
+        "vitaminA_mcg": 0,
+        "vitaminC_mg": 0
+      }
+    },
+    {
+      "id": "food_8",
+      "name": "Atlantic Salmon Fillet",
+      "brand": "Kirkland",
+      "category": "Seafood",
+      "portion": "150g fillet",
+      "portionGrams": 150,
+      "calories": 312,
+      "protein": 34,
+      "carbs": 0,
+      "fat": 18,
+      "fiber": 0,
+      "barcode": "078742351864",
+      "micronutrients": {
+        "potassium_mg": 580,
+        "calcium_mg": 18,
+        "iron_mg": 0.9,
+        "vitaminA_mcg": 60,
+        "vitaminC_mg": 4
+      }
+    },
+    {
+      "id": "food_9",
+      "name": "Steamed Broccoli Florets",
+      "brand": "Green Giant",
+      "category": "Vegetables",
+      "portion": "1 cup (150g)",
+      "portionGrams": 150,
+      "calories": 55,
+      "protein": 3.7,
+      "carbs": 11,
+      "fat": 0.6,
+      "fiber": 5.1,
+      "barcode": "045300001018",
+      "micronutrients": {
+        "vitaminC_mg": 89,
+        "vitaminA_mcg": 62,
+        "calcium_mg": 62,
+        "iron_mg": 1,
+        "potassium_mg": 457
+      }
+    },
+    {
+      "id": "food_10",
+      "name": "Large Whole Egg",
+      "brand": "Vital Farms",
+      "category": "Poultry",
+      "portion": "1 egg (50g)",
+      "portionGrams": 50,
+      "calories": 72,
+      "protein": 6.3,
+      "carbs": 0.4,
+      "fat": 4.8,
+      "fiber": 0,
+      "barcode": "852300002015",
+      "micronutrients": {
+        "vitaminA_mcg": 80,
+        "calcium_mg": 28,
+        "iron_mg": 0.9,
+        "potassium_mg": 69,
+        "vitaminC_mg": 0
+      }
+    },
+    {
+      "id": "food_11",
+      "name": "Natural Creamy Peanut Butter",
+      "brand": "Jif",
+      "category": "Spreads",
+      "portion": "2 tbsp (32g)",
+      "portionGrams": 32,
+      "calories": 190,
+      "protein": 8,
+      "carbs": 7,
+      "fat": 16,
+      "fiber": 2,
+      "barcode": "051500255162",
+      "micronutrients": {
+        "potassium_mg": 208,
+        "calcium_mg": 17,
+        "iron_mg": 0.6,
+        "vitaminA_mcg": 0,
+        "vitaminC_mg": 0
+      }
+    },
+    {
+      "id": "food_12",
+      "name": "Raw Banana",
+      "brand": "Chiquita",
+      "category": "Fruits",
+      "portion": "1 medium (118g)",
+      "portionGrams": 118,
+      "calories": 105,
+      "protein": 1.3,
+      "carbs": 27,
+      "fat": 0.3,
+      "fiber": 3.1,
+      "barcode": "040110000014",
+      "micronutrients": {
+        "potassium_mg": 422,
+        "vitaminC_mg": 10.3,
+        "calcium_mg": 6,
+        "iron_mg": 0.3,
+        "vitaminA_mcg": 4
+      }
+    }
+  ],
+  "recipes": []
+}
