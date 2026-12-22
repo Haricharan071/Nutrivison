@@ -1,0 +1,5165 @@
+[
+  {
+    "id": "ds_achar",
+    "name": "Indian Pickle (Achar)",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Condiment",
+    "portion": "1 tbsp (15g)",
+    "portionGrams": 15,
+    "calories": 42,
+    "protein": 0.3,
+    "carbs": 1.8,
+    "fat": 3.8,
+    "fiber": 0.6,
+    "sugar": 0.4,
+    "micronutrients": {
+      "vitaminA_mcg": 15,
+      "vitaminC_mg": 1.5,
+      "calcium_mg": 12,
+      "iron_mg": 0.4,
+      "potassium_mg": 38,
+      "sodium_mg": 420
+    },
+    "aliases": [
+      "achaar",
+      "achar",
+      "mango pickle"
+    ]
+  },
+  {
+    "id": "ds_adhirasam",
+    "name": "Adhirasam (Sweet Rice Donut)",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Dessert",
+    "portion": "1 piece (45g)",
+    "portionGrams": 45,
+    "calories": 168,
+    "protein": 1.8,
+    "carbs": 28.5,
+    "fat": 5.4,
+    "fiber": 0.7,
+    "sugar": 16.0,
+    "micronutrients": {
+      "vitaminA_mcg": 5,
+      "vitaminC_mg": 0.0,
+      "calcium_mg": 14,
+      "iron_mg": 0.9,
+      "potassium_mg": 55,
+      "sodium_mg": 25
+    },
+    "aliases": [
+      "adhirasam"
+    ]
+  },
+  {
+    "id": "ds_aloo_gobi",
+    "name": "Aloo Gobi (Potato Cauliflower Curry)",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Indian Curry",
+    "portion": "1 bowl (200g)",
+    "portionGrams": 200,
+    "calories": 195,
+    "protein": 4.4,
+    "carbs": 24.0,
+    "fat": 9.2,
+    "fiber": 4.8,
+    "sugar": 3.2,
+    "micronutrients": {
+      "vitaminA_mcg": 35,
+      "vitaminC_mg": 38.0,
+      "calcium_mg": 46,
+      "iron_mg": 1.6,
+      "potassium_mg": 520,
+      "sodium_mg": 410
+    },
+    "aliases": [
+      "aloo gobi",
+      "aloo_gobi"
+    ]
+  },
+  {
+    "id": "ds_aloo_masala",
+    "name": "Aloo Masala (Spiced Potato)",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Indian Curry",
+    "portion": "1 bowl (180g)",
+    "portionGrams": 180,
+    "calories": 210,
+    "protein": 3.8,
+    "carbs": 28.5,
+    "fat": 9.0,
+    "fiber": 3.5,
+    "sugar": 2.0,
+    "micronutrients": {
+      "vitaminA_mcg": 22,
+      "vitaminC_mg": 18.0,
+      "calcium_mg": 28,
+      "iron_mg": 1.4,
+      "potassium_mg": 480,
+      "sodium_mg": 390
+    },
+    "aliases": [
+      "aloo masala",
+      "aloo_masala"
+    ]
+  },
+  {
+    "id": "ds_aloo_matar",
+    "name": "Aloo Matar (Potato & Peas Curry)",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Indian Curry",
+    "portion": "1 bowl (220g)",
+    "portionGrams": 220,
+    "calories": 225,
+    "protein": 6.2,
+    "carbs": 29.0,
+    "fat": 9.5,
+    "fiber": 5.2,
+    "sugar": 3.8,
+    "micronutrients": {
+      "vitaminA_mcg": 45,
+      "vitaminC_mg": 22.0,
+      "calcium_mg": 42,
+      "iron_mg": 1.9,
+      "potassium_mg": 490,
+      "sodium_mg": 440
+    },
+    "aliases": [
+      "aloo matar",
+      "aloo_matar"
+    ]
+  },
+  {
+    "id": "ds_aloo_methi",
+    "name": "Aloo Methi (Potato Fenugreek Stir-Fry)",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Indian Curry",
+    "portion": "1 bowl (180g)",
+    "portionGrams": 180,
+    "calories": 185,
+    "protein": 4.6,
+    "carbs": 22.0,
+    "fat": 8.8,
+    "fiber": 4.4,
+    "sugar": 1.5,
+    "micronutrients": {
+      "vitaminA_mcg": 110,
+      "vitaminC_mg": 16.0,
+      "calcium_mg": 95,
+      "iron_mg": 2.8,
+      "potassium_mg": 460,
+      "sodium_mg": 340
+    },
+    "aliases": [
+      "aloo methi",
+      "aloo_methi"
+    ]
+  },
+  {
+    "id": "ds_aloo_puri",
+    "name": "Aloo Puri (2 Puris with Potato Curry)",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Indian Meal",
+    "portion": "1 plate (240g)",
+    "portionGrams": 240,
+    "calories": 445,
+    "protein": 8.5,
+    "carbs": 58.0,
+    "fat": 19.5,
+    "fiber": 5.0,
+    "sugar": 2.8,
+    "micronutrients": {
+      "vitaminA_mcg": 25,
+      "vitaminC_mg": 14.0,
+      "calcium_mg": 48,
+      "iron_mg": 2.4,
+      "potassium_mg": 410,
+      "sodium_mg": 560
+    },
+    "aliases": [
+      "aloo puri",
+      "aloo_puri"
+    ]
+  },
+  {
+    "id": "ds_aloo_shimla_mirch",
+    "name": "Aloo Shimla Mirch (Potato Capsicum)",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Indian Curry",
+    "portion": "1 bowl (180g)",
+    "portionGrams": 180,
+    "calories": 178,
+    "protein": 3.6,
+    "carbs": 22.5,
+    "fat": 8.2,
+    "fiber": 3.9,
+    "sugar": 3.4,
+    "micronutrients": {
+      "vitaminA_mcg": 65,
+      "vitaminC_mg": 58.0,
+      "calcium_mg": 30,
+      "iron_mg": 1.3,
+      "potassium_mg": 440,
+      "sodium_mg": 330
+    },
+    "aliases": [
+      "aloo shimla mirch",
+      "aloo_shimla_mirch"
+    ]
+  },
+  {
+    "id": "ds_aloo_tikki",
+    "name": "Aloo Tikki (Spiced Potato Patty)",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Snack",
+    "portion": "2 pieces (140g)",
+    "portionGrams": 140,
+    "calories": 265,
+    "protein": 4.8,
+    "carbs": 34.0,
+    "fat": 12.2,
+    "fiber": 3.6,
+    "sugar": 2.0,
+    "micronutrients": {
+      "vitaminA_mcg": 18,
+      "vitaminC_mg": 14.0,
+      "calcium_mg": 24,
+      "iron_mg": 1.5,
+      "potassium_mg": 410,
+      "sodium_mg": 420
+    },
+    "aliases": [
+      "aloo tikki",
+      "aloo_tikki"
+    ]
+  },
+  {
+    "id": "ds_amritsari_kulcha",
+    "name": "Amritsari Kulcha (Stuffed Naan)",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Bread",
+    "portion": "1 kulcha (150g)",
+    "portionGrams": 150,
+    "calories": 385,
+    "protein": 9.2,
+    "carbs": 54.0,
+    "fat": 14.5,
+    "fiber": 3.2,
+    "sugar": 2.6,
+    "micronutrients": {
+      "vitaminA_mcg": 35,
+      "vitaminC_mg": 3.0,
+      "calcium_mg": 68,
+      "iron_mg": 2.2,
+      "potassium_mg": 230,
+      "sodium_mg": 590
+    },
+    "aliases": [
+      "amritsari kulcha",
+      "amritsari_kulcha"
+    ]
+  },
+  {
+    "id": "ds_anarsa",
+    "name": "Anarsa (Sweet Sesame Rice Cookie)",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Dessert",
+    "portion": "2 pieces (50g)",
+    "portionGrams": 50,
+    "calories": 215,
+    "protein": 2.8,
+    "carbs": 31.0,
+    "fat": 8.8,
+    "fiber": 1.1,
+    "sugar": 14.5,
+    "micronutrients": {
+      "vitaminA_mcg": 4,
+      "vitaminC_mg": 0.0,
+      "calcium_mg": 36,
+      "iron_mg": 1.2,
+      "potassium_mg": 65,
+      "sodium_mg": 30
+    },
+    "aliases": [
+      "anarsa"
+    ]
+  },
+  {
+    "id": "ds_anda_curry",
+    "name": "Anda Curry (Indian Egg Curry)",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Indian Curry",
+    "portion": "1 bowl (240g)",
+    "portionGrams": 240,
+    "calories": 295,
+    "protein": 14.8,
+    "carbs": 11.5,
+    "fat": 21.5,
+    "fiber": 2.2,
+    "sugar": 3.4,
+    "micronutrients": {
+      "vitaminA_mcg": 185,
+      "vitaminC_mg": 9.0,
+      "calcium_mg": 78,
+      "iron_mg": 2.6,
+      "potassium_mg": 340,
+      "sodium_mg": 540
+    },
+    "aliases": [
+      "anda curry",
+      "anda_curry",
+      "egg curry"
+    ]
+  },
+  {
+    "id": "ds_appam",
+    "name": "Appam (Fermented Rice Hoppers)",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "South Indian",
+    "portion": "2 pieces (120g)",
+    "portionGrams": 120,
+    "calories": 188,
+    "protein": 3.4,
+    "carbs": 38.0,
+    "fat": 2.4,
+    "fiber": 1.2,
+    "sugar": 2.5,
+    "micronutrients": {
+      "vitaminA_mcg": 0,
+      "vitaminC_mg": 0.0,
+      "calcium_mg": 18,
+      "iron_mg": 0.8,
+      "potassium_mg": 95,
+      "sodium_mg": 180
+    },
+    "aliases": [
+      "appam"
+    ]
+  },
+  {
+    "id": "ds_ariselu",
+    "name": "Ariselu (Jaggery Rice Sweet)",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Dessert",
+    "portion": "1 piece (45g)",
+    "portionGrams": 45,
+    "calories": 175,
+    "protein": 1.6,
+    "carbs": 29.0,
+    "fat": 5.8,
+    "fiber": 0.6,
+    "sugar": 16.5,
+    "micronutrients": {
+      "vitaminA_mcg": 2,
+      "vitaminC_mg": 0.0,
+      "calcium_mg": 20,
+      "iron_mg": 1.1,
+      "potassium_mg": 60,
+      "sodium_mg": 18
+    },
+    "aliases": [
+      "ariselu"
+    ]
+  },
+  {
+    "id": "ds_baingan_bharta",
+    "name": "Baingan Bharta (Smoky Eggplant Mash)",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Indian Curry",
+    "portion": "1 bowl (200g)",
+    "portionGrams": 200,
+    "calories": 175,
+    "protein": 3.6,
+    "carbs": 15.5,
+    "fat": 11.2,
+    "fiber": 5.8,
+    "sugar": 5.4,
+    "micronutrients": {
+      "vitaminA_mcg": 48,
+      "vitaminC_mg": 14.0,
+      "calcium_mg": 38,
+      "iron_mg": 1.4,
+      "potassium_mg": 460,
+      "sodium_mg": 380
+    },
+    "aliases": [
+      "baingan bharta",
+      "baingan_bharta"
+    ]
+  },
+  {
+    "id": "ds_balushahi",
+    "name": "Balushahi (Glazed Indian Pastry)",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Dessert",
+    "portion": "1 piece (55g)",
+    "portionGrams": 55,
+    "calories": 235,
+    "protein": 3.0,
+    "carbs": 30.5,
+    "fat": 11.2,
+    "fiber": 0.8,
+    "sugar": 15.0,
+    "micronutrients": {
+      "vitaminA_mcg": 20,
+      "vitaminC_mg": 0.0,
+      "calcium_mg": 18,
+      "iron_mg": 0.8,
+      "potassium_mg": 45,
+      "sodium_mg": 65
+    },
+    "aliases": [
+      "balushahi"
+    ]
+  },
+  {
+    "id": "ds_banana_chips",
+    "name": "Kerala Banana Chips",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Snack",
+    "portion": "1 bowl (50g)",
+    "portionGrams": 50,
+    "calories": 260,
+    "protein": 1.2,
+    "carbs": 29.0,
+    "fat": 16.5,
+    "fiber": 3.2,
+    "sugar": 1.5,
+    "micronutrients": {
+      "vitaminA_mcg": 12,
+      "vitaminC_mg": 4.0,
+      "calcium_mg": 10,
+      "iron_mg": 0.7,
+      "potassium_mg": 290,
+      "sodium_mg": 180
+    },
+    "aliases": [
+      "banana chips",
+      "banana_chips"
+    ]
+  },
+  {
+    "id": "ds_bandar_laddu",
+    "name": "Bandar Laddu (Besan Jaggery Laddu)",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Dessert",
+    "portion": "1 laddu (45g)",
+    "portionGrams": 45,
+    "calories": 198,
+    "protein": 4.0,
+    "carbs": 24.5,
+    "fat": 9.4,
+    "fiber": 1.4,
+    "sugar": 13.0,
+    "micronutrients": {
+      "vitaminA_mcg": 24,
+      "vitaminC_mg": 0.0,
+      "calcium_mg": 22,
+      "iron_mg": 1.2,
+      "potassium_mg": 95,
+      "sodium_mg": 20
+    },
+    "aliases": [
+      "bandar laddu",
+      "bandar_laddu"
+    ]
+  },
+  {
+    "id": "ds_basundi",
+    "name": "Basundi (Sweetened Reduced Milk)",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Dessert",
+    "portion": "1 bowl (150g)",
+    "portionGrams": 150,
+    "calories": 275,
+    "protein": 8.2,
+    "carbs": 31.0,
+    "fat": 13.2,
+    "fiber": 0.2,
+    "sugar": 26.5,
+    "micronutrients": {
+      "vitaminA_mcg": 95,
+      "vitaminC_mg": 1.0,
+      "calcium_mg": 240,
+      "iron_mg": 0.4,
+      "potassium_mg": 310,
+      "sodium_mg": 95
+    },
+    "aliases": [
+      "basundi"
+    ]
+  },
+  {
+    "id": "ds_beetroot",
+    "name": "Fresh Beetroot",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Vegetable",
+    "portion": "1 cup sliced (136g)",
+    "portionGrams": 136,
+    "calories": 58,
+    "protein": 2.2,
+    "carbs": 13.0,
+    "fat": 0.2,
+    "fiber": 3.8,
+    "sugar": 9.2,
+    "micronutrients": {
+      "vitaminA_mcg": 2,
+      "vitaminC_mg": 6.7,
+      "calcium_mg": 22,
+      "iron_mg": 1.1,
+      "potassium_mg": 442,
+      "sodium_mg": 106
+    },
+    "aliases": [
+      "beetroot"
+    ]
+  },
+  {
+    "id": "ds_besan_cheela",
+    "name": "Besan Cheela (Chickpea Crepe)",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Breakfast",
+    "portion": "2 cheelas (140g)",
+    "portionGrams": 140,
+    "calories": 245,
+    "protein": 11.2,
+    "carbs": 28.0,
+    "fat": 9.6,
+    "fiber": 5.4,
+    "sugar": 2.2,
+    "micronutrients": {
+      "vitaminA_mcg": 28,
+      "vitaminC_mg": 6.0,
+      "calcium_mg": 48,
+      "iron_mg": 2.6,
+      "potassium_mg": 360,
+      "sodium_mg": 320
+    },
+    "aliases": [
+      "besan cheela",
+      "besan_cheela"
+    ]
+  },
+  {
+    "id": "ds_besan_laddu",
+    "name": "Besan Laddu (Gram Flour Sweet)",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Dessert",
+    "portion": "1 laddu (45g)",
+    "portionGrams": 45,
+    "calories": 212,
+    "protein": 4.5,
+    "carbs": 23.0,
+    "fat": 11.5,
+    "fiber": 1.6,
+    "sugar": 14.0,
+    "micronutrients": {
+      "vitaminA_mcg": 35,
+      "vitaminC_mg": 0.0,
+      "calcium_mg": 20,
+      "iron_mg": 1.1,
+      "potassium_mg": 110,
+      "sodium_mg": 18
+    },
+    "aliases": [
+      "besan laddu",
+      "besan_laddu"
+    ]
+  },
+  {
+    "id": "ds_bhatura",
+    "name": "Bhatura (Fried Leavened Bread)",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Bread",
+    "portion": "1 large piece (95g)",
+    "portionGrams": 95,
+    "calories": 295,
+    "protein": 6.8,
+    "carbs": 42.0,
+    "fat": 11.2,
+    "fiber": 1.8,
+    "sugar": 2.0,
+    "micronutrients": {
+      "vitaminA_mcg": 8,
+      "vitaminC_mg": 0.0,
+      "calcium_mg": 35,
+      "iron_mg": 1.5,
+      "potassium_mg": 85,
+      "sodium_mg": 340
+    },
+    "aliases": [
+      "bhatura"
+    ]
+  },
+  {
+    "id": "ds_bhel_puri",
+    "name": "Bhel Puri (Puffed Rice Chaat)",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Street Food",
+    "portion": "1 plate (160g)",
+    "portionGrams": 160,
+    "calories": 255,
+    "protein": 5.5,
+    "carbs": 39.0,
+    "fat": 8.6,
+    "fiber": 3.8,
+    "sugar": 5.2,
+    "micronutrients": {
+      "vitaminA_mcg": 32,
+      "vitaminC_mg": 14.0,
+      "calcium_mg": 34,
+      "iron_mg": 1.8,
+      "potassium_mg": 240,
+      "sodium_mg": 490
+    },
+    "aliases": [
+      "bhel puri",
+      "bhel_puri"
+    ]
+  },
+  {
+    "id": "ds_bhindi_masala",
+    "name": "Bhindi Masala (Spiced Okra)",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Indian Curry",
+    "portion": "1 bowl (180g)",
+    "portionGrams": 180,
+    "calories": 168,
+    "protein": 3.8,
+    "carbs": 15.0,
+    "fat": 10.6,
+    "fiber": 5.2,
+    "sugar": 3.6,
+    "micronutrients": {
+      "vitaminA_mcg": 75,
+      "vitaminC_mg": 28.0,
+      "calcium_mg": 130,
+      "iron_mg": 1.6,
+      "potassium_mg": 450,
+      "sodium_mg": 340
+    },
+    "aliases": [
+      "bhindi masala",
+      "bhindi_masala"
+    ]
+  },
+  {
+    "id": "ds_boondi",
+    "name": "Sweet / Masala Boondi",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Snack",
+    "portion": "1 bowl (60g)",
+    "portionGrams": 60,
+    "calories": 275,
+    "protein": 5.4,
+    "carbs": 34.0,
+    "fat": 13.0,
+    "fiber": 2.0,
+    "sugar": 10.0,
+    "micronutrients": {
+      "vitaminA_mcg": 10,
+      "vitaminC_mg": 0.0,
+      "calcium_mg": 24,
+      "iron_mg": 1.4,
+      "potassium_mg": 145,
+      "sodium_mg": 210
+    },
+    "aliases": [
+      "boondi"
+    ]
+  },
+  {
+    "id": "ds_boondi_laddu",
+    "name": "Motichoor / Boondi Laddu",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Dessert",
+    "portion": "1 laddu (50g)",
+    "portionGrams": 50,
+    "calories": 215,
+    "protein": 2.8,
+    "carbs": 31.0,
+    "fat": 9.0,
+    "fiber": 0.9,
+    "sugar": 18.0,
+    "micronutrients": {
+      "vitaminA_mcg": 25,
+      "vitaminC_mg": 0.0,
+      "calcium_mg": 18,
+      "iron_mg": 0.9,
+      "potassium_mg": 75,
+      "sodium_mg": 22
+    },
+    "aliases": [
+      "boondi laddu",
+      "boondi_laddu"
+    ]
+  },
+  {
+    "id": "ds_brownie",
+    "name": "Chocolate Brownie",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Dessert",
+    "portion": "1 square (60g)",
+    "portionGrams": 60,
+    "calories": 260,
+    "protein": 3.2,
+    "carbs": 34.0,
+    "fat": 12.8,
+    "fiber": 1.6,
+    "sugar": 22.0,
+    "micronutrients": {
+      "vitaminA_mcg": 35,
+      "vitaminC_mg": 0.0,
+      "calcium_mg": 24,
+      "iron_mg": 1.4,
+      "potassium_mg": 120,
+      "sodium_mg": 175
+    },
+    "aliases": [
+      "brownie"
+    ]
+  },
+  {
+    "id": "ds_butter_chicken",
+    "name": "Butter Chicken (Murgh Makhani)",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Indian Curry",
+    "portion": "1 bowl (250g)",
+    "portionGrams": 250,
+    "calories": 415,
+    "protein": 27.0,
+    "carbs": 14.0,
+    "fat": 28.5,
+    "fiber": 2.2,
+    "sugar": 5.8,
+    "micronutrients": {
+      "vitaminA_mcg": 140,
+      "vitaminC_mg": 12.0,
+      "calcium_mg": 75,
+      "iron_mg": 2.1,
+      "potassium_mg": 460,
+      "sodium_mg": 780
+    },
+    "aliases": [
+      "butter chicken",
+      "butter_chicken"
+    ]
+  },
+  {
+    "id": "ds_cabbage",
+    "name": "Fresh Cabbage (Shredded)",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Vegetable",
+    "portion": "1 cup (89g)",
+    "portionGrams": 89,
+    "calories": 22,
+    "protein": 1.1,
+    "carbs": 5.2,
+    "fat": 0.1,
+    "fiber": 2.2,
+    "sugar": 2.8,
+    "micronutrients": {
+      "vitaminA_mcg": 4,
+      "vitaminC_mg": 32.6,
+      "calcium_mg": 36,
+      "iron_mg": 0.4,
+      "potassium_mg": 151,
+      "sodium_mg": 16
+    },
+    "aliases": [
+      "cabbage"
+    ]
+  },
+  {
+    "id": "ds_cake",
+    "name": "Sponge / Frosted Cake",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Dessert",
+    "portion": "1 slice (95g)",
+    "portionGrams": 95,
+    "calories": 340,
+    "protein": 4.2,
+    "carbs": 48.0,
+    "fat": 14.8,
+    "fiber": 0.9,
+    "sugar": 31.0,
+    "micronutrients": {
+      "vitaminA_mcg": 65,
+      "vitaminC_mg": 0.2,
+      "calcium_mg": 58,
+      "iron_mg": 1.1,
+      "potassium_mg": 110,
+      "sodium_mg": 280
+    },
+    "aliases": [
+      "cake"
+    ]
+  },
+  {
+    "id": "ds_canned_potatoes",
+    "name": "Boiled / Canned Potatoes",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Vegetable",
+    "portion": "1 cup (150g)",
+    "portionGrams": 150,
+    "calories": 116,
+    "protein": 2.6,
+    "carbs": 26.2,
+    "fat": 0.2,
+    "fiber": 2.7,
+    "sugar": 1.2,
+    "micronutrients": {
+      "vitaminA_mcg": 0,
+      "vitaminC_mg": 14.0,
+      "calcium_mg": 15,
+      "iron_mg": 0.8,
+      "potassium_mg": 520,
+      "sodium_mg": 210
+    },
+    "aliases": [
+      "canned potatoes",
+      "canned_potatoes"
+    ]
+  },
+  {
+    "id": "ds_chaas",
+    "name": "Masala Chaas (Spiced Buttermilk)",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Beverage",
+    "portion": "1 glass (250ml)",
+    "portionGrams": 250,
+    "calories": 62,
+    "protein": 3.2,
+    "carbs": 5.4,
+    "fat": 2.8,
+    "fiber": 0.2,
+    "sugar": 4.2,
+    "micronutrients": {
+      "vitaminA_mcg": 25,
+      "vitaminC_mg": 2.0,
+      "calcium_mg": 115,
+      "iron_mg": 0.2,
+      "potassium_mg": 175,
+      "sodium_mg": 290
+    },
+    "aliases": [
+      "chaas"
+    ]
+  },
+  {
+    "id": "ds_chai",
+    "name": "Masala Chai (Spiced Milk Tea)",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Beverage",
+    "portion": "1 cup (180ml)",
+    "portionGrams": 180,
+    "calories": 92,
+    "protein": 2.8,
+    "carbs": 12.5,
+    "fat": 3.2,
+    "fiber": 0.0,
+    "sugar": 10.5,
+    "micronutrients": {
+      "vitaminA_mcg": 30,
+      "vitaminC_mg": 0.5,
+      "calcium_mg": 95,
+      "iron_mg": 0.2,
+      "potassium_mg": 145,
+      "sodium_mg": 42
+    },
+    "aliases": [
+      "chai",
+      "masala chai",
+      "tea"
+    ]
+  },
+  {
+    "id": "ds_chak_hao_kheer",
+    "name": "Chak-Hao Kheer (Black Rice Pudding)",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Dessert",
+    "portion": "1 bowl (160g)",
+    "portionGrams": 160,
+    "calories": 245,
+    "protein": 5.5,
+    "carbs": 39.0,
+    "fat": 7.2,
+    "fiber": 1.8,
+    "sugar": 19.5,
+    "micronutrients": {
+      "vitaminA_mcg": 45,
+      "vitaminC_mg": 0.5,
+      "calcium_mg": 145,
+      "iron_mg": 1.3,
+      "potassium_mg": 210,
+      "sodium_mg": 65
+    },
+    "aliases": [
+      "chak hao kheer",
+      "chak_hao_kheer"
+    ]
+  },
+  {
+    "id": "ds_cham_cham",
+    "name": "Cham Cham (Bengali Milk Sweet)",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Dessert",
+    "portion": "1 piece (60g)",
+    "portionGrams": 60,
+    "calories": 178,
+    "protein": 4.6,
+    "carbs": 28.0,
+    "fat": 5.2,
+    "fiber": 0.0,
+    "sugar": 24.0,
+    "micronutrients": {
+      "vitaminA_mcg": 40,
+      "vitaminC_mg": 0.2,
+      "calcium_mg": 115,
+      "iron_mg": 0.2,
+      "potassium_mg": 95,
+      "sodium_mg": 38
+    },
+    "aliases": [
+      "cham cham",
+      "cham_cham"
+    ]
+  },
+  {
+    "id": "ds_chhena_kheeri",
+    "name": "Chhena Kheeri (Cottage Cheese Pudding)",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Dessert",
+    "portion": "1 bowl (150g)",
+    "portionGrams": 150,
+    "calories": 250,
+    "protein": 7.8,
+    "carbs": 30.0,
+    "fat": 10.8,
+    "fiber": 0.2,
+    "sugar": 23.0,
+    "micronutrients": {
+      "vitaminA_mcg": 72,
+      "vitaminC_mg": 0.5,
+      "calcium_mg": 210,
+      "iron_mg": 0.4,
+      "potassium_mg": 220,
+      "sodium_mg": 75
+    },
+    "aliases": [
+      "chhena kheeri",
+      "chhena_kheeri"
+    ]
+  },
+  {
+    "id": "ds_chicken_pizza",
+    "name": "Chicken Pizza",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Fast Food",
+    "portion": "2 slices (230g)",
+    "portionGrams": 230,
+    "calories": 595,
+    "protein": 30.0,
+    "carbs": 62.0,
+    "fat": 24.5,
+    "fiber": 3.6,
+    "sugar": 6.5,
+    "micronutrients": {
+      "vitaminA_mcg": 120,
+      "vitaminC_mg": 6.0,
+      "calcium_mg": 310,
+      "iron_mg": 3.2,
+      "potassium_mg": 410,
+      "sodium_mg": 1180
+    },
+    "aliases": [
+      "chicken pizza",
+      "chicken_pizza"
+    ]
+  },
+  {
+    "id": "ds_chicken_rezala",
+    "name": "Chicken Rezala (Bengali White Gravy)",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Indian Curry",
+    "portion": "1 bowl (240g)",
+    "portionGrams": 240,
+    "calories": 385,
+    "protein": 26.0,
+    "carbs": 10.5,
+    "fat": 26.8,
+    "fiber": 1.4,
+    "sugar": 2.8,
+    "micronutrients": {
+      "vitaminA_mcg": 85,
+      "vitaminC_mg": 4.0,
+      "calcium_mg": 68,
+      "iron_mg": 1.9,
+      "potassium_mg": 390,
+      "sodium_mg": 640
+    },
+    "aliases": [
+      "chicken rezala",
+      "chicken_rezala"
+    ]
+  },
+  {
+    "id": "ds_chicken_tikka",
+    "name": "Chicken Tikka (Tandoori)",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Protein",
+    "portion": "6 pieces (180g)",
+    "portionGrams": 180,
+    "calories": 295,
+    "protein": 34.0,
+    "carbs": 5.2,
+    "fat": 14.8,
+    "fiber": 0.8,
+    "sugar": 1.8,
+    "micronutrients": {
+      "vitaminA_mcg": 65,
+      "vitaminC_mg": 6.0,
+      "calcium_mg": 58,
+      "iron_mg": 2.0,
+      "potassium_mg": 480,
+      "sodium_mg": 620
+    },
+    "aliases": [
+      "chicken tikka",
+      "chicken_tikka"
+    ]
+  },
+  {
+    "id": "ds_chicken_tikka_masala",
+    "name": "Chicken Tikka Masala",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Indian Curry",
+    "portion": "1 bowl (250g)",
+    "portionGrams": 250,
+    "calories": 385,
+    "protein": 28.5,
+    "carbs": 16.0,
+    "fat": 23.0,
+    "fiber": 2.6,
+    "sugar": 6.2,
+    "micronutrients": {
+      "vitaminA_mcg": 130,
+      "vitaminC_mg": 14.0,
+      "calcium_mg": 82,
+      "iron_mg": 2.3,
+      "potassium_mg": 510,
+      "sodium_mg": 790
+    },
+    "aliases": [
+      "chicken tikka masala",
+      "chicken_tikka_masala"
+    ]
+  },
+  {
+    "id": "ds_chikki",
+    "name": "Peanut / Sesame Chikki",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Snack",
+    "portion": "1 bar (40g)",
+    "portionGrams": 40,
+    "calories": 196,
+    "protein": 5.2,
+    "carbs": 22.0,
+    "fat": 10.2,
+    "fiber": 1.8,
+    "sugar": 15.0,
+    "micronutrients": {
+      "vitaminA_mcg": 0,
+      "vitaminC_mg": 0.0,
+      "calcium_mg": 32,
+      "iron_mg": 1.4,
+      "potassium_mg": 155,
+      "sodium_mg": 18
+    },
+    "aliases": [
+      "chikki"
+    ]
+  },
+  {
+    "id": "ds_chilli_pepper",
+    "name": "Green / Red Chilli Peppers",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Vegetable",
+    "portion": "45g",
+    "portionGrams": 45,
+    "calories": 18,
+    "protein": 0.8,
+    "carbs": 4.0,
+    "fat": 0.2,
+    "fiber": 0.7,
+    "sugar": 2.4,
+    "micronutrients": {
+      "vitaminA_mcg": 22,
+      "vitaminC_mg": 65.0,
+      "calcium_mg": 8,
+      "iron_mg": 0.5,
+      "potassium_mg": 145,
+      "sodium_mg": 4
+    },
+    "aliases": [
+      "chilli pepper",
+      "chilli_pepper"
+    ]
+  },
+  {
+    "id": "ds_chilli_potato",
+    "name": "Crispy Chilli Potato",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Indo-Chinese",
+    "portion": "1 plate (200g)",
+    "portionGrams": 200,
+    "calories": 345,
+    "protein": 4.8,
+    "carbs": 52.0,
+    "fat": 13.2,
+    "fiber": 4.2,
+    "sugar": 7.8,
+    "micronutrients": {
+      "vitaminA_mcg": 35,
+      "vitaminC_mg": 22.0,
+      "calcium_mg": 28,
+      "iron_mg": 1.5,
+      "potassium_mg": 580,
+      "sodium_mg": 740
+    },
+    "aliases": [
+      "chilli potato",
+      "chilli_potato"
+    ]
+  },
+  {
+    "id": "ds_chivda",
+    "name": "Spiced Poha Chivda Mix",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Snack",
+    "portion": "1 bowl (50g)",
+    "portionGrams": 50,
+    "calories": 245,
+    "protein": 4.8,
+    "carbs": 29.0,
+    "fat": 12.2,
+    "fiber": 2.4,
+    "sugar": 2.5,
+    "micronutrients": {
+      "vitaminA_mcg": 12,
+      "vitaminC_mg": 1.0,
+      "calcium_mg": 22,
+      "iron_mg": 1.6,
+      "potassium_mg": 165,
+      "sodium_mg": 295
+    },
+    "aliases": [
+      "chivda"
+    ]
+  },
+  {
+    "id": "ds_chole_bhature",
+    "name": "Chole Bhature (Chickpea Curry & 2 Bhaturas)",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Indian Meal",
+    "portion": "1 plate (340g)",
+    "portionGrams": 340,
+    "calories": 685,
+    "protein": 18.0,
+    "carbs": 88.0,
+    "fat": 28.5,
+    "fiber": 10.5,
+    "sugar": 6.2,
+    "micronutrients": {
+      "vitaminA_mcg": 42,
+      "vitaminC_mg": 10.0,
+      "calcium_mg": 95,
+      "iron_mg": 4.4,
+      "potassium_mg": 520,
+      "sodium_mg": 920
+    },
+    "aliases": [
+      "chole bhature",
+      "chole_bhature"
+    ]
+  },
+  {
+    "id": "ds_chop_suey",
+    "name": "American / Veg Chop Suey",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Indo-Chinese",
+    "portion": "1 bowl (280g)",
+    "portionGrams": 280,
+    "calories": 340,
+    "protein": 10.5,
+    "carbs": 46.0,
+    "fat": 12.8,
+    "fiber": 4.2,
+    "sugar": 9.5,
+    "micronutrients": {
+      "vitaminA_mcg": 85,
+      "vitaminC_mg": 24.0,
+      "calcium_mg": 48,
+      "iron_mg": 2.1,
+      "potassium_mg": 390,
+      "sodium_mg": 840
+    },
+    "aliases": [
+      "chop suey",
+      "chop_suey"
+    ]
+  },
+  {
+    "id": "ds_chowmein",
+    "name": "Veg / Hakka Chowmein",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Indo-Chinese",
+    "portion": "1 plate (260g)",
+    "portionGrams": 260,
+    "calories": 395,
+    "protein": 10.2,
+    "carbs": 56.0,
+    "fat": 14.2,
+    "fiber": 4.4,
+    "sugar": 5.2,
+    "micronutrients": {
+      "vitaminA_mcg": 68,
+      "vitaminC_mg": 18.0,
+      "calcium_mg": 42,
+      "iron_mg": 2.2,
+      "potassium_mg": 280,
+      "sodium_mg": 890
+    },
+    "aliases": [
+      "chowmein"
+    ]
+  },
+  {
+    "id": "ds_coconut_chutney",
+    "name": "Coconut Chutney",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Condiment",
+    "portion": "2 tbsp (45g)",
+    "portionGrams": 45,
+    "calories": 98,
+    "protein": 1.5,
+    "carbs": 4.2,
+    "fat": 8.6,
+    "fiber": 2.4,
+    "sugar": 1.6,
+    "micronutrients": {
+      "vitaminA_mcg": 2,
+      "vitaminC_mg": 1.2,
+      "calcium_mg": 10,
+      "iron_mg": 0.7,
+      "potassium_mg": 115,
+      "sodium_mg": 145
+    },
+    "aliases": [
+      "coconut chutney",
+      "coconut_chutney"
+    ]
+  },
+  {
+    "id": "ds_cooked_oatmeal",
+    "name": "Cooked Oatmeal Porridge",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Breakfast",
+    "portion": "1 bowl (234g)",
+    "portionGrams": 234,
+    "calories": 158,
+    "protein": 5.9,
+    "carbs": 27.4,
+    "fat": 3.2,
+    "fiber": 4.0,
+    "sugar": 1.1,
+    "micronutrients": {
+      "vitaminA_mcg": 0,
+      "vitaminC_mg": 0.0,
+      "calcium_mg": 21,
+      "iron_mg": 2.1,
+      "potassium_mg": 164,
+      "sodium_mg": 115
+    },
+    "aliases": [
+      "cooked oatmeal",
+      "cooked_oatmeal"
+    ]
+  },
+  {
+    "id": "ds_cooked_pasta",
+    "name": "Cooked Pasta (Marinara / Classic)",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Grain",
+    "portion": "1 bowl (220g)",
+    "portionGrams": 220,
+    "calories": 310,
+    "protein": 10.2,
+    "carbs": 54.0,
+    "fat": 5.6,
+    "fiber": 3.8,
+    "sugar": 6.2,
+    "micronutrients": {
+      "vitaminA_mcg": 55,
+      "vitaminC_mg": 8.0,
+      "calcium_mg": 34,
+      "iron_mg": 2.1,
+      "potassium_mg": 295,
+      "sodium_mg": 420
+    },
+    "aliases": [
+      "cooked pasta",
+      "cooked_pasta"
+    ]
+  },
+  {
+    "id": "ds_daal_baati_churma",
+    "name": "Dal Baati Churma (Rajasthani Platter)",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Indian Meal",
+    "portion": "1 platter (360g)",
+    "portionGrams": 360,
+    "calories": 720,
+    "protein": 18.5,
+    "carbs": 84.0,
+    "fat": 33.5,
+    "fiber": 9.2,
+    "sugar": 14.5,
+    "micronutrients": {
+      "vitaminA_mcg": 145,
+      "vitaminC_mg": 4.0,
+      "calcium_mg": 88,
+      "iron_mg": 4.2,
+      "potassium_mg": 520,
+      "sodium_mg": 680
+    },
+    "aliases": [
+      "daal baati churma",
+      "daal_baati_churma"
+    ]
+  },
+  {
+    "id": "ds_dal_khichdi",
+    "name": "Dal Khichdi (Lentil & Rice Comfort Bowl)",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Indian Meal",
+    "portion": "1 bowl (260g)",
+    "portionGrams": 260,
+    "calories": 295,
+    "protein": 10.8,
+    "carbs": 46.0,
+    "fat": 7.2,
+    "fiber": 5.4,
+    "sugar": 1.8,
+    "micronutrients": {
+      "vitaminA_mcg": 35,
+      "vitaminC_mg": 3.0,
+      "calcium_mg": 42,
+      "iron_mg": 2.4,
+      "potassium_mg": 360,
+      "sodium_mg": 460
+    },
+    "aliases": [
+      "dal khichdi",
+      "dal_khichdi"
+    ]
+  },
+  {
+    "id": "ds_dal_puri",
+    "name": "Dal Puri (Lentil Stuffed Puri)",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Bread",
+    "portion": "2 pieces (130g)",
+    "portionGrams": 130,
+    "calories": 345,
+    "protein": 9.4,
+    "carbs": 46.0,
+    "fat": 13.8,
+    "fiber": 4.6,
+    "sugar": 1.5,
+    "micronutrients": {
+      "vitaminA_mcg": 12,
+      "vitaminC_mg": 1.0,
+      "calcium_mg": 34,
+      "iron_mg": 2.2,
+      "potassium_mg": 240,
+      "sodium_mg": 390
+    },
+    "aliases": [
+      "dal puri",
+      "dal_puri"
+    ]
+  },
+  {
+    "id": "ds_dharwad_pedha",
+    "name": "Dharwad Pedha (Caramelized Milk Sweet)",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Dessert",
+    "portion": "2 pieces (50g)",
+    "portionGrams": 50,
+    "calories": 195,
+    "protein": 4.8,
+    "carbs": 28.5,
+    "fat": 6.8,
+    "fiber": 0.0,
+    "sugar": 23.0,
+    "micronutrients": {
+      "vitaminA_mcg": 42,
+      "vitaminC_mg": 0.0,
+      "calcium_mg": 125,
+      "iron_mg": 0.3,
+      "potassium_mg": 110,
+      "sodium_mg": 42
+    },
+    "aliases": [
+      "dharwad pedha",
+      "dharwad_pedha"
+    ]
+  },
+  {
+    "id": "ds_dhokla",
+    "name": "Khaman Dhokla (Steamed Gram Flour Cake)",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Snack",
+    "portion": "3 pieces (150g)",
+    "portionGrams": 150,
+    "calories": 225,
+    "protein": 8.8,
+    "carbs": 33.5,
+    "fat": 6.2,
+    "fiber": 3.4,
+    "sugar": 5.8,
+    "micronutrients": {
+      "vitaminA_mcg": 18,
+      "vitaminC_mg": 4.0,
+      "calcium_mg": 45,
+      "iron_mg": 2.1,
+      "potassium_mg": 260,
+      "sodium_mg": 430
+    },
+    "aliases": [
+      "dhokla"
+    ]
+  },
+  {
+    "id": "ds_doodhpak",
+    "name": "Doodhpak (Gujarati Saffron Rice Milk)",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Dessert",
+    "portion": "1 bowl (160g)",
+    "portionGrams": 160,
+    "calories": 245,
+    "protein": 6.8,
+    "carbs": 34.0,
+    "fat": 9.2,
+    "fiber": 0.4,
+    "sugar": 22.0,
+    "micronutrients": {
+      "vitaminA_mcg": 68,
+      "vitaminC_mg": 0.5,
+      "calcium_mg": 195,
+      "iron_mg": 0.4,
+      "potassium_mg": 240,
+      "sodium_mg": 68
+    },
+    "aliases": [
+      "doodhpak"
+    ]
+  },
+  {
+    "id": "ds_double_ka_meetha",
+    "name": "Double Ka Meetha (Hyderabadi Bread Pudding)",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Dessert",
+    "portion": "1 bowl (150g)",
+    "portionGrams": 150,
+    "calories": 365,
+    "protein": 6.4,
+    "carbs": 48.0,
+    "fat": 16.5,
+    "fiber": 1.2,
+    "sugar": 28.0,
+    "micronutrients": {
+      "vitaminA_mcg": 85,
+      "vitaminC_mg": 0.5,
+      "calcium_mg": 110,
+      "iron_mg": 1.1,
+      "potassium_mg": 165,
+      "sodium_mg": 145
+    },
+    "aliases": [
+      "double ka meetha",
+      "double_ka_meetha"
+    ]
+  },
+  {
+    "id": "ds_dum_aloo",
+    "name": "Kashmiri / Punjabi Dum Aloo",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Indian Curry",
+    "portion": "1 bowl (210g)",
+    "portionGrams": 210,
+    "calories": 275,
+    "protein": 4.8,
+    "carbs": 31.0,
+    "fat": 14.5,
+    "fiber": 4.0,
+    "sugar": 4.2,
+    "micronutrients": {
+      "vitaminA_mcg": 52,
+      "vitaminC_mg": 16.0,
+      "calcium_mg": 48,
+      "iron_mg": 1.6,
+      "potassium_mg": 540,
+      "sodium_mg": 490
+    },
+    "aliases": [
+      "dum aloo",
+      "dum_aloo"
+    ]
+  },
+  {
+    "id": "ds_falooda",
+    "name": "Royal Rose Falooda",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Dessert",
+    "portion": "1 tall glass (320g)",
+    "portionGrams": 320,
+    "calories": 365,
+    "protein": 7.2,
+    "carbs": 58.0,
+    "fat": 11.8,
+    "fiber": 2.2,
+    "sugar": 42.0,
+    "micronutrients": {
+      "vitaminA_mcg": 75,
+      "vitaminC_mg": 1.0,
+      "calcium_mg": 185,
+      "iron_mg": 0.6,
+      "potassium_mg": 260,
+      "sodium_mg": 110
+    },
+    "aliases": [
+      "falooda"
+    ]
+  },
+  {
+    "id": "ds_fish_curry",
+    "name": "Indian Fish Curry",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Indian Curry",
+    "portion": "1 bowl (240g)",
+    "portionGrams": 240,
+    "calories": 295,
+    "protein": 24.5,
+    "carbs": 8.5,
+    "fat": 18.2,
+    "fiber": 1.8,
+    "sugar": 2.6,
+    "micronutrients": {
+      "vitaminA_mcg": 65,
+      "vitaminC_mg": 10.0,
+      "calcium_mg": 62,
+      "iron_mg": 1.8,
+      "potassium_mg": 520,
+      "sodium_mg": 580
+    },
+    "aliases": [
+      "fish curry",
+      "fish_curry"
+    ]
+  },
+  {
+    "id": "ds_fried_chicken",
+    "name": "Crispy Fried Chicken",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Protein",
+    "portion": "2 pieces (180g)",
+    "portionGrams": 180,
+    "calories": 445,
+    "protein": 28.0,
+    "carbs": 18.0,
+    "fat": 28.5,
+    "fiber": 1.0,
+    "sugar": 0.5,
+    "micronutrients": {
+      "vitaminA_mcg": 25,
+      "vitaminC_mg": 0.0,
+      "calcium_mg": 34,
+      "iron_mg": 1.6,
+      "potassium_mg": 360,
+      "sodium_mg": 720
+    },
+    "aliases": [
+      "fried chicken",
+      "fried_chicken"
+    ]
+  },
+  {
+    "id": "ds_fried_fish",
+    "name": "Crispy Fried Fish Fillet",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Protein",
+    "portion": "1 fillet (160g)",
+    "portionGrams": 160,
+    "calories": 335,
+    "protein": 24.0,
+    "carbs": 14.0,
+    "fat": 20.2,
+    "fiber": 0.8,
+    "sugar": 0.6,
+    "micronutrients": {
+      "vitaminA_mcg": 28,
+      "vitaminC_mg": 1.0,
+      "calcium_mg": 42,
+      "iron_mg": 1.2,
+      "potassium_mg": 420,
+      "sodium_mg": 510
+    },
+    "aliases": [
+      "fried fish",
+      "fried_fish"
+    ]
+  },
+  {
+    "id": "ds_gajar_ka_halwa",
+    "name": "Gajar Ka Halwa (Carrot Milk Fudge)",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Dessert",
+    "portion": "1 bowl (150g)",
+    "portionGrams": 150,
+    "calories": 325,
+    "protein": 5.4,
+    "carbs": 41.0,
+    "fat": 15.6,
+    "fiber": 2.8,
+    "sugar": 28.5,
+    "micronutrients": {
+      "vitaminA_mcg": 580,
+      "vitaminC_mg": 4.5,
+      "calcium_mg": 135,
+      "iron_mg": 0.9,
+      "potassium_mg": 290,
+      "sodium_mg": 85
+    },
+    "aliases": [
+      "gajar ka halwa",
+      "gajar_ka_halwa"
+    ]
+  },
+  {
+    "id": "ds_garlic",
+    "name": "Fresh Garlic Cloves",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Vegetable",
+    "portion": "3 cloves (9g)",
+    "portionGrams": 9,
+    "calories": 13,
+    "protein": 0.6,
+    "carbs": 3.0,
+    "fat": 0.0,
+    "fiber": 0.2,
+    "sugar": 0.1,
+    "micronutrients": {
+      "vitaminA_mcg": 0,
+      "vitaminC_mg": 2.8,
+      "calcium_mg": 16,
+      "iron_mg": 0.2,
+      "potassium_mg": 36,
+      "sodium_mg": 2
+    },
+    "aliases": [
+      "garlic"
+    ]
+  },
+  {
+    "id": "ds_gavvalu",
+    "name": "Gavvalu (Sweet Shell Pastry)",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Dessert",
+    "portion": "4 pieces (50g)",
+    "portionGrams": 50,
+    "calories": 210,
+    "protein": 2.8,
+    "carbs": 32.0,
+    "fat": 7.8,
+    "fiber": 0.8,
+    "sugar": 14.0,
+    "micronutrients": {
+      "vitaminA_mcg": 5,
+      "vitaminC_mg": 0.0,
+      "calcium_mg": 16,
+      "iron_mg": 0.9,
+      "potassium_mg": 45,
+      "sodium_mg": 45
+    },
+    "aliases": [
+      "gavvalu"
+    ]
+  },
+  {
+    "id": "ds_ghevar",
+    "name": "Rajasthani Malai Ghevar",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Dessert",
+    "portion": "1 piece (90g)",
+    "portionGrams": 90,
+    "calories": 395,
+    "protein": 5.2,
+    "carbs": 46.0,
+    "fat": 21.2,
+    "fiber": 0.6,
+    "sugar": 28.0,
+    "micronutrients": {
+      "vitaminA_mcg": 95,
+      "vitaminC_mg": 0.0,
+      "calcium_mg": 90,
+      "iron_mg": 0.8,
+      "potassium_mg": 95,
+      "sodium_mg": 78
+    },
+    "aliases": [
+      "ghevar"
+    ]
+  },
+  {
+    "id": "ds_ginger",
+    "name": "Fresh Ginger Root",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Vegetable",
+    "portion": "1 tbsp grated (10g)",
+    "portionGrams": 10,
+    "calories": 8,
+    "protein": 0.2,
+    "carbs": 1.8,
+    "fat": 0.1,
+    "fiber": 0.2,
+    "sugar": 0.2,
+    "micronutrients": {
+      "vitaminA_mcg": 0,
+      "vitaminC_mg": 0.5,
+      "calcium_mg": 2,
+      "iron_mg": 0.1,
+      "potassium_mg": 42,
+      "sodium_mg": 1
+    },
+    "aliases": [
+      "ginger"
+    ]
+  },
+  {
+    "id": "ds_gobi_manchurian",
+    "name": "Gobi Manchurian (Crispy Cauliflower)",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Indo-Chinese",
+    "portion": "1 plate (210g)",
+    "portionGrams": 210,
+    "calories": 325,
+    "protein": 6.2,
+    "carbs": 42.0,
+    "fat": 14.6,
+    "fiber": 4.5,
+    "sugar": 7.2,
+    "micronutrients": {
+      "vitaminA_mcg": 22,
+      "vitaminC_mg": 44.0,
+      "calcium_mg": 44,
+      "iron_mg": 1.5,
+      "potassium_mg": 410,
+      "sodium_mg": 820
+    },
+    "aliases": [
+      "gobi manchurian",
+      "gobi_manchurian"
+    ]
+  },
+  {
+    "id": "ds_green_chutney",
+    "name": "Mint & Coriander Green Chutney",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Condiment",
+    "portion": "2 tbsp (35g)",
+    "portionGrams": 35,
+    "calories": 24,
+    "protein": 0.9,
+    "carbs": 3.8,
+    "fat": 0.6,
+    "fiber": 1.4,
+    "sugar": 0.8,
+    "micronutrients": {
+      "vitaminA_mcg": 85,
+      "vitaminC_mg": 16.0,
+      "calcium_mg": 28,
+      "iron_mg": 0.8,
+      "potassium_mg": 145,
+      "sodium_mg": 130
+    },
+    "aliases": [
+      "green chutney",
+      "green_chutney"
+    ]
+  },
+  {
+    "id": "ds_grilled_sandwich",
+    "name": "Grilled Cheese & Veg Sandwich",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Sandwich",
+    "portion": "1 sandwich (180g)",
+    "portionGrams": 180,
+    "calories": 385,
+    "protein": 13.5,
+    "carbs": 42.0,
+    "fat": 18.2,
+    "fiber": 3.4,
+    "sugar": 4.8,
+    "micronutrients": {
+      "vitaminA_mcg": 95,
+      "vitaminC_mg": 8.0,
+      "calcium_mg": 245,
+      "iron_mg": 2.2,
+      "potassium_mg": 260,
+      "sodium_mg": 680
+    },
+    "aliases": [
+      "grilled sandwich",
+      "grilled_sandwich"
+    ]
+  },
+  {
+    "id": "ds_gujiya",
+    "name": "Mawa Gujiya (Sweet Stuffed Pastry)",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Dessert",
+    "portion": "1 piece (60g)",
+    "portionGrams": 60,
+    "calories": 255,
+    "protein": 4.2,
+    "carbs": 30.5,
+    "fat": 13.0,
+    "fiber": 1.1,
+    "sugar": 15.5,
+    "micronutrients": {
+      "vitaminA_mcg": 45,
+      "vitaminC_mg": 0.0,
+      "calcium_mg": 68,
+      "iron_mg": 0.7,
+      "potassium_mg": 85,
+      "sodium_mg": 42
+    },
+    "aliases": [
+      "gujiya"
+    ]
+  },
+  {
+    "id": "ds_gulab_jamun",
+    "name": "Gulab Jamun",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Dessert",
+    "portion": "2 pieces (100g)",
+    "portionGrams": 100,
+    "calories": 315,
+    "protein": 4.2,
+    "carbs": 48.0,
+    "fat": 12.0,
+    "fiber": 0.4,
+    "sugar": 38.0,
+    "micronutrients": {
+      "vitaminA_mcg": 48,
+      "vitaminC_mg": 0.2,
+      "calcium_mg": 92,
+      "iron_mg": 0.5,
+      "potassium_mg": 110,
+      "sodium_mg": 58
+    },
+    "aliases": [
+      "gulab jamun",
+      "gulab_jamun"
+    ]
+  },
+  {
+    "id": "ds_hara_bhara_kabab",
+    "name": "Hara Bhara Kabab (Spinach Pea Patty)",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Snack",
+    "portion": "3 pieces (135g)",
+    "portionGrams": 135,
+    "calories": 235,
+    "protein": 7.6,
+    "carbs": 26.5,
+    "fat": 11.0,
+    "fiber": 5.2,
+    "sugar": 2.6,
+    "micronutrients": {
+      "vitaminA_mcg": 195,
+      "vitaminC_mg": 18.0,
+      "calcium_mg": 75,
+      "iron_mg": 2.4,
+      "potassium_mg": 390,
+      "sodium_mg": 360
+    },
+    "aliases": [
+      "hara bhara kabab",
+      "hara_bhara_kabab"
+    ]
+  },
+  {
+    "id": "ds_idiyappam",
+    "name": "Idiyappam (Steamed String Hoppers)",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "South Indian",
+    "portion": "3 pieces (150g)",
+    "portionGrams": 150,
+    "calories": 215,
+    "protein": 4.0,
+    "carbs": 46.5,
+    "fat": 1.2,
+    "fiber": 1.6,
+    "sugar": 0.4,
+    "micronutrients": {
+      "vitaminA_mcg": 0,
+      "vitaminC_mg": 0.0,
+      "calcium_mg": 16,
+      "iron_mg": 0.9,
+      "potassium_mg": 68,
+      "sodium_mg": 190
+    },
+    "aliases": [
+      "idiyappam"
+    ]
+  },
+  {
+    "id": "ds_imarti",
+    "name": "Imarti (Syrup-Soaked Lentil Sweet)",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Dessert",
+    "portion": "1 piece (55g)",
+    "portionGrams": 55,
+    "calories": 210,
+    "protein": 2.2,
+    "carbs": 35.0,
+    "fat": 6.8,
+    "fiber": 0.6,
+    "sugar": 24.0,
+    "micronutrients": {
+      "vitaminA_mcg": 8,
+      "vitaminC_mg": 0.0,
+      "calcium_mg": 15,
+      "iron_mg": 0.7,
+      "potassium_mg": 55,
+      "sodium_mg": 20
+    },
+    "aliases": [
+      "imarti"
+    ]
+  },
+  {
+    "id": "ds_jalebi",
+    "name": "Crispy Jalebi",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Dessert",
+    "portion": "2 pieces (80g)",
+    "portionGrams": 80,
+    "calories": 295,
+    "protein": 2.4,
+    "carbs": 51.0,
+    "fat": 9.2,
+    "fiber": 0.4,
+    "sugar": 36.0,
+    "micronutrients": {
+      "vitaminA_mcg": 10,
+      "vitaminC_mg": 0.0,
+      "calcium_mg": 14,
+      "iron_mg": 0.7,
+      "potassium_mg": 45,
+      "sodium_mg": 28
+    },
+    "aliases": [
+      "jalebi"
+    ]
+  },
+  {
+    "id": "ds_kachori",
+    "name": "Dal / Pyaaz Kachori",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Street Food",
+    "portion": "1 piece (85g)",
+    "portionGrams": 85,
+    "calories": 275,
+    "protein": 5.6,
+    "carbs": 30.0,
+    "fat": 14.8,
+    "fiber": 2.8,
+    "sugar": 1.6,
+    "micronutrients": {
+      "vitaminA_mcg": 12,
+      "vitaminC_mg": 2.0,
+      "calcium_mg": 28,
+      "iron_mg": 1.6,
+      "potassium_mg": 165,
+      "sodium_mg": 395
+    },
+    "aliases": [
+      "kachori"
+    ]
+  },
+  {
+    "id": "ds_kadhi_pakoda",
+    "name": "Kadhi Pakoda (Yogurt Gram Curry)",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Indian Curry",
+    "portion": "1 bowl (240g)",
+    "portionGrams": 240,
+    "calories": 245,
+    "protein": 7.8,
+    "carbs": 20.5,
+    "fat": 14.6,
+    "fiber": 2.6,
+    "sugar": 4.5,
+    "micronutrients": {
+      "vitaminA_mcg": 45,
+      "vitaminC_mg": 3.0,
+      "calcium_mg": 145,
+      "iron_mg": 1.5,
+      "potassium_mg": 280,
+      "sodium_mg": 540
+    },
+    "aliases": [
+      "kadhi pakoda",
+      "kadhi_pakoda"
+    ]
+  },
+  {
+    "id": "ds_kajjikaya",
+    "name": "Kajjikaya (Coconut Sweet Dumpling)",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Dessert",
+    "portion": "1 piece (55g)",
+    "portionGrams": 55,
+    "calories": 228,
+    "protein": 3.0,
+    "carbs": 28.0,
+    "fat": 11.6,
+    "fiber": 2.2,
+    "sugar": 13.5,
+    "micronutrients": {
+      "vitaminA_mcg": 6,
+      "vitaminC_mg": 0.4,
+      "calcium_mg": 18,
+      "iron_mg": 0.9,
+      "potassium_mg": 95,
+      "sodium_mg": 32
+    },
+    "aliases": [
+      "kajjikaya"
+    ]
+  },
+  {
+    "id": "ds_kaju_katli",
+    "name": "Kaju Katli (Cashew Fudge)",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Dessert",
+    "portion": "2 pieces (40g)",
+    "portionGrams": 40,
+    "calories": 192,
+    "protein": 3.8,
+    "carbs": 21.5,
+    "fat": 10.2,
+    "fiber": 0.8,
+    "sugar": 14.5,
+    "micronutrients": {
+      "vitaminA_mcg": 0,
+      "vitaminC_mg": 0.0,
+      "calcium_mg": 12,
+      "iron_mg": 1.3,
+      "potassium_mg": 125,
+      "sodium_mg": 10
+    },
+    "aliases": [
+      "kaju katli",
+      "kaju_katli"
+    ]
+  },
+  {
+    "id": "ds_kakinada_khaja",
+    "name": "Kakinada Khaja (Layered Syrup Pastry)",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Dessert",
+    "portion": "1 piece (55g)",
+    "portionGrams": 55,
+    "calories": 235,
+    "protein": 2.6,
+    "carbs": 33.0,
+    "fat": 10.4,
+    "fiber": 0.6,
+    "sugar": 19.5,
+    "micronutrients": {
+      "vitaminA_mcg": 12,
+      "vitaminC_mg": 0.0,
+      "calcium_mg": 12,
+      "iron_mg": 0.7,
+      "potassium_mg": 38,
+      "sodium_mg": 35
+    },
+    "aliases": [
+      "kakinada khaja",
+      "kakinada_khaja"
+    ]
+  },
+  {
+    "id": "ds_kalakand",
+    "name": "Kalakand (Milk Cake Sweet)",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Dessert",
+    "portion": "2 pieces (60g)",
+    "portionGrams": 60,
+    "calories": 225,
+    "protein": 6.2,
+    "carbs": 27.0,
+    "fat": 10.4,
+    "fiber": 0.0,
+    "sugar": 22.0,
+    "micronutrients": {
+      "vitaminA_mcg": 68,
+      "vitaminC_mg": 0.3,
+      "calcium_mg": 195,
+      "iron_mg": 0.2,
+      "potassium_mg": 165,
+      "sodium_mg": 58
+    },
+    "aliases": [
+      "kalakand"
+    ]
+  },
+  {
+    "id": "ds_karela_bharta",
+    "name": "Karela Bharta / Stuffed Karela",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Indian Curry",
+    "portion": "1 bowl (160g)",
+    "portionGrams": 160,
+    "calories": 145,
+    "protein": 3.2,
+    "carbs": 12.5,
+    "fat": 9.2,
+    "fiber": 4.6,
+    "sugar": 2.4,
+    "micronutrients": {
+      "vitaminA_mcg": 65,
+      "vitaminC_mg": 48.0,
+      "calcium_mg": 42,
+      "iron_mg": 1.5,
+      "potassium_mg": 390,
+      "sodium_mg": 310
+    },
+    "aliases": [
+      "karela bharta",
+      "karela_bharta"
+    ]
+  },
+  {
+    "id": "ds_kathi_roll",
+    "name": "Paneer / Chicken Kathi Roll",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Street Food",
+    "portion": "1 roll (210g)",
+    "portionGrams": 210,
+    "calories": 425,
+    "protein": 18.5,
+    "carbs": 46.0,
+    "fat": 18.2,
+    "fiber": 3.8,
+    "sugar": 3.6,
+    "micronutrients": {
+      "vitaminA_mcg": 65,
+      "vitaminC_mg": 8.0,
+      "calcium_mg": 115,
+      "iron_mg": 2.4,
+      "potassium_mg": 310,
+      "sodium_mg": 690
+    },
+    "aliases": [
+      "kathi roll",
+      "kathi_roll"
+    ]
+  },
+  {
+    "id": "ds_kebabs",
+    "name": "Tandoori / Seekh Kebabs",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Protein",
+    "portion": "3 pieces (165g)",
+    "portionGrams": 165,
+    "calories": 325,
+    "protein": 26.0,
+    "carbs": 6.5,
+    "fat": 21.5,
+    "fiber": 1.2,
+    "sugar": 1.4,
+    "micronutrients": {
+      "vitaminA_mcg": 48,
+      "vitaminC_mg": 5.0,
+      "calcium_mg": 45,
+      "iron_mg": 2.6,
+      "potassium_mg": 390,
+      "sodium_mg": 610
+    },
+    "aliases": [
+      "kebabs"
+    ]
+  },
+  {
+    "id": "ds_khakhra",
+    "name": "Whole Wheat Masala Khakhra",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Snack",
+    "portion": "3 crisps (45g)",
+    "portionGrams": 45,
+    "calories": 195,
+    "protein": 4.8,
+    "carbs": 29.0,
+    "fat": 6.6,
+    "fiber": 3.8,
+    "sugar": 0.8,
+    "micronutrients": {
+      "vitaminA_mcg": 8,
+      "vitaminC_mg": 0.5,
+      "calcium_mg": 22,
+      "iron_mg": 1.6,
+      "potassium_mg": 145,
+      "sodium_mg": 265
+    },
+    "aliases": [
+      "khakhra"
+    ]
+  },
+  {
+    "id": "ds_khandvi",
+    "name": "Gujarati Khandvi (Gram Flour Rolls)",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Snack",
+    "portion": "6 rolls (130g)",
+    "portionGrams": 130,
+    "calories": 185,
+    "protein": 6.8,
+    "carbs": 23.0,
+    "fat": 7.2,
+    "fiber": 2.6,
+    "sugar": 2.4,
+    "micronutrients": {
+      "vitaminA_mcg": 24,
+      "vitaminC_mg": 2.0,
+      "calcium_mg": 78,
+      "iron_mg": 1.6,
+      "potassium_mg": 210,
+      "sodium_mg": 360
+    },
+    "aliases": [
+      "khandvi"
+    ]
+  },
+  {
+    "id": "ds_kheer",
+    "name": "Rice Kheer (Indian Milk Pudding)",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Dessert",
+    "portion": "1 bowl (160g)",
+    "portionGrams": 160,
+    "calories": 235,
+    "protein": 5.6,
+    "carbs": 35.0,
+    "fat": 8.0,
+    "fiber": 0.4,
+    "sugar": 21.5,
+    "micronutrients": {
+      "vitaminA_mcg": 55,
+      "vitaminC_mg": 0.4,
+      "calcium_mg": 155,
+      "iron_mg": 0.4,
+      "potassium_mg": 210,
+      "sodium_mg": 68
+    },
+    "aliases": [
+      "kheer"
+    ]
+  },
+  {
+    "id": "ds_khichdi",
+    "name": "Moong Dal Khichdi",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Indian Meal",
+    "portion": "1 bowl (250g)",
+    "portionGrams": 250,
+    "calories": 285,
+    "protein": 10.2,
+    "carbs": 45.0,
+    "fat": 6.8,
+    "fiber": 5.0,
+    "sugar": 1.6,
+    "micronutrients": {
+      "vitaminA_mcg": 32,
+      "vitaminC_mg": 2.5,
+      "calcium_mg": 40,
+      "iron_mg": 2.2,
+      "potassium_mg": 340,
+      "sodium_mg": 440
+    },
+    "aliases": [
+      "khichdi"
+    ]
+  },
+  {
+    "id": "ds_khubani_ka_meetha",
+    "name": "Khubani Ka Meetha (Stewed Apricot Dessert)",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Dessert",
+    "portion": "1 bowl (140g)",
+    "portionGrams": 140,
+    "calories": 215,
+    "protein": 2.2,
+    "carbs": 46.0,
+    "fat": 3.2,
+    "fiber": 3.8,
+    "sugar": 36.0,
+    "micronutrients": {
+      "vitaminA_mcg": 185,
+      "vitaminC_mg": 6.0,
+      "calcium_mg": 32,
+      "iron_mg": 1.4,
+      "potassium_mg": 420,
+      "sodium_mg": 18
+    },
+    "aliases": [
+      "khubani ka meetha",
+      "khubani_ka_meetha"
+    ]
+  },
+  {
+    "id": "ds_kiwi",
+    "name": "Fresh Kiwi Fruit",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Fruit",
+    "portion": "2 medium (138g)",
+    "portionGrams": 138,
+    "calories": 84,
+    "protein": 1.6,
+    "carbs": 20.2,
+    "fat": 0.7,
+    "fiber": 4.1,
+    "sugar": 12.4,
+    "micronutrients": {
+      "vitaminA_mcg": 6,
+      "vitaminC_mg": 128.0,
+      "calcium_mg": 47,
+      "iron_mg": 0.4,
+      "potassium_mg": 430,
+      "sodium_mg": 4
+    },
+    "aliases": [
+      "kiwi"
+    ]
+  },
+  {
+    "id": "ds_kofta",
+    "name": "Malai / Veg Kofta Curry",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Indian Curry",
+    "portion": "1 bowl (240g)",
+    "portionGrams": 240,
+    "calories": 365,
+    "protein": 10.4,
+    "carbs": 24.0,
+    "fat": 25.5,
+    "fiber": 3.6,
+    "sugar": 5.4,
+    "micronutrients": {
+      "vitaminA_mcg": 110,
+      "vitaminC_mg": 10.0,
+      "calcium_mg": 125,
+      "iron_mg": 1.9,
+      "potassium_mg": 410,
+      "sodium_mg": 620
+    },
+    "aliases": [
+      "kofta"
+    ]
+  },
+  {
+    "id": "ds_kulfi",
+    "name": "Malai / Pistachio Kulfi",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Dessert",
+    "portion": "1 stick (80g)",
+    "portionGrams": 80,
+    "calories": 195,
+    "protein": 4.6,
+    "carbs": 22.0,
+    "fat": 9.8,
+    "fiber": 0.3,
+    "sugar": 18.5,
+    "micronutrients": {
+      "vitaminA_mcg": 68,
+      "vitaminC_mg": 0.4,
+      "calcium_mg": 135,
+      "iron_mg": 0.2,
+      "potassium_mg": 165,
+      "sodium_mg": 55
+    },
+    "aliases": [
+      "kulfi"
+    ]
+  },
+  {
+    "id": "ds_lassi",
+    "name": "Sweet / Mango Lassi",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Beverage",
+    "portion": "1 tall glass (300ml)",
+    "portionGrams": 300,
+    "calories": 215,
+    "protein": 7.5,
+    "carbs": 34.0,
+    "fat": 5.4,
+    "fiber": 0.4,
+    "sugar": 29.0,
+    "micronutrients": {
+      "vitaminA_mcg": 58,
+      "vitaminC_mg": 4.0,
+      "calcium_mg": 225,
+      "iron_mg": 0.2,
+      "potassium_mg": 310,
+      "sodium_mg": 95
+    },
+    "aliases": [
+      "lassi"
+    ]
+  },
+  {
+    "id": "ds_ledikeni",
+    "name": "Ledikeni (Bengali Fried Milk Sweet)",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Dessert",
+    "portion": "1 piece (55g)",
+    "portionGrams": 55,
+    "calories": 198,
+    "protein": 3.4,
+    "carbs": 30.0,
+    "fat": 7.2,
+    "fiber": 0.3,
+    "sugar": 23.0,
+    "micronutrients": {
+      "vitaminA_mcg": 28,
+      "vitaminC_mg": 0.0,
+      "calcium_mg": 68,
+      "iron_mg": 0.4,
+      "potassium_mg": 82,
+      "sodium_mg": 36
+    },
+    "aliases": [
+      "ledikeni"
+    ]
+  },
+  {
+    "id": "ds_lemon",
+    "name": "Fresh Lemon",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Fruit",
+    "portion": "1 medium (58g)",
+    "portionGrams": 58,
+    "calories": 17,
+    "protein": 0.6,
+    "carbs": 5.4,
+    "fat": 0.2,
+    "fiber": 1.6,
+    "sugar": 1.5,
+    "micronutrients": {
+      "vitaminA_mcg": 1,
+      "vitaminC_mg": 30.7,
+      "calcium_mg": 15,
+      "iron_mg": 0.3,
+      "potassium_mg": 80,
+      "sodium_mg": 1
+    },
+    "aliases": [
+      "lemon"
+    ]
+  },
+  {
+    "id": "ds_lemonade",
+    "name": "Fresh Nimbu Pani / Lemonade",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Beverage",
+    "portion": "1 glass (300ml)",
+    "portionGrams": 300,
+    "calories": 88,
+    "protein": 0.2,
+    "carbs": 22.5,
+    "fat": 0.1,
+    "fiber": 0.2,
+    "sugar": 20.0,
+    "micronutrients": {
+      "vitaminA_mcg": 0,
+      "vitaminC_mg": 18.0,
+      "calcium_mg": 8,
+      "iron_mg": 0.1,
+      "potassium_mg": 55,
+      "sodium_mg": 35
+    },
+    "aliases": [
+      "lemonade"
+    ]
+  },
+  {
+    "id": "ds_lettuce",
+    "name": "Crisp Green Lettuce",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Vegetable",
+    "portion": "2 cups shredded (94g)",
+    "portionGrams": 94,
+    "calories": 14,
+    "protein": 1.3,
+    "carbs": 2.7,
+    "fat": 0.1,
+    "fiber": 1.2,
+    "sugar": 0.7,
+    "micronutrients": {
+      "vitaminA_mcg": 348,
+      "vitaminC_mg": 8.6,
+      "calcium_mg": 34,
+      "iron_mg": 0.8,
+      "potassium_mg": 182,
+      "sodium_mg": 26
+    },
+    "aliases": [
+      "lettuce"
+    ]
+  },
+  {
+    "id": "ds_litti_chokha",
+    "name": "Litti Chokha (Baked Wheat Balls & Mash)",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Indian Meal",
+    "portion": "2 littis + chokha (260g)",
+    "portionGrams": 260,
+    "calories": 445,
+    "protein": 12.8,
+    "carbs": 64.0,
+    "fat": 15.2,
+    "fiber": 8.8,
+    "sugar": 3.4,
+    "micronutrients": {
+      "vitaminA_mcg": 42,
+      "vitaminC_mg": 14.0,
+      "calcium_mg": 58,
+      "iron_mg": 3.4,
+      "potassium_mg": 520,
+      "sodium_mg": 480
+    },
+    "aliases": [
+      "litti chokha",
+      "litti_chokha"
+    ]
+  },
+  {
+    "id": "ds_lyangcha",
+    "name": "Lyangcha (Bengali Cylindrical Gulab Jamun)",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Dessert",
+    "portion": "1 piece (60g)",
+    "portionGrams": 60,
+    "calories": 212,
+    "protein": 3.6,
+    "carbs": 32.0,
+    "fat": 7.8,
+    "fiber": 0.3,
+    "sugar": 24.5,
+    "micronutrients": {
+      "vitaminA_mcg": 30,
+      "vitaminC_mg": 0.0,
+      "calcium_mg": 72,
+      "iron_mg": 0.4,
+      "potassium_mg": 88,
+      "sodium_mg": 40
+    },
+    "aliases": [
+      "lyangcha"
+    ]
+  },
+  {
+    "id": "ds_maach_jhol",
+    "name": "Maach Jhol (Bengali Fish Curry)",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Indian Curry",
+    "portion": "1 bowl (240g)",
+    "portionGrams": 240,
+    "calories": 265,
+    "protein": 23.0,
+    "carbs": 9.5,
+    "fat": 14.8,
+    "fiber": 1.8,
+    "sugar": 2.2,
+    "micronutrients": {
+      "vitaminA_mcg": 58,
+      "vitaminC_mg": 12.0,
+      "calcium_mg": 54,
+      "iron_mg": 1.7,
+      "potassium_mg": 490,
+      "sodium_mg": 520
+    },
+    "aliases": [
+      "maach jhol",
+      "maach_jhol"
+    ]
+  },
+  {
+    "id": "ds_macaroni_salad",
+    "name": "Creamy Macaroni Salad",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Salad",
+    "portion": "1 bowl (180g)",
+    "portionGrams": 180,
+    "calories": 315,
+    "protein": 6.2,
+    "carbs": 34.0,
+    "fat": 17.2,
+    "fiber": 2.0,
+    "sugar": 5.2,
+    "micronutrients": {
+      "vitaminA_mcg": 38,
+      "vitaminC_mg": 6.0,
+      "calcium_mg": 28,
+      "iron_mg": 1.3,
+      "potassium_mg": 185,
+      "sodium_mg": 490
+    },
+    "aliases": [
+      "macaroni salad",
+      "macaroni_salad"
+    ]
+  },
+  {
+    "id": "ds_makki_di_roti_sarson_da_saag",
+    "name": "Makki Di Roti & Sarson Da Saag",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Indian Meal",
+    "portion": "2 rotis + saag (320g)",
+    "portionGrams": 320,
+    "calories": 485,
+    "protein": 11.4,
+    "carbs": 62.0,
+    "fat": 21.5,
+    "fiber": 9.6,
+    "sugar": 3.8,
+    "micronutrients": {
+      "vitaminA_mcg": 420,
+      "vitaminC_mg": 32.0,
+      "calcium_mg": 195,
+      "iron_mg": 4.6,
+      "potassium_mg": 640,
+      "sodium_mg": 520
+    },
+    "aliases": [
+      "makki di roti sarson da saag",
+      "makki_di_roti_sarson_da_saag"
+    ]
+  },
+  {
+    "id": "ds_malpua",
+    "name": "Malpua (Sweet Fried Pancake)",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Dessert",
+    "portion": "1 piece (65g)",
+    "portionGrams": 65,
+    "calories": 235,
+    "protein": 3.8,
+    "carbs": 33.5,
+    "fat": 9.6,
+    "fiber": 0.5,
+    "sugar": 21.0,
+    "micronutrients": {
+      "vitaminA_mcg": 38,
+      "vitaminC_mg": 0.0,
+      "calcium_mg": 58,
+      "iron_mg": 0.7,
+      "potassium_mg": 85,
+      "sodium_mg": 45
+    },
+    "aliases": [
+      "malpua"
+    ]
+  },
+  {
+    "id": "ds_masala_papad",
+    "name": "Masala Papad (Topped Crisp)",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Snack",
+    "portion": "1 piece (55g)",
+    "portionGrams": 55,
+    "calories": 135,
+    "protein": 4.8,
+    "carbs": 20.5,
+    "fat": 3.8,
+    "fiber": 3.2,
+    "sugar": 2.2,
+    "micronutrients": {
+      "vitaminA_mcg": 28,
+      "vitaminC_mg": 8.0,
+      "calcium_mg": 24,
+      "iron_mg": 1.4,
+      "potassium_mg": 185,
+      "sodium_mg": 380
+    },
+    "aliases": [
+      "masala papad",
+      "masala_papad"
+    ]
+  },
+  {
+    "id": "ds_medu_vada",
+    "name": "Medu Vada (Crispy Lentil Donut)",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "South Indian",
+    "portion": "2 vadas (110g)",
+    "portionGrams": 110,
+    "calories": 285,
+    "protein": 9.6,
+    "carbs": 31.0,
+    "fat": 13.8,
+    "fiber": 3.4,
+    "sugar": 1.2,
+    "micronutrients": {
+      "vitaminA_mcg": 8,
+      "vitaminC_mg": 1.0,
+      "calcium_mg": 32,
+      "iron_mg": 2.2,
+      "potassium_mg": 290,
+      "sodium_mg": 380
+    },
+    "aliases": [
+      "medu vada",
+      "medu_vada"
+    ]
+  },
+  {
+    "id": "ds_misal_pav",
+    "name": "Misal Pav (Sprout Curry & Pav)",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Street Food",
+    "portion": "1 plate (320g)",
+    "portionGrams": 320,
+    "calories": 495,
+    "protein": 16.5,
+    "carbs": 68.0,
+    "fat": 17.2,
+    "fiber": 9.2,
+    "sugar": 4.8,
+    "micronutrients": {
+      "vitaminA_mcg": 52,
+      "vitaminC_mg": 12.0,
+      "calcium_mg": 68,
+      "iron_mg": 3.8,
+      "potassium_mg": 520,
+      "sodium_mg": 780
+    },
+    "aliases": [
+      "misal pav",
+      "misal_pav"
+    ]
+  },
+  {
+    "id": "ds_mishti_doi",
+    "name": "Mishti Doi (Caramelized Sweet Yogurt)",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Dessert",
+    "portion": "1 cup (130g)",
+    "portionGrams": 130,
+    "calories": 195,
+    "protein": 5.4,
+    "carbs": 28.0,
+    "fat": 6.8,
+    "fiber": 0.0,
+    "sugar": 24.0,
+    "micronutrients": {
+      "vitaminA_mcg": 58,
+      "vitaminC_mg": 0.5,
+      "calcium_mg": 185,
+      "iron_mg": 0.2,
+      "potassium_mg": 210,
+      "sodium_mg": 65
+    },
+    "aliases": [
+      "mishti doi",
+      "mishti_doi"
+    ]
+  },
+  {
+    "id": "ds_missi_roti",
+    "name": "Missi Roti (Spiced Gram & Wheat Flatbread)",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Bread",
+    "portion": "2 rotis (110g)",
+    "portionGrams": 110,
+    "calories": 265,
+    "protein": 9.2,
+    "carbs": 41.0,
+    "fat": 7.2,
+    "fiber": 5.6,
+    "sugar": 1.6,
+    "micronutrients": {
+      "vitaminA_mcg": 18,
+      "vitaminC_mg": 2.0,
+      "calcium_mg": 38,
+      "iron_mg": 2.4,
+      "potassium_mg": 245,
+      "sodium_mg": 290
+    },
+    "aliases": [
+      "missi roti",
+      "missi_roti"
+    ]
+  },
+  {
+    "id": "ds_modak",
+    "name": "Ukadiche / Fried Modak",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Dessert",
+    "portion": "2 pieces (80g)",
+    "portionGrams": 80,
+    "calories": 235,
+    "protein": 3.4,
+    "carbs": 38.0,
+    "fat": 7.8,
+    "fiber": 2.2,
+    "sugar": 18.0,
+    "micronutrients": {
+      "vitaminA_mcg": 12,
+      "vitaminC_mg": 0.5,
+      "calcium_mg": 24,
+      "iron_mg": 1.2,
+      "potassium_mg": 145,
+      "sodium_mg": 32
+    },
+    "aliases": [
+      "modak"
+    ]
+  },
+  {
+    "id": "ds_momos",
+    "name": "Steamed Veg / Chicken Momos",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Snack",
+    "portion": "6 pieces (180g)",
+    "portionGrams": 180,
+    "calories": 295,
+    "protein": 12.5,
+    "carbs": 42.0,
+    "fat": 8.2,
+    "fiber": 2.6,
+    "sugar": 2.2,
+    "micronutrients": {
+      "vitaminA_mcg": 28,
+      "vitaminC_mg": 6.0,
+      "calcium_mg": 34,
+      "iron_mg": 1.8,
+      "potassium_mg": 220,
+      "sodium_mg": 580
+    },
+    "aliases": [
+      "momos"
+    ]
+  },
+  {
+    "id": "ds_moong_dal_halwa",
+    "name": "Moong Dal Halwa",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Dessert",
+    "portion": "1 bowl (120g)",
+    "portionGrams": 120,
+    "calories": 395,
+    "protein": 7.6,
+    "carbs": 44.0,
+    "fat": 21.0,
+    "fiber": 2.2,
+    "sugar": 26.5,
+    "micronutrients": {
+      "vitaminA_mcg": 110,
+      "vitaminC_mg": 0.0,
+      "calcium_mg": 42,
+      "iron_mg": 1.6,
+      "potassium_mg": 210,
+      "sodium_mg": 55
+    },
+    "aliases": [
+      "moong dal halwa",
+      "moong_dal_halwa"
+    ]
+  },
+  {
+    "id": "ds_muffin",
+    "name": "Blueberry / Chocolate Muffin",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Bakery",
+    "portion": "1 medium muffin (113g)",
+    "portionGrams": 113,
+    "calories": 385,
+    "protein": 5.8,
+    "carbs": 54.0,
+    "fat": 16.2,
+    "fiber": 1.8,
+    "sugar": 29.0,
+    "micronutrients": {
+      "vitaminA_mcg": 48,
+      "vitaminC_mg": 2.0,
+      "calcium_mg": 64,
+      "iron_mg": 1.9,
+      "potassium_mg": 135,
+      "sodium_mg": 365
+    },
+    "aliases": [
+      "muffin"
+    ]
+  },
+  {
+    "id": "ds_murukku",
+    "name": "Crispy Rice Murukku / Chakli",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Snack",
+    "portion": "2 pieces (45g)",
+    "portionGrams": 45,
+    "calories": 225,
+    "protein": 3.4,
+    "carbs": 28.0,
+    "fat": 11.2,
+    "fiber": 1.8,
+    "sugar": 0.5,
+    "micronutrients": {
+      "vitaminA_mcg": 4,
+      "vitaminC_mg": 0.0,
+      "calcium_mg": 26,
+      "iron_mg": 0.9,
+      "potassium_mg": 75,
+      "sodium_mg": 260
+    },
+    "aliases": [
+      "murukku"
+    ]
+  },
+  {
+    "id": "ds_mutton_curry",
+    "name": "Indian Mutton Curry",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Indian Curry",
+    "portion": "1 bowl (250g)",
+    "portionGrams": 250,
+    "calories": 435,
+    "protein": 29.0,
+    "carbs": 10.5,
+    "fat": 30.8,
+    "fiber": 1.8,
+    "sugar": 2.8,
+    "micronutrients": {
+      "vitaminA_mcg": 45,
+      "vitaminC_mg": 8.0,
+      "calcium_mg": 42,
+      "iron_mg": 3.4,
+      "potassium_mg": 510,
+      "sodium_mg": 690
+    },
+    "aliases": [
+      "mutton curry",
+      "mutton_curry"
+    ]
+  },
+  {
+    "id": "ds_mysore_pak",
+    "name": "Mysore Pak (Ghee Chickpea Fudge)",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Dessert",
+    "portion": "1 piece (45g)",
+    "portionGrams": 45,
+    "calories": 228,
+    "protein": 3.2,
+    "carbs": 22.0,
+    "fat": 14.5,
+    "fiber": 0.8,
+    "sugar": 16.0,
+    "micronutrients": {
+      "vitaminA_mcg": 65,
+      "vitaminC_mg": 0.0,
+      "calcium_mg": 14,
+      "iron_mg": 0.8,
+      "potassium_mg": 82,
+      "sodium_mg": 12
+    },
+    "aliases": [
+      "mysore pak",
+      "mysore_pak"
+    ]
+  },
+  {
+    "id": "ds_navratan_korma",
+    "name": "Navratan Korma (Nine-Gem Creamy Curry)",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Indian Curry",
+    "portion": "1 bowl (240g)",
+    "portionGrams": 240,
+    "calories": 345,
+    "protein": 9.2,
+    "carbs": 24.0,
+    "fat": 24.2,
+    "fiber": 4.4,
+    "sugar": 7.2,
+    "micronutrients": {
+      "vitaminA_mcg": 135,
+      "vitaminC_mg": 18.0,
+      "calcium_mg": 115,
+      "iron_mg": 1.9,
+      "potassium_mg": 440,
+      "sodium_mg": 520
+    },
+    "aliases": [
+      "navratan korma",
+      "navratan_korma"
+    ]
+  },
+  {
+    "id": "ds_neer_dosa",
+    "name": "Neer Dosa (Thin Lace Rice Crepe)",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "South Indian",
+    "portion": "3 dosas (150g)",
+    "portionGrams": 150,
+    "calories": 195,
+    "protein": 3.4,
+    "carbs": 41.0,
+    "fat": 2.0,
+    "fiber": 1.0,
+    "sugar": 0.5,
+    "micronutrients": {
+      "vitaminA_mcg": 0,
+      "vitaminC_mg": 0.0,
+      "calcium_mg": 12,
+      "iron_mg": 0.7,
+      "potassium_mg": 65,
+      "sodium_mg": 165
+    },
+    "aliases": [
+      "neer dosa",
+      "neer_dosa"
+    ]
+  },
+  {
+    "id": "ds_onion",
+    "name": "Fresh Onion",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Vegetable",
+    "portion": "1 medium (110g)",
+    "portionGrams": 110,
+    "calories": 44,
+    "protein": 1.2,
+    "carbs": 10.3,
+    "fat": 0.1,
+    "fiber": 1.9,
+    "sugar": 4.7,
+    "micronutrients": {
+      "vitaminA_mcg": 0,
+      "vitaminC_mg": 8.1,
+      "calcium_mg": 25,
+      "iron_mg": 0.2,
+      "potassium_mg": 161,
+      "sodium_mg": 4
+    },
+    "aliases": [
+      "onion"
+    ]
+  },
+  {
+    "id": "ds_onion_pakora",
+    "name": "Onion Pakora (Kanda Bhaji)",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Snack",
+    "portion": "1 plate (120g)",
+    "portionGrams": 120,
+    "calories": 315,
+    "protein": 6.8,
+    "carbs": 33.0,
+    "fat": 17.5,
+    "fiber": 3.8,
+    "sugar": 3.2,
+    "micronutrients": {
+      "vitaminA_mcg": 15,
+      "vitaminC_mg": 4.0,
+      "calcium_mg": 36,
+      "iron_mg": 1.8,
+      "potassium_mg": 245,
+      "sodium_mg": 440
+    },
+    "aliases": [
+      "onion pakora",
+      "onion_pakora"
+    ]
+  },
+  {
+    "id": "ds_pakode",
+    "name": "Mixed Veg Pakode",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Snack",
+    "portion": "1 plate (130g)",
+    "portionGrams": 130,
+    "calories": 330,
+    "protein": 7.2,
+    "carbs": 34.0,
+    "fat": 18.5,
+    "fiber": 4.2,
+    "sugar": 3.0,
+    "micronutrients": {
+      "vitaminA_mcg": 38,
+      "vitaminC_mg": 10.0,
+      "calcium_mg": 42,
+      "iron_mg": 2.0,
+      "potassium_mg": 280,
+      "sodium_mg": 460
+    },
+    "aliases": [
+      "pakode"
+    ]
+  },
+  {
+    "id": "ds_pan_fried_prawns",
+    "name": "Pan-Fried Masala Prawns",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Seafood",
+    "portion": "150g",
+    "portionGrams": 150,
+    "calories": 225,
+    "protein": 28.0,
+    "carbs": 3.8,
+    "fat": 10.6,
+    "fiber": 0.4,
+    "sugar": 0.6,
+    "micronutrients": {
+      "vitaminA_mcg": 65,
+      "vitaminC_mg": 3.0,
+      "calcium_mg": 88,
+      "iron_mg": 1.8,
+      "potassium_mg": 340,
+      "sodium_mg": 490
+    },
+    "aliases": [
+      "pan fried prawns",
+      "pan_fried_prawns"
+    ]
+  },
+  {
+    "id": "ds_paneer_masala",
+    "name": "Paneer Masala / Kadai Paneer",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Indian Curry",
+    "portion": "1 bowl (230g)",
+    "portionGrams": 230,
+    "calories": 375,
+    "protein": 15.8,
+    "carbs": 14.5,
+    "fat": 28.6,
+    "fiber": 2.8,
+    "sugar": 5.2,
+    "micronutrients": {
+      "vitaminA_mcg": 145,
+      "vitaminC_mg": 16.0,
+      "calcium_mg": 320,
+      "iron_mg": 1.8,
+      "potassium_mg": 340,
+      "sodium_mg": 620
+    },
+    "aliases": [
+      "paneer masala",
+      "paneer_masala"
+    ]
+  },
+  {
+    "id": "ds_paneer_pizza",
+    "name": "Tandoori Paneer Pizza",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Fast Food",
+    "portion": "2 slices (235g)",
+    "portionGrams": 235,
+    "calories": 585,
+    "protein": 24.5,
+    "carbs": 64.0,
+    "fat": 25.5,
+    "fiber": 3.8,
+    "sugar": 6.5,
+    "micronutrients": {
+      "vitaminA_mcg": 135,
+      "vitaminC_mg": 12.0,
+      "calcium_mg": 385,
+      "iron_mg": 2.6,
+      "potassium_mg": 360,
+      "sodium_mg": 1120
+    },
+    "aliases": [
+      "paneer pizza",
+      "paneer_pizza"
+    ]
+  },
+  {
+    "id": "ds_pani_puri",
+    "name": "Pani Puri (Golgappa)",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Street Food",
+    "portion": "6 pieces (160g)",
+    "portionGrams": 160,
+    "calories": 245,
+    "protein": 5.2,
+    "carbs": 41.0,
+    "fat": 6.8,
+    "fiber": 3.6,
+    "sugar": 3.8,
+    "micronutrients": {
+      "vitaminA_mcg": 28,
+      "vitaminC_mg": 10.0,
+      "calcium_mg": 28,
+      "iron_mg": 1.8,
+      "potassium_mg": 245,
+      "sodium_mg": 520
+    },
+    "aliases": [
+      "pani puri",
+      "pani_puri"
+    ]
+  },
+  {
+    "id": "ds_paniyaram",
+    "name": "Kuzhi Paniyaram (Spiced Lentil-Rice Balls)",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "South Indian",
+    "portion": "6 pieces (150g)",
+    "portionGrams": 150,
+    "calories": 245,
+    "protein": 6.4,
+    "carbs": 39.0,
+    "fat": 7.2,
+    "fiber": 2.4,
+    "sugar": 1.6,
+    "micronutrients": {
+      "vitaminA_mcg": 18,
+      "vitaminC_mg": 4.0,
+      "calcium_mg": 26,
+      "iron_mg": 1.4,
+      "potassium_mg": 165,
+      "sodium_mg": 340
+    },
+    "aliases": [
+      "paniyaram"
+    ]
+  },
+  {
+    "id": "ds_papad",
+    "name": "Roasted / Fried Urad Papad",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Snack",
+    "portion": "2 pieces (24g)",
+    "portionGrams": 24,
+    "calories": 88,
+    "protein": 4.8,
+    "carbs": 13.5,
+    "fat": 1.6,
+    "fiber": 2.2,
+    "sugar": 0.4,
+    "micronutrients": {
+      "vitaminA_mcg": 0,
+      "vitaminC_mg": 0.0,
+      "calcium_mg": 22,
+      "iron_mg": 1.2,
+      "potassium_mg": 145,
+      "sodium_mg": 360
+    },
+    "aliases": [
+      "papad"
+    ]
+  },
+  {
+    "id": "ds_papdi_chaat",
+    "name": "Dahi Papdi Chaat",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Street Food",
+    "portion": "1 plate (210g)",
+    "portionGrams": 210,
+    "calories": 345,
+    "protein": 8.2,
+    "carbs": 46.0,
+    "fat": 14.2,
+    "fiber": 4.2,
+    "sugar": 10.5,
+    "micronutrients": {
+      "vitaminA_mcg": 48,
+      "vitaminC_mg": 12.0,
+      "calcium_mg": 125,
+      "iron_mg": 2.1,
+      "potassium_mg": 320,
+      "sodium_mg": 620
+    },
+    "aliases": [
+      "papdi chaat",
+      "papdi_chaat"
+    ]
+  },
+  {
+    "id": "ds_paprika",
+    "name": "Red Bell Pepper / Paprika",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Vegetable",
+    "portion": "1 medium (119g)",
+    "portionGrams": 119,
+    "calories": 37,
+    "protein": 1.2,
+    "carbs": 7.2,
+    "fat": 0.4,
+    "fiber": 2.5,
+    "sugar": 5.0,
+    "micronutrients": {
+      "vitaminA_mcg": 186,
+      "vitaminC_mg": 152.0,
+      "calcium_mg": 8,
+      "iron_mg": 0.5,
+      "potassium_mg": 251,
+      "sodium_mg": 5
+    },
+    "aliases": [
+      "paprika"
+    ]
+  },
+  {
+    "id": "ds_patrode",
+    "name": "Patrode (Steamed Colocasia Leaf Rolls)",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Snack",
+    "portion": "4 slices (140g)",
+    "portionGrams": 140,
+    "calories": 215,
+    "protein": 5.8,
+    "carbs": 31.0,
+    "fat": 7.8,
+    "fiber": 4.6,
+    "sugar": 3.2,
+    "micronutrients": {
+      "vitaminA_mcg": 145,
+      "vitaminC_mg": 12.0,
+      "calcium_mg": 95,
+      "iron_mg": 2.4,
+      "potassium_mg": 380,
+      "sodium_mg": 360
+    },
+    "aliases": [
+      "patrode"
+    ]
+  },
+  {
+    "id": "ds_pav_bhaji",
+    "name": "Mumbai Pav Bhaji",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Street Food",
+    "portion": "1 plate (330g)",
+    "portionGrams": 330,
+    "calories": 565,
+    "protein": 13.2,
+    "carbs": 72.0,
+    "fat": 24.5,
+    "fiber": 7.8,
+    "sugar": 8.5,
+    "micronutrients": {
+      "vitaminA_mcg": 165,
+      "vitaminC_mg": 26.0,
+      "calcium_mg": 78,
+      "iron_mg": 3.2,
+      "potassium_mg": 590,
+      "sodium_mg": 940
+    },
+    "aliases": [
+      "pav bhaji",
+      "pav_bhaji"
+    ]
+  },
+  {
+    "id": "ds_peanut_chikki",
+    "name": "Peanut Chikki (Moongfali Chikki)",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Snack",
+    "portion": "1 bar (40g)",
+    "portionGrams": 40,
+    "calories": 202,
+    "protein": 5.8,
+    "carbs": 20.5,
+    "fat": 10.8,
+    "fiber": 2.0,
+    "sugar": 14.0,
+    "micronutrients": {
+      "vitaminA_mcg": 0,
+      "vitaminC_mg": 0.0,
+      "calcium_mg": 26,
+      "iron_mg": 1.3,
+      "potassium_mg": 165,
+      "sodium_mg": 14
+    },
+    "aliases": [
+      "peanut chikki",
+      "peanut_chikki"
+    ]
+  },
+  {
+    "id": "ds_pear",
+    "name": "Fresh Pear",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Fruit",
+    "portion": "1 medium (178g)",
+    "portionGrams": 178,
+    "calories": 101,
+    "protein": 0.6,
+    "carbs": 27.1,
+    "fat": 0.2,
+    "fiber": 5.5,
+    "sugar": 17.4,
+    "micronutrients": {
+      "vitaminA_mcg": 2,
+      "vitaminC_mg": 7.7,
+      "calcium_mg": 16,
+      "iron_mg": 0.3,
+      "potassium_mg": 206,
+      "sodium_mg": 2
+    },
+    "aliases": [
+      "pear"
+    ]
+  },
+  {
+    "id": "ds_peas",
+    "name": "Green Peas (Matar)",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Vegetable",
+    "portion": "1 cup (145g)",
+    "portionGrams": 145,
+    "calories": 117,
+    "protein": 7.9,
+    "carbs": 21.0,
+    "fat": 0.6,
+    "fiber": 7.4,
+    "sugar": 8.2,
+    "micronutrients": {
+      "vitaminA_mcg": 55,
+      "vitaminC_mg": 58.0,
+      "calcium_mg": 36,
+      "iron_mg": 2.1,
+      "potassium_mg": 354,
+      "sodium_mg": 7
+    },
+    "aliases": [
+      "peas"
+    ]
+  },
+  {
+    "id": "ds_peda",
+    "name": "Milk Peda (Kesar / Malai Peda)",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Dessert",
+    "portion": "2 pieces (50g)",
+    "portionGrams": 50,
+    "calories": 185,
+    "protein": 4.6,
+    "carbs": 26.5,
+    "fat": 6.8,
+    "fiber": 0.0,
+    "sugar": 21.5,
+    "micronutrients": {
+      "vitaminA_mcg": 48,
+      "vitaminC_mg": 0.2,
+      "calcium_mg": 135,
+      "iron_mg": 0.2,
+      "potassium_mg": 125,
+      "sodium_mg": 42
+    },
+    "aliases": [
+      "peda"
+    ]
+  },
+  {
+    "id": "ds_phirni",
+    "name": "Saffron Almond Phirni",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Dessert",
+    "portion": "1 earthen bowl (150g)",
+    "portionGrams": 150,
+    "calories": 245,
+    "protein": 6.2,
+    "carbs": 34.0,
+    "fat": 9.2,
+    "fiber": 0.6,
+    "sugar": 22.0,
+    "micronutrients": {
+      "vitaminA_mcg": 58,
+      "vitaminC_mg": 0.3,
+      "calcium_mg": 175,
+      "iron_mg": 0.5,
+      "potassium_mg": 210,
+      "sodium_mg": 68
+    },
+    "aliases": [
+      "phirni"
+    ]
+  },
+  {
+    "id": "ds_pithe",
+    "name": "Bengali Patishapta / Puli Pithe",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Dessert",
+    "portion": "2 pieces (110g)",
+    "portionGrams": 110,
+    "calories": 275,
+    "protein": 4.4,
+    "carbs": 48.0,
+    "fat": 7.4,
+    "fiber": 2.2,
+    "sugar": 22.0,
+    "micronutrients": {
+      "vitaminA_mcg": 18,
+      "vitaminC_mg": 0.4,
+      "calcium_mg": 48,
+      "iron_mg": 1.1,
+      "potassium_mg": 145,
+      "sodium_mg": 45
+    },
+    "aliases": [
+      "pithe"
+    ]
+  },
+  {
+    "id": "ds_pomegranate",
+    "name": "Fresh Pomegranate Arils",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Fruit",
+    "portion": "1 cup (174g)",
+    "portionGrams": 174,
+    "calories": 144,
+    "protein": 2.9,
+    "carbs": 32.6,
+    "fat": 2.0,
+    "fiber": 7.0,
+    "sugar": 23.8,
+    "micronutrients": {
+      "vitaminA_mcg": 0,
+      "vitaminC_mg": 17.7,
+      "calcium_mg": 17,
+      "iron_mg": 0.5,
+      "potassium_mg": 411,
+      "sodium_mg": 5
+    },
+    "aliases": [
+      "pomegranate"
+    ]
+  },
+  {
+    "id": "ds_pongal",
+    "name": "Ven Pongal (Ghee Rice & Moong Lentils)",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "South Indian",
+    "portion": "1 bowl (240g)",
+    "portionGrams": 240,
+    "calories": 355,
+    "protein": 9.4,
+    "carbs": 52.0,
+    "fat": 12.0,
+    "fiber": 3.6,
+    "sugar": 1.2,
+    "micronutrients": {
+      "vitaminA_mcg": 58,
+      "vitaminC_mg": 1.0,
+      "calcium_mg": 38,
+      "iron_mg": 1.8,
+      "potassium_mg": 280,
+      "sodium_mg": 480
+    },
+    "aliases": [
+      "pongal"
+    ]
+  },
+  {
+    "id": "ds_poori",
+    "name": "Hot Puffed Poori",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Bread",
+    "portion": "2 pieces (80g)",
+    "portionGrams": 80,
+    "calories": 255,
+    "protein": 5.2,
+    "carbs": 33.0,
+    "fat": 11.4,
+    "fiber": 2.2,
+    "sugar": 0.8,
+    "micronutrients": {
+      "vitaminA_mcg": 0,
+      "vitaminC_mg": 0.0,
+      "calcium_mg": 18,
+      "iron_mg": 1.6,
+      "potassium_mg": 85,
+      "sodium_mg": 240
+    },
+    "aliases": [
+      "poori"
+    ]
+  },
+  {
+    "id": "ds_poornalu",
+    "name": "Poornalu (Sweet Lentil Jaggery Dumpling)",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Dessert",
+    "portion": "2 pieces (90g)",
+    "portionGrams": 90,
+    "calories": 265,
+    "protein": 5.8,
+    "carbs": 42.0,
+    "fat": 8.2,
+    "fiber": 2.6,
+    "sugar": 20.0,
+    "micronutrients": {
+      "vitaminA_mcg": 10,
+      "vitaminC_mg": 0.2,
+      "calcium_mg": 32,
+      "iron_mg": 1.8,
+      "potassium_mg": 185,
+      "sodium_mg": 38
+    },
+    "aliases": [
+      "poornalu"
+    ]
+  },
+  {
+    "id": "ds_pootharekulu",
+    "name": "Pootharekulu (Paper Sweet with Ghee & Sugar)",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Dessert",
+    "portion": "2 pieces (50g)",
+    "portionGrams": 50,
+    "calories": 215,
+    "protein": 2.2,
+    "carbs": 34.0,
+    "fat": 7.8,
+    "fiber": 0.4,
+    "sugar": 22.0,
+    "micronutrients": {
+      "vitaminA_mcg": 32,
+      "vitaminC_mg": 0.0,
+      "calcium_mg": 14,
+      "iron_mg": 0.7,
+      "potassium_mg": 48,
+      "sodium_mg": 15
+    },
+    "aliases": [
+      "pootharekulu"
+    ]
+  },
+  {
+    "id": "ds_popcorn",
+    "name": "Air-Popped / Lightly Buttered Popcorn",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Snack",
+    "portion": "3 cups (30g)",
+    "portionGrams": 30,
+    "calories": 135,
+    "protein": 3.4,
+    "carbs": 19.5,
+    "fat": 5.2,
+    "fiber": 3.8,
+    "sugar": 0.3,
+    "micronutrients": {
+      "vitaminA_mcg": 18,
+      "vitaminC_mg": 0.0,
+      "calcium_mg": 3,
+      "iron_mg": 0.8,
+      "potassium_mg": 85,
+      "sodium_mg": 195
+    },
+    "aliases": [
+      "popcorn"
+    ]
+  },
+  {
+    "id": "ds_puri_bhaji",
+    "name": "Puri Bhaji (3 Puris + Potato Bhaji)",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Indian Meal",
+    "portion": "1 plate (280g)",
+    "portionGrams": 280,
+    "calories": 515,
+    "protein": 9.6,
+    "carbs": 68.0,
+    "fat": 22.8,
+    "fiber": 5.8,
+    "sugar": 3.4,
+    "micronutrients": {
+      "vitaminA_mcg": 38,
+      "vitaminC_mg": 18.0,
+      "calcium_mg": 52,
+      "iron_mg": 2.8,
+      "potassium_mg": 480,
+      "sodium_mg": 610
+    },
+    "aliases": [
+      "puri bhaji",
+      "puri_bhaji"
+    ]
+  },
+  {
+    "id": "ds_rabri",
+    "name": "Thickened Saffron Rabri",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Dessert",
+    "portion": "1 bowl (130g)",
+    "portionGrams": 130,
+    "calories": 285,
+    "protein": 7.4,
+    "carbs": 31.0,
+    "fat": 14.6,
+    "fiber": 0.2,
+    "sugar": 25.0,
+    "micronutrients": {
+      "vitaminA_mcg": 98,
+      "vitaminC_mg": 0.5,
+      "calcium_mg": 230,
+      "iron_mg": 0.3,
+      "potassium_mg": 250,
+      "sodium_mg": 88
+    },
+    "aliases": [
+      "rabri"
+    ]
+  },
+  {
+    "id": "ds_radish",
+    "name": "Fresh Radish (Mooli)",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Vegetable",
+    "portion": "1 cup sliced (116g)",
+    "portionGrams": 116,
+    "calories": 19,
+    "protein": 0.8,
+    "carbs": 3.9,
+    "fat": 0.1,
+    "fiber": 1.9,
+    "sugar": 2.2,
+    "micronutrients": {
+      "vitaminA_mcg": 0,
+      "vitaminC_mg": 17.2,
+      "calcium_mg": 29,
+      "iron_mg": 0.4,
+      "potassium_mg": 270,
+      "sodium_mg": 45
+    },
+    "aliases": [
+      "radish"
+    ]
+  },
+  {
+    "id": "ds_raj_kachori",
+    "name": "Raj Kachori (Loaded Chaat Shell)",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Street Food",
+    "portion": "1 large plate (280g)",
+    "portionGrams": 280,
+    "calories": 465,
+    "protein": 10.5,
+    "carbs": 62.0,
+    "fat": 19.5,
+    "fiber": 5.8,
+    "sugar": 12.5,
+    "micronutrients": {
+      "vitaminA_mcg": 55,
+      "vitaminC_mg": 14.0,
+      "calcium_mg": 135,
+      "iron_mg": 2.6,
+      "potassium_mg": 390,
+      "sodium_mg": 790
+    },
+    "aliases": [
+      "raj kachori",
+      "raj_kachori"
+    ]
+  },
+  {
+    "id": "ds_rajma_chawal",
+    "name": "Rajma Chawal (Kidney Bean Curry & Rice)",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Indian Meal",
+    "portion": "1 plate (340g)",
+    "portionGrams": 340,
+    "calories": 445,
+    "protein": 14.8,
+    "carbs": 76.0,
+    "fat": 8.8,
+    "fiber": 11.2,
+    "sugar": 3.8,
+    "micronutrients": {
+      "vitaminA_mcg": 28,
+      "vitaminC_mg": 8.0,
+      "calcium_mg": 68,
+      "iron_mg": 3.8,
+      "potassium_mg": 560,
+      "sodium_mg": 590
+    },
+    "aliases": [
+      "rajma chawal",
+      "rajma_chawal"
+    ]
+  },
+  {
+    "id": "ds_rasgulla",
+    "name": "Rasgulla (Syrup Cottage Cheese Balls)",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Dessert",
+    "portion": "2 pieces (100g)",
+    "portionGrams": 100,
+    "calories": 186,
+    "protein": 4.0,
+    "carbs": 38.0,
+    "fat": 1.8,
+    "fiber": 0.0,
+    "sugar": 34.0,
+    "micronutrients": {
+      "vitaminA_mcg": 18,
+      "vitaminC_mg": 0.0,
+      "calcium_mg": 95,
+      "iron_mg": 0.2,
+      "potassium_mg": 75,
+      "sodium_mg": 28
+    },
+    "aliases": [
+      "rasgulla"
+    ]
+  },
+  {
+    "id": "ds_rasmalai",
+    "name": "Rasmalai (Saffron Milk Patty Dessert)",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Dessert",
+    "portion": "2 pieces (120g)",
+    "portionGrams": 120,
+    "calories": 255,
+    "protein": 6.8,
+    "carbs": 33.0,
+    "fat": 10.6,
+    "fiber": 0.2,
+    "sugar": 26.0,
+    "micronutrients": {
+      "vitaminA_mcg": 78,
+      "vitaminC_mg": 0.4,
+      "calcium_mg": 185,
+      "iron_mg": 0.4,
+      "potassium_mg": 210,
+      "sodium_mg": 75
+    },
+    "aliases": [
+      "rasmalai"
+    ]
+  },
+  {
+    "id": "ds_rava_dosa",
+    "name": "Crispy Rava Dosa",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "South Indian",
+    "portion": "1 large dosa (140g)",
+    "portionGrams": 140,
+    "calories": 275,
+    "protein": 5.6,
+    "carbs": 41.0,
+    "fat": 9.8,
+    "fiber": 2.2,
+    "sugar": 1.5,
+    "micronutrients": {
+      "vitaminA_mcg": 12,
+      "vitaminC_mg": 2.0,
+      "calcium_mg": 24,
+      "iron_mg": 1.2,
+      "potassium_mg": 145,
+      "sodium_mg": 395
+    },
+    "aliases": [
+      "rava dosa",
+      "rava_dosa"
+    ]
+  },
+  {
+    "id": "ds_sabudana_khichdi",
+    "name": "Sabudana Khichdi (Tapioca Pearls & Peanuts)",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Breakfast",
+    "portion": "1 bowl (200g)",
+    "portionGrams": 200,
+    "calories": 355,
+    "protein": 5.4,
+    "carbs": 58.0,
+    "fat": 11.6,
+    "fiber": 2.0,
+    "sugar": 2.2,
+    "micronutrients": {
+      "vitaminA_mcg": 8,
+      "vitaminC_mg": 4.0,
+      "calcium_mg": 28,
+      "iron_mg": 1.4,
+      "potassium_mg": 220,
+      "sodium_mg": 360
+    },
+    "aliases": [
+      "sabudana khichdi",
+      "sabudana_khichdi"
+    ]
+  },
+  {
+    "id": "ds_sabudana_vada",
+    "name": "Crispy Sabudana Vada",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Snack",
+    "portion": "2 vadas (110g)",
+    "portionGrams": 110,
+    "calories": 285,
+    "protein": 4.4,
+    "carbs": 38.0,
+    "fat": 12.8,
+    "fiber": 1.8,
+    "sugar": 1.4,
+    "micronutrients": {
+      "vitaminA_mcg": 5,
+      "vitaminC_mg": 2.0,
+      "calcium_mg": 22,
+      "iron_mg": 1.1,
+      "potassium_mg": 185,
+      "sodium_mg": 320
+    },
+    "aliases": [
+      "sabudana vada",
+      "sabudana_vada"
+    ]
+  },
+  {
+    "id": "ds_sandesh",
+    "name": "Bengali Sandesh",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Dessert",
+    "portion": "2 pieces (55g)",
+    "portionGrams": 55,
+    "calories": 165,
+    "protein": 5.8,
+    "carbs": 21.0,
+    "fat": 6.4,
+    "fiber": 0.0,
+    "sugar": 17.5,
+    "micronutrients": {
+      "vitaminA_mcg": 48,
+      "vitaminC_mg": 0.2,
+      "calcium_mg": 155,
+      "iron_mg": 0.2,
+      "potassium_mg": 110,
+      "sodium_mg": 38
+    },
+    "aliases": [
+      "sandesh"
+    ]
+  },
+  {
+    "id": "ds_sandwich",
+    "name": "Classic Club / Veg Sandwich",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Sandwich",
+    "portion": "1 sandwich (175g)",
+    "portionGrams": 175,
+    "calories": 345,
+    "protein": 12.8,
+    "carbs": 39.0,
+    "fat": 15.2,
+    "fiber": 3.6,
+    "sugar": 4.5,
+    "micronutrients": {
+      "vitaminA_mcg": 78,
+      "vitaminC_mg": 10.0,
+      "calcium_mg": 165,
+      "iron_mg": 2.1,
+      "potassium_mg": 285,
+      "sodium_mg": 620
+    },
+    "aliases": [
+      "sandwich"
+    ]
+  },
+  {
+    "id": "ds_seekh_kebab",
+    "name": "Spiced Seekh Kebab",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Protein",
+    "portion": "2 skewers (150g)",
+    "portionGrams": 150,
+    "calories": 315,
+    "protein": 24.5,
+    "carbs": 5.8,
+    "fat": 21.2,
+    "fiber": 1.0,
+    "sugar": 1.2,
+    "micronutrients": {
+      "vitaminA_mcg": 42,
+      "vitaminC_mg": 4.0,
+      "calcium_mg": 38,
+      "iron_mg": 2.5,
+      "potassium_mg": 370,
+      "sodium_mg": 580
+    },
+    "aliases": [
+      "seekh kebab",
+      "seekh_kebab"
+    ]
+  },
+  {
+    "id": "ds_set_dosa",
+    "name": "Soft Set Dosa (2 pieces)",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "South Indian",
+    "portion": "2 dosas (160g)",
+    "portionGrams": 160,
+    "calories": 265,
+    "protein": 6.8,
+    "carbs": 48.0,
+    "fat": 4.8,
+    "fiber": 2.4,
+    "sugar": 1.4,
+    "micronutrients": {
+      "vitaminA_mcg": 4,
+      "vitaminC_mg": 0.5,
+      "calcium_mg": 28,
+      "iron_mg": 1.3,
+      "potassium_mg": 145,
+      "sodium_mg": 360
+    },
+    "aliases": [
+      "set dosa",
+      "set_dosa"
+    ]
+  },
+  {
+    "id": "ds_sev_puri",
+    "name": "Mumbai Sev Puri",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Street Food",
+    "portion": "6 pieces (160g)",
+    "portionGrams": 160,
+    "calories": 325,
+    "protein": 6.4,
+    "carbs": 42.0,
+    "fat": 14.5,
+    "fiber": 4.4,
+    "sugar": 5.2,
+    "micronutrients": {
+      "vitaminA_mcg": 35,
+      "vitaminC_mg": 10.0,
+      "calcium_mg": 38,
+      "iron_mg": 1.9,
+      "potassium_mg": 275,
+      "sodium_mg": 580
+    },
+    "aliases": [
+      "sev puri",
+      "sev_puri"
+    ]
+  },
+  {
+    "id": "ds_shahi_paneer",
+    "name": "Shahi Paneer (Royal Cashew Cream Gravy)",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Indian Curry",
+    "portion": "1 bowl (240g)",
+    "portionGrams": 240,
+    "calories": 415,
+    "protein": 15.4,
+    "carbs": 16.5,
+    "fat": 32.2,
+    "fiber": 2.4,
+    "sugar": 6.8,
+    "micronutrients": {
+      "vitaminA_mcg": 165,
+      "vitaminC_mg": 10.0,
+      "calcium_mg": 310,
+      "iron_mg": 1.6,
+      "potassium_mg": 360,
+      "sodium_mg": 640
+    },
+    "aliases": [
+      "shahi paneer",
+      "shahi_paneer"
+    ]
+  },
+  {
+    "id": "ds_shankarpali",
+    "name": "Sweet / Salty Shankarpali",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Snack",
+    "portion": "1 bowl (50g)",
+    "portionGrams": 50,
+    "calories": 235,
+    "protein": 3.6,
+    "carbs": 31.0,
+    "fat": 10.6,
+    "fiber": 1.0,
+    "sugar": 10.5,
+    "micronutrients": {
+      "vitaminA_mcg": 18,
+      "vitaminC_mg": 0.0,
+      "calcium_mg": 12,
+      "iron_mg": 0.9,
+      "potassium_mg": 55,
+      "sodium_mg": 110
+    },
+    "aliases": [
+      "shankarpali"
+    ]
+  },
+  {
+    "id": "ds_sheer_khurma",
+    "name": "Sheer Khurma (Vermicelli Date Milk)",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Dessert",
+    "portion": "1 bowl (165g)",
+    "portionGrams": 165,
+    "calories": 295,
+    "protein": 6.8,
+    "carbs": 39.0,
+    "fat": 12.6,
+    "fiber": 1.4,
+    "sugar": 24.5,
+    "micronutrients": {
+      "vitaminA_mcg": 68,
+      "vitaminC_mg": 0.5,
+      "calcium_mg": 175,
+      "iron_mg": 0.9,
+      "potassium_mg": 260,
+      "sodium_mg": 72
+    },
+    "aliases": [
+      "sheer khurma",
+      "sheer_khurma"
+    ]
+  },
+  {
+    "id": "ds_sheera",
+    "name": "Suji Halwa / Sheera",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Dessert",
+    "portion": "1 bowl (130g)",
+    "portionGrams": 130,
+    "calories": 325,
+    "protein": 4.2,
+    "carbs": 46.0,
+    "fat": 14.2,
+    "fiber": 1.2,
+    "sugar": 24.0,
+    "micronutrients": {
+      "vitaminA_mcg": 72,
+      "vitaminC_mg": 0.0,
+      "calcium_mg": 24,
+      "iron_mg": 1.1,
+      "potassium_mg": 95,
+      "sodium_mg": 45
+    },
+    "aliases": [
+      "sheera"
+    ]
+  },
+  {
+    "id": "ds_shelled_soy_bean",
+    "name": "Cooked Soybeans (Edamame / Soy)",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Protein",
+    "portion": "1 cup (155g)",
+    "portionGrams": 155,
+    "calories": 225,
+    "protein": 21.0,
+    "carbs": 14.2,
+    "fat": 10.2,
+    "fiber": 8.2,
+    "sugar": 3.8,
+    "micronutrients": {
+      "vitaminA_mcg": 12,
+      "vitaminC_mg": 7.0,
+      "calcium_mg": 138,
+      "iron_mg": 4.4,
+      "potassium_mg": 685,
+      "sodium_mg": 8
+    },
+    "aliases": [
+      "shelled soy bean",
+      "shelled_soy_bean"
+    ]
+  },
+  {
+    "id": "ds_shrikhand",
+    "name": "Saffron Cardamom Shrikhand",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Dessert",
+    "portion": "1 bowl (130g)",
+    "portionGrams": 130,
+    "calories": 265,
+    "protein": 7.2,
+    "carbs": 34.0,
+    "fat": 11.2,
+    "fiber": 0.0,
+    "sugar": 29.0,
+    "micronutrients": {
+      "vitaminA_mcg": 82,
+      "vitaminC_mg": 0.4,
+      "calcium_mg": 195,
+      "iron_mg": 0.2,
+      "potassium_mg": 210,
+      "sodium_mg": 65
+    },
+    "aliases": [
+      "shrikhand"
+    ]
+  },
+  {
+    "id": "ds_sohan_halwa",
+    "name": "Sohan Halwa (Caramelized Nut Fudge)",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Dessert",
+    "portion": "1 piece (45g)",
+    "portionGrams": 45,
+    "calories": 218,
+    "protein": 2.8,
+    "carbs": 26.0,
+    "fat": 11.6,
+    "fiber": 0.8,
+    "sugar": 18.0,
+    "micronutrients": {
+      "vitaminA_mcg": 48,
+      "vitaminC_mg": 0.0,
+      "calcium_mg": 22,
+      "iron_mg": 0.7,
+      "potassium_mg": 85,
+      "sodium_mg": 28
+    },
+    "aliases": [
+      "sohan halwa",
+      "sohan_halwa"
+    ]
+  },
+  {
+    "id": "ds_sohan_papdi",
+    "name": "Soan Papdi (Flaky Gram Sweet)",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Dessert",
+    "portion": "2 pieces (45g)",
+    "portionGrams": 45,
+    "calories": 215,
+    "protein": 2.4,
+    "carbs": 30.0,
+    "fat": 9.6,
+    "fiber": 0.8,
+    "sugar": 21.5,
+    "micronutrients": {
+      "vitaminA_mcg": 22,
+      "vitaminC_mg": 0.0,
+      "calcium_mg": 16,
+      "iron_mg": 0.7,
+      "potassium_mg": 65,
+      "sodium_mg": 18
+    },
+    "aliases": [
+      "sohan papdi",
+      "sohan_papdi"
+    ]
+  },
+  {
+    "id": "ds_solkadhi",
+    "name": "Konkani Solkadhi (Kokum Coconut Drink)",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Beverage",
+    "portion": "1 glass (200ml)",
+    "portionGrams": 200,
+    "calories": 115,
+    "protein": 1.6,
+    "carbs": 6.2,
+    "fat": 9.6,
+    "fiber": 1.2,
+    "sugar": 2.4,
+    "micronutrients": {
+      "vitaminA_mcg": 4,
+      "vitaminC_mg": 3.5,
+      "calcium_mg": 22,
+      "iron_mg": 0.7,
+      "potassium_mg": 195,
+      "sodium_mg": 240
+    },
+    "aliases": [
+      "solkadhi"
+    ]
+  },
+  {
+    "id": "ds_sprouts",
+    "name": "Mixed Moong & Chana Sprouts",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Protein",
+    "portion": "1 bowl (120g)",
+    "portionGrams": 120,
+    "calories": 118,
+    "protein": 8.8,
+    "carbs": 19.5,
+    "fat": 0.9,
+    "fiber": 6.4,
+    "sugar": 2.4,
+    "micronutrients": {
+      "vitaminA_mcg": 14,
+      "vitaminC_mg": 14.0,
+      "calcium_mg": 42,
+      "iron_mg": 2.4,
+      "potassium_mg": 320,
+      "sodium_mg": 18
+    },
+    "aliases": [
+      "sprouts"
+    ]
+  },
+  {
+    "id": "ds_stuffed_karela",
+    "name": "Stuffed Karela (Bharwan Bitter Gourd)",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Indian Curry",
+    "portion": "2 pieces (160g)",
+    "portionGrams": 160,
+    "calories": 175,
+    "protein": 3.8,
+    "carbs": 14.5,
+    "fat": 11.4,
+    "fiber": 5.2,
+    "sugar": 2.8,
+    "micronutrients": {
+      "vitaminA_mcg": 68,
+      "vitaminC_mg": 45.0,
+      "calcium_mg": 44,
+      "iron_mg": 1.6,
+      "potassium_mg": 410,
+      "sodium_mg": 340
+    },
+    "aliases": [
+      "stuffed karela",
+      "stuffed_karela"
+    ]
+  },
+  {
+    "id": "ds_sunny_side_up_eggs",
+    "name": "Sunny Side Up Fried Eggs",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Breakfast",
+    "portion": "2 eggs (100g)",
+    "portionGrams": 100,
+    "calories": 196,
+    "protein": 13.6,
+    "carbs": 0.8,
+    "fat": 15.2,
+    "fiber": 0.0,
+    "sugar": 0.4,
+    "micronutrients": {
+      "vitaminA_mcg": 182,
+      "vitaminC_mg": 0.0,
+      "calcium_mg": 58,
+      "iron_mg": 1.8,
+      "potassium_mg": 142,
+      "sodium_mg": 210
+    },
+    "aliases": [
+      "sunny side up eggs",
+      "sunny_side_up_eggs"
+    ]
+  },
+  {
+    "id": "ds_sutar_feni",
+    "name": "Sutar Feni (Spun Sugar Vermicelli Sweet)",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Dessert",
+    "portion": "1 piece (45g)",
+    "portionGrams": 45,
+    "calories": 210,
+    "protein": 2.0,
+    "carbs": 31.0,
+    "fat": 8.8,
+    "fiber": 0.3,
+    "sugar": 21.0,
+    "micronutrients": {
+      "vitaminA_mcg": 28,
+      "vitaminC_mg": 0.0,
+      "calcium_mg": 12,
+      "iron_mg": 0.5,
+      "potassium_mg": 35,
+      "sodium_mg": 16
+    },
+    "aliases": [
+      "sutar feni",
+      "sutar_feni"
+    ]
+  },
+  {
+    "id": "ds_sweet_potatoes",
+    "name": "Roasted / Boiled Sweet Potato",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Vegetable",
+    "portion": "1 medium (130g)",
+    "portionGrams": 130,
+    "calories": 112,
+    "protein": 2.0,
+    "carbs": 26.2,
+    "fat": 0.2,
+    "fiber": 3.9,
+    "sugar": 5.4,
+    "micronutrients": {
+      "vitaminA_mcg": 961,
+      "vitaminC_mg": 25.0,
+      "calcium_mg": 49,
+      "iron_mg": 0.9,
+      "potassium_mg": 438,
+      "sodium_mg": 72
+    },
+    "aliases": [
+      "sweet potatoes",
+      "sweet_potatoes"
+    ]
+  },
+  {
+    "id": "ds_thali",
+    "name": "Traditional Indian Thali (Complete Platter)",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Indian Meal",
+    "portion": "1 full thali (600g)",
+    "portionGrams": 600,
+    "calories": 820,
+    "protein": 24.5,
+    "carbs": 112.0,
+    "fat": 29.5,
+    "fiber": 14.5,
+    "sugar": 14.0,
+    "micronutrients": {
+      "vitaminA_mcg": 210,
+      "vitaminC_mg": 28.0,
+      "calcium_mg": 245,
+      "iron_mg": 5.8,
+      "potassium_mg": 980,
+      "sodium_mg": 1280
+    },
+    "aliases": [
+      "thali"
+    ]
+  },
+  {
+    "id": "ds_thukpa",
+    "name": "Himalayan Veg / Chicken Thukpa Noodle Soup",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Prepared Meals",
+    "portion": "1 bowl (350g)",
+    "portionGrams": 350,
+    "calories": 345,
+    "protein": 16.5,
+    "carbs": 48.0,
+    "fat": 9.2,
+    "fiber": 4.4,
+    "sugar": 4.2,
+    "micronutrients": {
+      "vitaminA_mcg": 95,
+      "vitaminC_mg": 16.0,
+      "calcium_mg": 48,
+      "iron_mg": 2.4,
+      "potassium_mg": 410,
+      "sodium_mg": 860
+    },
+    "aliases": [
+      "thukpa"
+    ]
+  },
+  {
+    "id": "ds_tomato",
+    "name": "Fresh Red Tomato",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Vegetable",
+    "portion": "1 medium (123g)",
+    "portionGrams": 123,
+    "calories": 22,
+    "protein": 1.1,
+    "carbs": 4.8,
+    "fat": 0.2,
+    "fiber": 1.5,
+    "sugar": 3.2,
+    "micronutrients": {
+      "vitaminA_mcg": 52,
+      "vitaminC_mg": 16.9,
+      "calcium_mg": 12,
+      "iron_mg": 0.3,
+      "potassium_mg": 292,
+      "sodium_mg": 6
+    },
+    "aliases": [
+      "tomato"
+    ]
+  },
+  {
+    "id": "ds_turnip",
+    "name": "Fresh Turnip (Shalgam)",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Vegetable",
+    "portion": "1 cup cubed (130g)",
+    "portionGrams": 130,
+    "calories": 36,
+    "protein": 1.2,
+    "carbs": 8.4,
+    "fat": 0.1,
+    "fiber": 2.3,
+    "sugar": 4.9,
+    "micronutrients": {
+      "vitaminA_mcg": 0,
+      "vitaminC_mg": 27.3,
+      "calcium_mg": 39,
+      "iron_mg": 0.4,
+      "potassium_mg": 248,
+      "sodium_mg": 87
+    },
+    "aliases": [
+      "turnip"
+    ]
+  },
+  {
+    "id": "ds_unni_appam",
+    "name": "Unniyappam (Kerala Banana Rice Fritters)",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Dessert",
+    "portion": "3 pieces (90g)",
+    "portionGrams": 90,
+    "calories": 245,
+    "protein": 3.2,
+    "carbs": 41.0,
+    "fat": 7.6,
+    "fiber": 1.8,
+    "sugar": 18.0,
+    "micronutrients": {
+      "vitaminA_mcg": 6,
+      "vitaminC_mg": 2.0,
+      "calcium_mg": 24,
+      "iron_mg": 1.1,
+      "potassium_mg": 165,
+      "sodium_mg": 35
+    },
+    "aliases": [
+      "unni appam",
+      "unni_appam"
+    ]
+  },
+  {
+    "id": "ds_uttapam",
+    "name": "Vegetable Onion Uttapam",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "South Indian",
+    "portion": "1 thick pancake (180g)",
+    "portionGrams": 180,
+    "calories": 285,
+    "protein": 7.4,
+    "carbs": 48.0,
+    "fat": 6.8,
+    "fiber": 3.4,
+    "sugar": 2.6,
+    "micronutrients": {
+      "vitaminA_mcg": 24,
+      "vitaminC_mg": 8.0,
+      "calcium_mg": 36,
+      "iron_mg": 1.6,
+      "potassium_mg": 240,
+      "sodium_mg": 420
+    },
+    "aliases": [
+      "uttapam"
+    ]
+  },
+  {
+    "id": "ds_vada_pav",
+    "name": "Mumbai Vada Pav",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Street Food",
+    "portion": "1 piece (150g)",
+    "portionGrams": 150,
+    "calories": 325,
+    "protein": 6.8,
+    "carbs": 46.0,
+    "fat": 12.6,
+    "fiber": 3.4,
+    "sugar": 3.2,
+    "micronutrients": {
+      "vitaminA_mcg": 18,
+      "vitaminC_mg": 12.0,
+      "calcium_mg": 32,
+      "iron_mg": 1.8,
+      "potassium_mg": 340,
+      "sodium_mg": 560
+    },
+    "aliases": [
+      "vada pav",
+      "vada_pav"
+    ]
+  },
+  {
+    "id": "ds_veggie_burger",
+    "name": "Crispy Veggie Burger",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Fast Food",
+    "portion": "1 burger (195g)",
+    "portionGrams": 195,
+    "calories": 395,
+    "protein": 13.5,
+    "carbs": 48.0,
+    "fat": 16.2,
+    "fiber": 5.4,
+    "sugar": 6.4,
+    "micronutrients": {
+      "vitaminA_mcg": 48,
+      "vitaminC_mg": 9.0,
+      "calcium_mg": 115,
+      "iron_mg": 2.8,
+      "potassium_mg": 340,
+      "sodium_mg": 690
+    },
+    "aliases": [
+      "veggie burger",
+      "veggie_burger"
+    ]
+  },
+  {
+    "id": "ds_boiled_egg",
+    "name": "Hard Boiled Egg",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Protein",
+    "portion": "2 large eggs (100g)",
+    "portionGrams": 100,
+    "calories": 155,
+    "protein": 12.6,
+    "carbs": 1.1,
+    "fat": 10.6,
+    "fiber": 0.0,
+    "sugar": 1.1,
+    "micronutrients": {
+      "vitaminA_mcg": 149,
+      "vitaminC_mg": 0.0,
+      "calcium_mg": 50,
+      "iron_mg": 1.2,
+      "potassium_mg": 126,
+      "sodium_mg": 124
+    },
+    "aliases": [
+      "boiled egg",
+      "boiled_egg"
+    ]
+  },
+  {
+    "id": "ds_chole",
+    "name": "Punjabi Chole (Spiced Chickpea Curry)",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Indian Curry",
+    "portion": "1 bowl (240g)",
+    "portionGrams": 240,
+    "calories": 315,
+    "protein": 12.4,
+    "carbs": 44.0,
+    "fat": 10.2,
+    "fiber": 10.5,
+    "sugar": 5.4,
+    "micronutrients": {
+      "vitaminA_mcg": 38,
+      "vitaminC_mg": 10.0,
+      "calcium_mg": 78,
+      "iron_mg": 3.8,
+      "potassium_mg": 490,
+      "sodium_mg": 590
+    },
+    "aliases": [
+      "chole"
+    ]
+  },
+  {
+    "id": "ds_dal",
+    "name": "Tadka Yellow Dal (Lentil Curry)",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Indian Curry",
+    "portion": "1 bowl (220g)",
+    "portionGrams": 220,
+    "calories": 215,
+    "protein": 11.2,
+    "carbs": 31.0,
+    "fat": 5.4,
+    "fiber": 7.2,
+    "sugar": 2.0,
+    "micronutrients": {
+      "vitaminA_mcg": 32,
+      "vitaminC_mg": 4.0,
+      "calcium_mg": 38,
+      "iron_mg": 2.8,
+      "potassium_mg": 410,
+      "sodium_mg": 460
+    },
+    "aliases": [
+      "dal"
+    ]
+  },
+  {
+    "id": "ds_dosa",
+    "name": "Plain Crispy Dosa",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "South Indian",
+    "portion": "1 dosa (115g)",
+    "portionGrams": 115,
+    "calories": 195,
+    "protein": 4.6,
+    "carbs": 34.0,
+    "fat": 4.2,
+    "fiber": 1.8,
+    "sugar": 0.8,
+    "micronutrients": {
+      "vitaminA_mcg": 2,
+      "vitaminC_mg": 0.0,
+      "calcium_mg": 18,
+      "iron_mg": 1.0,
+      "potassium_mg": 115,
+      "sodium_mg": 295
+    },
+    "aliases": [
+      "dosa"
+    ]
+  },
+  {
+    "id": "ds_rice",
+    "name": "Steamed White Basmati Rice",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Grain",
+    "portion": "1 bowl cooked (180g)",
+    "portionGrams": 180,
+    "calories": 234,
+    "protein": 4.8,
+    "carbs": 50.4,
+    "fat": 0.5,
+    "fiber": 0.8,
+    "sugar": 0.1,
+    "micronutrients": {
+      "vitaminA_mcg": 0,
+      "vitaminC_mg": 0.0,
+      "calcium_mg": 18,
+      "iron_mg": 0.6,
+      "potassium_mg": 65,
+      "sodium_mg": 10
+    },
+    "aliases": [
+      "rice"
+    ]
+  },
+  {
+    "id": "ds_sambar",
+    "name": "South Indian Sambar (Lentil Vegetable Stew)",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "South Indian",
+    "portion": "1 bowl (240g)",
+    "portionGrams": 240,
+    "calories": 165,
+    "protein": 6.8,
+    "carbs": 25.0,
+    "fat": 4.2,
+    "fiber": 5.4,
+    "sugar": 4.0,
+    "micronutrients": {
+      "vitaminA_mcg": 88,
+      "vitaminC_mg": 14.0,
+      "calcium_mg": 56,
+      "iron_mg": 1.8,
+      "potassium_mg": 460,
+      "sodium_mg": 510
+    },
+    "aliases": [
+      "sambar"
+    ]
+  },
+  {
+    "id": "ds_aloo_paratha",
+    "name": "Aloo Paratha (Potato Stuffed Flatbread)",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Bread",
+    "portion": "1 paratha (140g)",
+    "portionGrams": 140,
+    "calories": 325,
+    "protein": 6.8,
+    "carbs": 46.0,
+    "fat": 12.6,
+    "fiber": 4.2,
+    "sugar": 1.8,
+    "micronutrients": {
+      "vitaminA_mcg": 24,
+      "vitaminC_mg": 9.0,
+      "calcium_mg": 36,
+      "iron_mg": 2.1,
+      "potassium_mg": 310,
+      "sodium_mg": 420
+    },
+    "aliases": [
+      "aloo paratha",
+      "aloo_paratha"
+    ]
+  },
+  {
+    "id": "ds_butter_naan",
+    "name": "Butter Naan",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Bread",
+    "portion": "1 naan (100g)",
+    "portionGrams": 100,
+    "calories": 315,
+    "protein": 8.4,
+    "carbs": 48.0,
+    "fat": 9.8,
+    "fiber": 2.2,
+    "sugar": 2.4,
+    "micronutrients": {
+      "vitaminA_mcg": 42,
+      "vitaminC_mg": 0.0,
+      "calcium_mg": 68,
+      "iron_mg": 1.8,
+      "potassium_mg": 120,
+      "sodium_mg": 460
+    },
+    "aliases": [
+      "butter naan",
+      "butter_naan"
+    ]
+  },
+  {
+    "id": "ds_dal_makhani",
+    "name": "Dal Makhani (Creamy Black Lentils)",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Indian Curry",
+    "portion": "1 bowl (240g)",
+    "portionGrams": 240,
+    "calories": 345,
+    "protein": 13.8,
+    "carbs": 36.0,
+    "fat": 16.4,
+    "fiber": 8.6,
+    "sugar": 3.2,
+    "micronutrients": {
+      "vitaminA_mcg": 95,
+      "vitaminC_mg": 6.0,
+      "calcium_mg": 84,
+      "iron_mg": 3.4,
+      "potassium_mg": 490,
+      "sodium_mg": 620
+    },
+    "aliases": [
+      "dal makhani",
+      "dal_makhani"
+    ]
+  },
+  {
+    "id": "ds_dal_tadka",
+    "name": "Dal Tadka (Tempered Yellow Lentils)",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Indian Curry",
+    "portion": "1 bowl (220g)",
+    "portionGrams": 220,
+    "calories": 228,
+    "protein": 11.4,
+    "carbs": 31.5,
+    "fat": 6.4,
+    "fiber": 7.4,
+    "sugar": 2.2,
+    "micronutrients": {
+      "vitaminA_mcg": 36,
+      "vitaminC_mg": 4.5,
+      "calcium_mg": 40,
+      "iron_mg": 2.9,
+      "potassium_mg": 420,
+      "sodium_mg": 480
+    },
+    "aliases": [
+      "dal tadka",
+      "dal_tadka"
+    ]
+  },
+  {
+    "id": "ds_garlic_naan",
+    "name": "Garlic Butter Naan",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Bread",
+    "portion": "1 naan (105g)",
+    "portionGrams": 105,
+    "calories": 325,
+    "protein": 8.6,
+    "carbs": 49.0,
+    "fat": 10.2,
+    "fiber": 2.4,
+    "sugar": 2.4,
+    "micronutrients": {
+      "vitaminA_mcg": 42,
+      "vitaminC_mg": 1.0,
+      "calcium_mg": 70,
+      "iron_mg": 1.9,
+      "potassium_mg": 135,
+      "sodium_mg": 480
+    },
+    "aliases": [
+      "garlic naan",
+      "garlic_naan"
+    ]
+  },
+  {
+    "id": "ds_idli",
+    "name": "Steamed Rice Idli",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "South Indian",
+    "portion": "3 idlis (150g)",
+    "portionGrams": 150,
+    "calories": 195,
+    "protein": 5.4,
+    "carbs": 40.5,
+    "fat": 0.8,
+    "fiber": 1.8,
+    "sugar": 0.5,
+    "micronutrients": {
+      "vitaminA_mcg": 0,
+      "vitaminC_mg": 0.0,
+      "calcium_mg": 22,
+      "iron_mg": 1.1,
+      "potassium_mg": 110,
+      "sodium_mg": 280
+    },
+    "aliases": [
+      "idli"
+    ]
+  },
+  {
+    "id": "ds_kadai_paneer",
+    "name": "Kadai Paneer (Bell Pepper Cottage Cheese Curry)",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Indian Curry",
+    "portion": "1 bowl (230g)",
+    "portionGrams": 230,
+    "calories": 365,
+    "protein": 15.6,
+    "carbs": 14.0,
+    "fat": 27.8,
+    "fiber": 2.9,
+    "sugar": 5.0,
+    "micronutrients": {
+      "vitaminA_mcg": 145,
+      "vitaminC_mg": 28.0,
+      "calcium_mg": 315,
+      "iron_mg": 1.8,
+      "potassium_mg": 355,
+      "sodium_mg": 610
+    },
+    "aliases": [
+      "kadai paneer",
+      "kadai_paneer"
+    ]
+  },
+  {
+    "id": "ds_masala_dosa",
+    "name": "Masala Dosa (Crisp Crepe with Potato Filling)",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "South Indian",
+    "portion": "1 dosa (220g)",
+    "portionGrams": 220,
+    "calories": 385,
+    "protein": 7.8,
+    "carbs": 58.0,
+    "fat": 13.4,
+    "fiber": 4.6,
+    "sugar": 2.6,
+    "micronutrients": {
+      "vitaminA_mcg": 22,
+      "vitaminC_mg": 10.0,
+      "calcium_mg": 34,
+      "iron_mg": 1.9,
+      "potassium_mg": 380,
+      "sodium_mg": 560
+    },
+    "aliases": [
+      "masala dosa",
+      "masala_dosa"
+    ]
+  },
+  {
+    "id": "ds_naan",
+    "name": "Tandoori Plain Naan",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Bread",
+    "portion": "1 naan (90g)",
+    "portionGrams": 90,
+    "calories": 265,
+    "protein": 8.2,
+    "carbs": 46.0,
+    "fat": 5.2,
+    "fiber": 2.2,
+    "sugar": 2.2,
+    "micronutrients": {
+      "vitaminA_mcg": 10,
+      "vitaminC_mg": 0.0,
+      "calcium_mg": 64,
+      "iron_mg": 1.7,
+      "potassium_mg": 115,
+      "sodium_mg": 410
+    },
+    "aliases": [
+      "naan"
+    ]
+  },
+  {
+    "id": "ds_palak_paneer",
+    "name": "Palak Paneer (Spinach Cottage Cheese Curry)",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Indian Curry",
+    "portion": "1 bowl (240g)",
+    "portionGrams": 240,
+    "calories": 335,
+    "protein": 16.4,
+    "carbs": 12.0,
+    "fat": 24.8,
+    "fiber": 4.2,
+    "sugar": 2.8,
+    "micronutrients": {
+      "vitaminA_mcg": 485,
+      "vitaminC_mg": 22.0,
+      "calcium_mg": 360,
+      "iron_mg": 4.2,
+      "potassium_mg": 540,
+      "sodium_mg": 580
+    },
+    "aliases": [
+      "palak paneer",
+      "palak_paneer"
+    ]
+  },
+  {
+    "id": "ds_paneer_butter_masala",
+    "name": "Paneer Butter Masala",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Indian Curry",
+    "portion": "1 bowl (240g)",
+    "portionGrams": 240,
+    "calories": 425,
+    "protein": 15.2,
+    "carbs": 16.5,
+    "fat": 33.4,
+    "fiber": 2.2,
+    "sugar": 6.8,
+    "micronutrients": {
+      "vitaminA_mcg": 175,
+      "vitaminC_mg": 10.0,
+      "calcium_mg": 325,
+      "iron_mg": 1.6,
+      "potassium_mg": 350,
+      "sodium_mg": 670
+    },
+    "aliases": [
+      "paneer butter masala",
+      "paneer_butter_masala"
+    ]
+  },
+  {
+    "id": "ds_paratha",
+    "name": "Plain Layered Tawa Paratha",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Bread",
+    "portion": "1 paratha (90g)",
+    "portionGrams": 90,
+    "calories": 275,
+    "protein": 6.4,
+    "carbs": 38.0,
+    "fat": 10.6,
+    "fiber": 3.6,
+    "sugar": 1.0,
+    "micronutrients": {
+      "vitaminA_mcg": 18,
+      "vitaminC_mg": 0.0,
+      "calcium_mg": 22,
+      "iron_mg": 1.8,
+      "potassium_mg": 110,
+      "sodium_mg": 280
+    },
+    "aliases": [
+      "paratha"
+    ]
+  },
+  {
+    "id": "ds_poha",
+    "name": "Kanda Batata Poha (Flattened Rice)",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Breakfast",
+    "portion": "1 bowl (180g)",
+    "portionGrams": 180,
+    "calories": 255,
+    "protein": 5.2,
+    "carbs": 44.0,
+    "fat": 6.4,
+    "fiber": 2.8,
+    "sugar": 2.4,
+    "micronutrients": {
+      "vitaminA_mcg": 14,
+      "vitaminC_mg": 10.0,
+      "calcium_mg": 24,
+      "iron_mg": 2.4,
+      "potassium_mg": 195,
+      "sodium_mg": 390
+    },
+    "aliases": [
+      "poha"
+    ]
+  },
+  {
+    "id": "ds_rajma",
+    "name": "Punjabi Rajma Masala (Red Kidney Beans)",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Indian Curry",
+    "portion": "1 bowl (240g)",
+    "portionGrams": 240,
+    "calories": 275,
+    "protein": 12.6,
+    "carbs": 40.0,
+    "fat": 7.2,
+    "fiber": 10.4,
+    "sugar": 3.8,
+    "micronutrients": {
+      "vitaminA_mcg": 28,
+      "vitaminC_mg": 8.0,
+      "calcium_mg": 62,
+      "iron_mg": 3.6,
+      "potassium_mg": 540,
+      "sodium_mg": 540
+    },
+    "aliases": [
+      "rajma"
+    ]
+  },
+  {
+    "id": "ds_chapati",
+    "name": "Whole Wheat Chapati / Roti",
+    "brand": "NutriVision Indian & Global DB",
+    "category": "Bread",
+    "portion": "2 rotis (80g)",
+    "portionGrams": 80,
+    "calories": 210,
+    "protein": 6.8,
+    "carbs": 41.0,
+    "fat": 2.2,
+    "fiber": 5.6,
+    "sugar": 1.0,
+    "micronutrients": {
+      "vitaminA_mcg": 0,
+      "vitaminC_mg": 0.0,
+      "calcium_mg": 22,
+      "iron_mg": 2.0,
+      "potassium_mg": 145,
+      "sodium_mg": 180
+    },
+    "aliases": [
+      "chapati",
+      "roti"
+    ]
+  }
+]

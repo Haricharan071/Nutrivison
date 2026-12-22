@@ -16,6 +16,11 @@ import {
 
 const TOKEN_KEY = 'nutrivision_auth_token';
 
+// Base URL for the Python Flask backend.
+// Empty string uses Vite's dev proxy (/api -> http://127.0.0.1:5000).
+// Override with VITE_API_BASE_URL (e.g. "http://127.0.0.1:5000") for direct requests.
+const API_BASE_URL = (import.meta.env.VITE_API_BASE_URL || '').replace(/\/+$/, '');
+
 export const tokenStorage = {
   get: () => localStorage.getItem(TOKEN_KEY),
   set: (token: string) => localStorage.setItem(TOKEN_KEY, token),
@@ -33,7 +38,8 @@ async function request<T>(endpoint: string, options: RequestInit = {}): Promise<
     headers['Authorization'] = `Bearer ${token}`;
   }
 
-  const response = await fetch(endpoint, {
+  const url = endpoint.startsWith('http') ? endpoint : `${API_BASE_URL}${endpoint}`;
+  const response = await fetch(url, {
     ...options,
     headers,
   });
@@ -230,12 +236,24 @@ export const api = {
     },
   },
 
-  // Meals & Vision Analysis API
+  // Meals & Vision Analysis API (Flask + MobileNetV2 Backend)
   meals: {
     analyzeImage: async (image: string, mimeType: string = 'image/jpeg') => {
       return request<AnalysisResult>('/api/food/analyze', {
         method: 'POST',
         body: JSON.stringify({ image, mimeType }),
+      });
+    },
+
+    submitFeedback: async (payload: {
+      correctedLabel: string;
+      predictedLabel?: string;
+      confidence?: number;
+      image?: string;
+    }) => {
+      return request<{ message: string; feedback: any; nutrition: any }>('/api/food/feedback', {
+        method: 'POST',
+        body: JSON.stringify(payload),
       });
     },
 

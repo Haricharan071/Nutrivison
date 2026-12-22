@@ -1057,7 +1057,7 @@ export const SettingsPage: React.FC<SettingsPageProps> = ({ setActiveTab, openAu
             </div>
 
             <p className="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
-              NutriVision AI delivers real-time multimodal meal analysis, portion calibration, and energy tracking powered by Google Gemini multimodal vision. Daily caloric and hydration calculations use the clinical Mifflin-St Jeor metabolic model.
+              NutriVision AI delivers real-time meal analysis, portion calibration, and energy tracking powered by a custom MobileNetV2 CNN computer vision backend. Daily caloric and hydration calculations use the clinical Mifflin-St Jeor metabolic model.
             </p>
 
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2">

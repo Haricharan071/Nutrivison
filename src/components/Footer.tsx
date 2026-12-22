@@ -29,7 +29,7 @@ export const Footer: React.FC<FooterProps> = ({ setActiveTab }) => {
             <div className="flex flex-wrap items-center gap-4 text-[11px] text-slate-500">
               <span className="flex items-center gap-1.5">
                 <ShieldCheck className="w-4 h-4 text-emerald-400" />
-                Gemini 3.8 Flash Vision Model
+                MobileNetV2 Vision Model
               </span>
               <span className="flex items-center gap-1.5">
                 <Sparkles className="w-4 h-4 text-teal-400" />

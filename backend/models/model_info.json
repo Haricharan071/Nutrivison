@@ -1,0 +1,11 @@
+{
+  "architecture": "MobileNetV2 (Custom Food Head)",
+  "mode": "finetuned",
+  "num_classes": 237,
+  "weights_path": "mobilenetv2_food.pth",
+  "best_val_top1": 85.0,
+  "best_val_top5": 97.21,
+  "best_val_macro_top1": 79.21,
+  "epochs_completed": 14,
+  "trained_at": "2026-12-22T04:23:45.791095+00:00"
+}
